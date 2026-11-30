@@ -270,6 +270,31 @@ Result: 514 files passed, 20 failed.
 
 The procgen README and `docsIndex.js` were regenerated.
 
-## 11. CI at the tip
+## 11. CI
 
-(filled in below at the final tip)
+**At the code tip `c8b6e16bf6`** (before the main merge). Every run is at this SHA.
+
+| Gate | Run | Result |
+|---|---|---|
+| ut | 46508798738 (push) | success |
+| JSUT | 46508798605 (push) | success; suite 31175 passed / 0 failed; slow 469/469 |
+| TT (dispatched: the branch push does not trigger it) | 46509079725 | success, every job: `an-node-card` (fast) green, so its local red is box-local; the listed flake `mystery-playback-bot-loop-mode` green |
+| feature-checks | 46508838550 | success |
+| ×8 `an-mystery-poll-by-page` (new) | 46508843495 | **Rate: 8/8** |
+| ×8 `feature-check-an-mystery-before-the-poll` (new) | 46508848270 | **Rate: 8/8** |
+| ×8 `an-mystery-goal-by-page` (pin moved) | 46508853230 | **Rate: 8/8** |
+| ×8 `an-mystery-question-by-page` (pin moved) | 46508858099 | **Rate: 8/8** |
+| ×8 `feature-check-an-mystery-same-monday` (pin moved) | 46508862908 | **Rate: 8/8** |
+| Seedling survey (route=both, shards=12) | 46508866931 | success; check-frontier rc=0, write-frontier rc=0. Vs main's 46326766540: 39 + 29 rows (survey.json and route.json), 0 differences other than timings |
+
+**Headroom** (`check-batch-headroom.js` in the TT jobs):
+
+| Batch | Tip | Main (AN-MYST-3's 3-run median) | Line |
+|---|---|---|---|
+| fast | 58% (345.7 s) | 57% | 60% |
+| bundled fast | 57% (340.5 s) | 56% | 60% |
+| playback-bot | 37% (219.1 s) | 39% | 60% |
+
+`train_only` was not dispatched: no solverBot, hammer, fidelity, generator or `tileStep` file is touched.
+
+**At the final tip** (after the ONE merge of the main SHA holding AN-MYST-3): to follow.
