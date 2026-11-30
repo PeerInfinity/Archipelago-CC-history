@@ -254,4 +254,45 @@ may be hours away and a rate is a property of the code):
 
 The two new rows are in playback-bot; it is within main's own spread.
 
-**At the final tip** (after the one merge of main ⊇ AN-MYST-2): pending.
+**At the final tip `70ae3d08f3`** (merge `4b9880de2a` of main `ccb37d1543` = AN-MYST-2 landed, train 257, then the
+H-AP1 move of this report). The merge conflicted only in `docs/json/developer/procgen/README.md` and
+`procgenDocs/generated/docsIndex.js`, both regenerated (`generate-procgen-reference --write`, then `--check` match). The
+census pins auto-merged to main's values: this slice adds no doc link. The merge's path list touches `playbackBot/`
+(discoveryPlanner, playbackBotPanel.js, playbackBotUI.js, sharedRoutingPin, testkit), the `mystery-clue-game` pin and
+the substrates config. Under the planner's rule, the ×8s and feature-checks re-ran at the tip.
+
+| Gate | Run | Result |
+|---|---|---|
+| ut | 46488208529 (push) | success |
+| JSUT (dispatched: the merge push exceeded 300 files) | 46488211356 | success; suite 31160 passed / 0 failed; slow 469/469 |
+| TT (dispatched, same reason) | 46488216701 | success, all 9 jobs; `mystery-playback-bot-loop-mode` PASSED |
+| feature-checks | 46488237230 | success |
+| ×8 `an-mystery-question-by-page` | 46488221599 | **Rate: 8/8** |
+| ×8 `an-mystery-solve-failed-ends-run` | 46488226310 | **Rate: 8/8** |
+| ×8 `an-mystery-goal-by-page` | 46488231689 | **Rate: 8/8** |
+| Seedling survey (route=both, shards=12) | 46488242794 | success, check-frontier rc=0 (17 pass); vs main's 46326766540 @`eb1e91c0f8`: 39 + 29 rows, 0 differences but `ms`. The one frontier-input md5 that differs (`seedling_playthrough` AP_1 rules) is main's own move (rules-k-exempt-fix); the tip is byte-equal to main there |
+
+**Headroom at the tip**, against main TT 46486059207 @`ccb37d1543`, 46467691446 @`d78f5780df` and 46420900177
+@`89af6d7559`:
+
+| Batch | Tip | Main (3 runs) | Median | Line |
+|---|---|---|---|---|
+| fast | 55% | 58 / 57 / 53 | 57% | 60% |
+| bundled fast | 60% → re-run 57% | 54 / 56 / 57 | 56% | 60% |
+| playback-bot | 39% | 39 / 35 / 40 | 39% | 60% |
+
+The first bundled sample (job 142093403812, 361.3 s) sat on the line. Its 148-row roster is identical to main
+`ccb37d1543`'s. Its extra time is spread over rows this slice does not touch (`test_region_graph_click_default` +3.1 s,
+`tasw-exit-label-by-place` +3.0 s, …), so it read as runner noise. The job alone was re-run (142113503886): 340.6 s, 57%.
+
+**Local, at the tip:**
+- `action-nodes-compile --check` 3/3 byte-identical (same_monday included); no preset moved.
+- engineMd5 `6c8cd75145bdf58d2eed7d7cc9e6b512` (42 files); closure ∩ diff(main..tip) = ∅.
+- Gitlinks 10/10 = `.gitmodules`; 0 stray vs main.
+- ci-producer-checks: 100 run, 0 red. check-sidecar-fields: ALL PASS (2494). check-procgen-docs: ALL CHECKS PASSED.
+- Bounded vitest: actionNodes, mysteryArchipelago, playbackBot and procgenDocs 39 files / 1096 passed;
+  `noHistoryInMain.test.js` 4/4.
+
+**H-AP1:** this report moved to Archipelago-CC-history at `d2e7f37b2b` (blob `f3d7f80183` = an-myst3 `4b9880de2a`'s),
+then this § was filled here. an-myst3 `70ae3d08f3` removes it (`git rm`). AN-MYST-2's report moved the same way
+(history `751cd46ac3`, blobs equal to `4e40bb6e60`'s) at the an-myst2 re-tip `fbfb5fe892`.
