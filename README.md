@@ -2,6 +2,9 @@
 
 > AI-agent working notes from developing [Archipelago-CC](https://github.com/PeerInfinity/Archipelago-CC): the reports, evidence and tools that its Claude Code sessions (mostly cloud sessions) wrote. This is not git history; the code is in Archipelago-CC.
 
+> LLMs did all the work. I just provided the prompts and did some testing.
+> — PeerInfinity
+
 Nothing here is needed to build, run or test Archipelago-CC. It is kept for provenance.
 
 ## Layout
