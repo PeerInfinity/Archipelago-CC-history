@@ -1,0 +1,5 @@
+# Local tool by-products; reports, evidence and their tools are committed as-is.
+node_modules/
+__pycache__/
+*.pyc
+.DS_Store
