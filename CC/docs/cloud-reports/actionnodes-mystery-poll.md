@@ -297,4 +297,41 @@ The procgen README and `docsIndex.js` were regenerated.
 
 `train_only` was not dispatched: no solverBot, hammer, fidelity, generator or `tileStep` file is touched.
 
-**At the final tip** (after the ONE merge of the main SHA holding AN-MYST-3): to follow.
+**At the final tip `37e0189e6c86877f01f80764108fc9ed41a8439c`**: the ONE merge of main `19d09110af` (train 259-r2), cleared by
+the planner, which holds AN-MYST-3 `70ae3d08f3`.
+
+What the merge brought in:
+- **Ancestry:** `git merge-base --is-ancestor 70ae3d08f3 19d09110af` → rc 0.
+- **Paths:** `git diff --name-only 70ae3d08f3 19d09110af` = `README.md` only, which is the AI-disclosure maintainer's line.
+  `git diff --name-only HEAD^1 HEAD` at the merge is also `README.md` only. No gitlink came in.
+- **Patch-id:** `git patch-id --stable` gives `81792af54de9380ea58890a1471189ef2310b406` for both the merge's incoming diff
+  and main's `70ae3d08f3..19d09110af`. The merge was clean, with no conflicts.
+
+Local checks at the tip:
+- `action-nodes-compile --check`: 4/4 byte-identical.
+- `check-procgen-docs`: ALL CHECKS PASSED.
+- `generate-procgen-reference --check`: 7 modules + 5 regions match.
+- Engine closure: md5 `6c8cd75145bdf58d2eed7d7cc9e6b512`, 42 files; closure ∩ (diff vs main) = 0 files.
+- Gitlinks vs main: exactly one, `frontend/modules/mystery-clue-game` `b1ac0042fa` → `072fb17865`.
+
+The README-only push ran ut's path gate only (46538919415: tests skipped). JSUT and TT did not fire, so ut, JSUT and TT
+were dispatched at this tip.
+
+| Gate | Run | Result |
+|---|---|---|
+| ut (dispatched, `full_matrix=false`) | 46539004218 | success |
+| JSUT (dispatched) | 46539007823 | success. Suite 31175 passed / 0 failed / 0 skipped; slow 469/469 |
+| TT (dispatched) | 46539011669 | success, every job. fast 148/148, bundled fast 148/148, playback-bot 27/27. `an-node-card` passed in both fast runs. The listed flake `mystery-playback-bot-loop-mode` passed. `frozen.head` = the tip in all three results files |
+| Seedling survey (route=both, shards=12) | 46538926886 | success. check-frontier rc=0, write-frontier rc=0. Vs main's 46326766540, per step: through-4.2 39/39 rows and route-only 29/29 rows (survey.json and route.json), 0 differences other than timings |
+| feature-checks and the five ×8s | carried from `c8b6e16bf6` (table above) | The planner ruled them carried: the merge touches no `actionNodes/`, `mysteryArchipelago/` or `playbackBot/` file, no pin and no substrates config |
+
+**Headroom at the final tip:**
+
+| Batch | Final tip | Code tip | Line |
+|---|---|---|---|
+| fast | 59.8% (358.9 s), graded OK | 58% | 60% |
+| bundled fast | 55% (332.7 s) | 57% | 60% |
+| playback-bot | 38% (225.2 s) | 37% | 60% |
+
+⚠ fast sits at the line on this run: 358.9 of 600 s, still graded OK, not WARN. The merge changed only README.md, so
+the +13 s over the code tip is runner variance, not this slice's rows. It is the fast batch's own margin to watch.
