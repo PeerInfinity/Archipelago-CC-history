@@ -335,3 +335,15 @@ were dispatched at this tip.
 
 ⚠ fast sits at the line on this run: 358.9 of 600 s, still graded OK, not WARN. The merge changed only README.md, so
 the +13 s over the code tip is runner variance, not this slice's rows. It is the fast batch's own margin to watch.
+
+**Train 261 re-merge (2026-12-01), final tip `4673234775ab6c01b080131fe54bc261a41410cf`:** a mechanical merge of main `2a7afd2961` (train 260, P2) onto `37e0189e6c`.
+- **Conflicts:** two, both generated: `docs/json/developer/procgen/README.md` and `procgenDocs/generated/docsIndex.js`. Took main's side, then regenerated with `generate-procgen-reference.mjs`. Their diff vs main is only this slice's `action-nodes.md` row (584,895 → 585,363 words).
+- **Substrates config:** auto-merged. Its incoming patch-id equals main's (`bf6795c2c9…`), and vs main it adds only this slice's 2 rows. The census pins were changed by neither side and hold.
+- **Paths:** `git diff --name-only 37e0189e6c 4673234775` = `git diff --name-only 19d09110af 2a7afd2961` (274 = 274; 0 extra either way).
+- **Local gates:** `--check` 4/4. generate-procgen-reference `--check` and check-procgen-docs pass. Closure md5 `6c8cd751…` with ∩ diff = 0. 1 gitlink vs main (mystery-clue-game → 072fb17865). Bounded vitest (docLinks, docsRender, actionNodes/): 19 files, 352 tests.
+- **CI:**
+  - ut 46556040563;
+  - JSUT 46556040695 (31238 passed, 0 failed; slow 469/469);
+  - TT 46556147832, every job green. Headroom: fast 56% (337.3 s), fast-bundled 58% (350.4 s), playback-bot 39% (233.9 s);
+  - feature-checks 46556151207: 13/13, 40%; the poll walk passed in 89.3 s.
+  - The ×8s and the survey carry (planner).
