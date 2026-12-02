@@ -3,7 +3,11 @@
 As built. Branch `cross1`:
 - `9e253bdf7c`: the code, the tests and the preset (on `origin/ledge2` `4dd93fc5f9`);
 - `f057feb3fc`: docs and the regenerated docs index;
-- **`0b51f02f70` (the tip):** the one merge of `origin/main` `a1606a00ea` (train 275, which landed LEDGE-2).
+- `0b51f02f70`: the merge of `origin/main` `a1606a00ea` (train 275, which landed LEDGE-2). Fully gated (§ CI at the 275 tip).
+- **`5760d038b0` (the final tip):** a second merge, of `origin/main` `10bab178cf` (train 276: fold + SC2 +
+  solve-ahead), because 276 landed before the slot request. js-29 (the queue owner) asked for it, and the planner
+  accepted it as merge-only.
+  - Train 276 overlaps cross1 only in the generated docs index, again regenerated. The re-record was byte-identical again.
   - The only conflicts were the generated docs index (README's `GENERATED` region and `docsIndex.js`). Both were resolved
     by taking main's side and regenerating.
   - At the merged tip, the re-record of `tile_kinds_demo` was **byte-identical** to cross1's preset (`git status` clean).
@@ -98,7 +102,10 @@ In `placeTileKinds`:
 
 After the in-app mutant, the preset was restored: `cmp` showed it equal and `--check` passed.
 
-## Gates at the merged tip `0b51f02f70` (local)
+## Gates at the merged tips (local)
+
+Run at `0b51f02f70` and again at `5760d038b0`, with the same results (the spoiler test, the row solo at 72.3 s with 5
+entries, and the 24 captured legs identical each time).
 
 - Producers: all 12 states `--check` rc=0. `ci-producer-checks`: 100 run, 0 red, 1 skipped, 0 known-red.
 - Engine closure: engineMd5 `8626ed2f79ca3dd501c2df8e0777e469` (42 files), unchanged. Closure ∩ diff = ∅. Gitlinks 0.
@@ -112,9 +119,20 @@ After the in-app mutant, the preset was restored: `cmp` showed it equal and `--c
   urlOverride)`.
 - `playback-bot-tile-kinds-demo` solo: **PASSED in 72.3 s**, 5 ledge entries seen (the capture shows 7).
 
-## CI at the final tip
+## CI at the final tip `5760d038b0`
 
-Every check below ran at **`0b51f02f70`**, the exact tip.
+| Check | Run | Result |
+|---|---|---|
+| unittests (push) | 46870951836 | success |
+| JavaScript Unit Tests (push) | 46870951622 | success. `ci-vitest-summary`: suite **31980 passed / 0 skipped / 0 failed**; slow battery 469/469 |
+| `train_only` JSUT (dispatch) | 46870947874 | success: Train-tier shards 1/3, 2/3, 3/3 |
+| TT (dispatch) | 46870955132 | success. Every batch HEADROOM OK: seedling-js 339.1 s of 600 (57%, the largest), seedling-wasm 278.7 s (46%), playback-bot 230.3 s (38%), seedling-js-solver 220.0 s (37%), fast 203.2 / 215.9 s, apworld 174.8 s (29%), incremental 130.5 s (22%) |
+| ×8 `playback-bot-tile-kinds-demo` | 46870951607 | **Rate: 8/8 passed** |
+| Seedling survey `route=both shards=12 through=end` | 46870958988 | success. 253 steps, 230 SOLVED / 23 REFUSED, **0 movers per step** both against main's `46804342120` and against the 275 tip's `46856964239` |
+
+## CI at the 275 tip `0b51f02f70`
+
+Every check below ran at **`0b51f02f70`**.
 
 | Check | Run | Result |
 |---|---|---|
