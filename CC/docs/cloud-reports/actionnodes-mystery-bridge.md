@@ -4,7 +4,7 @@ Session `actionnodes-mystery-bridge` (Opus), 2026-11-26/27, for planner `concept
 `an-myst1` on main `4f0be2e6a2` (trains 226 mystery-substrate and 229 AN-TIME-4 + mystery-play). Code commit
 `1ec9b28267`, screenshot `6e16c0e55b`, the re-init fix `8b200fe7bb` (§ 8b), then this report (report-only).
 
-## 1. Robert's rulings, in order
+## 1. The maintainer's rulings, in order
 
 - 2026-11-26, at launch: *"This may require further discussion."* (none of: the page's `questionSolved` or the goal
   node checks the goal; the page only; the goal node only). The slice was briefed to stop before the goal wiring.
@@ -15,7 +15,7 @@ Session `actionnodes-mystery-bridge` (Opus), 2026-11-26/27, for planner `concept
   slice (Recommended)"*. So AN-MYST-1 is the plumbing, and the world-side goal is AN-MYST-2 (§ 9; not licensed yet).
 
 So the goal behaviour built here is an **interim**, not the decision. It is marked everywhere as
-*"superseded by Robert's 2026-11-26 ruling (page questions are the locations, q.who the goal); the world-side goal is
+*"superseded by the maintainer's 2026-11-26 ruling (page questions are the locations, q.who the goal); the world-side goal is
 AN-MYST-2"*.
 
 ## 2. The mystery owners' answers, quoted
@@ -38,7 +38,7 @@ AN-MYST-2"*.
   mysteryArchipelago/. Read the code at a28357c67e, not main: 225 changes the three files you name."*
 - *"`mysteryBlockOf` returns null unless story is a string AND `locations` AND `items` are both objects. An empty
   `locations: {}` passes."* *"`solved` in the state is derived from `checkedLocations` through `locations`."*
-- *"⚠ Robert's standing ruling is no single-game code: key the gate on DATA in the block … not on the game being
+- *"⚠ The maintainer's standing ruling is no single-game code: key the gate on DATA in the block … not on the game being
   ActionNodes."* This turned the goal-gate choice (§ 6).
 
 **Planner (content-6)**, phase B: the base moved the game pin to `35bb7fe935` (train 229's mystery-play), so the

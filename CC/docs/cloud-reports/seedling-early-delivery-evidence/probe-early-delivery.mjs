@@ -2,7 +2,7 @@
 /**
  * seedling-early-delivery — AN ITEM THE SERVER SENDS BEFORE THE PAGE HAS FINISHED LOADING, ON BOTH RUNTIMES.
  *
- * ⚖ Robert 2026-11-18T15:36:30Z: *"Measure both wasm and js. I don't want either to drop items that arrive from the
+ * ⚖ the maintainer 2026-11-18T15:36:30Z: *"Measure both wasm and js. I don't want either to drop items that arrive from the
  * server early."* This probe is that sentence made measurable, on the REAL page: `seedling_playthrough` loaded by
  * `?rules=` into the full frontend, the flash panel mounting the wasm or the JS runtime page, the AP load delivering
  * its level set. The "server" is the AP inventory itself (`stateManagerProxy.addItemToInventory`): the sink the

@@ -1,7 +1,7 @@
 # Cloud report: `seedling-fidelity-wallflyercorpse`
 
 **Wave 45, one slice: `dangerMap.staticEnemyDanger` stops pricing a wallflyer the run no longer holds live, behind one
-new OFF key, `wallFlyerCorpseGone`.** Planner: `seedling-fidelity-planning-21`. ⚖ GO: Robert, 2026-11-15, *"GO: OFF key,
+new OFF key, `wallFlyerCorpseGone`.** Planner: `seedling-fidelity-planning-21`. ⚖ GO: the maintainer, 2026-11-15, *"GO: OFF key,
 flip later (Recommended)"*. No flip, no default change. Source finding: hammer's
 `seedling-hammer-wallflyer-gaps.md` (§2, §3, §9 hand-over 1).
 

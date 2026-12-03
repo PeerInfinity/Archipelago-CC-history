@@ -1,7 +1,7 @@
 // node replay.mjs <request.json> [variant]   — a captured L22 request solved as the worker does (jsRuntimeSolveWorker:
 // levelSourceFromAtlas(source.records) → solveAnytime({...tape, levelSource}, {passes})). variant mutates the request.
 import { readFileSync } from 'node:fs';
-const WT = '/home/robert/CC/Archipelago-CC-wt-hammer-connected-l22';
+const WT = `${process.env.HOME}/CC/Archipelago-CC-wt-hammer-connected-l22`;
 const { restoreRequest } = await import(`${WT}/scripts/procgen/seedlingSolveRequestCodec.js`);
 const { levelSourceFromAtlas } = await import(`${WT}/frontend/modules/seedlingDemo/atlasSource.js`);
 const { solveAnytime, ANYTIME_PASSES, replayTape } = await import(`${WT}/frontend/modules/seedlingDemo/jsRuntimeSolver.js`);

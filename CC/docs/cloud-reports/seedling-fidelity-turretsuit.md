@@ -1,6 +1,6 @@
 # seedling-fidelity-turretsuit — a Turret's body contact at its AS3 slot, and its "Suit" retaliation (wave 50)
 
-⚖ GO: Robert 2026-11-17 (planning-21's session), *"Turret suit contact (Recommended)"*, plus the launch GO for this brief.
+⚖ GO: the maintainer 2026-11-17 (planning-21's session), *"Turret suit contact (Recommended)"*, plus the launch GO for this brief.
 Scope: ONE new `contactFidelity` key, default OFF. No flip, no default change.
 
 | | |

@@ -26,7 +26,7 @@ was touched. Evidence: `CC/docs/cloud-reports/rules-remerge-fireguard-evidence/`
 | Any STOP | **None.** No unexpected row moved, every mover moved, and no seed-1 sphere moved | the walks above |
 
 No game witness was run. The slice changes no logic, and the source branch's GAME verdicts (L73 ×2 GAME NO with Fire, Sword GAME YES;
-L100 accepted by Robert) carry over unchanged, because the movers are byte-for-byte the same rows.
+L100 accepted by the maintainer) carry over unchanged, because the movers are byte-for-byte the same rows.
 
 ## Conflict resolution (merge `59323db7`)
 

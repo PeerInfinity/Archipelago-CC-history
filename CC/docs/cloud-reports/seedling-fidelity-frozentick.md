@@ -1,6 +1,6 @@
 # seedling-fidelity-frozentick — what runs under the freeze runs on the model's frozen frames too (wave 53)
 
-⚖ GO: Robert 2026-11-18 (planning-22's session), *"W53: frozen-tick gaps (Recommended)"*, plus the launch GO for this
+⚖ GO: the maintainer 2026-11-18 (planning-22's session), *"W53: frozen-tick gaps (Recommended)"*, plus the launch GO for this
 brief. Scope: ONE new `contactFidelity` key, default OFF, and one ON-branch change inside wave 51's `pickupTickFreeze`
 (the beam tower on a texted pickup's T). No flip, no default change.
 

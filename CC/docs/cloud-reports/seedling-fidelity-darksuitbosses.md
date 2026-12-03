@@ -1,6 +1,6 @@
 # seedling-fidelity-darksuitbosses — the dark suit's retaliation into a boss (wave 48)
 
-⚖ GO: Robert 2026-11-16 (planning-21's session), *"Dark Suit boss arms (Recommended)"*, plus the launch GO for this
+⚖ GO: the maintainer 2026-11-16 (planning-21's session), *"Dark Suit boss arms (Recommended)"*, plus the launch GO for this
 brief. Scope: ONE new `contactFidelity` key, default OFF, declaring the `"Suit"` retaliation of the four boss arms from
 the AS3. No flip, no default change.
 

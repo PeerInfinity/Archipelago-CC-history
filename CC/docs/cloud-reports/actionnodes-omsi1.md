@@ -3,7 +3,7 @@
 Session `an-omsi1` (Opus), 2026-11-24, for planner `concept-library-content-planning-5`. Branch `an-omsi1`, base
 `origin/main` `fd65b004a8`. Code commit `b17370c25d`; this report is the commit after it.
 
-**Robert's rulings** (2026-11-24, before 17:22:27Z): Q1–Q7 of the AN-OMSI-D design, all as recommended. Q7: *"Launch
+**The maintainer's rulings** (2026-11-24, before 17:22:27Z): Q1–Q7 of the AN-OMSI-D design, all as recommended. Q7: *"Launch
 AN-OMSI-1, then replan"*. The town's numbers (Q1–Q5) are ruled; here they are only a **test fixture**.
 
 ## What changed
@@ -145,4 +145,4 @@ cannot be in the commit they ran on.
 ## Next
 
 AN-OMSI-2 (the town graph under `graphs/` + a committed preset `action_nodes_omsi_town`, its own preset train), after
-the replan Robert asked for (Q7).
+the replan the maintainer asked for (Q7).

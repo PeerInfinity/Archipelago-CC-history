@@ -4,7 +4,7 @@ Branch `content-gen2`, based on the frozen GEN-1 tip `origin/content-gen1` `1d54
 GEN-2. The brief is the planner's GEN-2 prompt, plus the queue owner's addition (a preset train: the rosters base →
 tip, the preset-identity proof, and one merge of main after train 195).
 
-⚖ Rulings in force (Robert, 2026-11-22):
+⚖ Rulings in force (the maintainer, 2026-11-22):
 - Q2: the first demo uses a new small pack that a demo world names under "what exists"; the `meta` theme is unchanged.
 - Q3: `generate: true` only. Q4: "what exists" packs only, never a theme. Q8: a per-room mix.
 

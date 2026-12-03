@@ -1,6 +1,6 @@
 # seedling-fidelity-nestedfreeze — a pickup ceremony that starts inside a rock's freeze span (wave 57)
 
-⚖ GO: Robert 2026-11-23 (planning-23's session), *"W57: nested freeze (Recommended)"*, plus the launch GO for this brief.
+⚖ GO: the maintainer 2026-11-23 (planning-23's session), *"W57: nested freeze (Recommended)"*, plus the launch GO for this brief.
 Scope: ONE new `contactFidelity` key, default OFF. No flip, no default change, and no change to any existing key's ON
 branch. Wave 56's interim refusal is replaced under this key only.
 

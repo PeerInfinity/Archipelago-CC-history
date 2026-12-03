@@ -4,7 +4,7 @@ Branch `hfix` in `Archipelago-CC-wt-hfix`, based on `origin/tapick` `789025a23a`
 `procgenCore/hashIndex.js`). The pre-merge tip is `586dd9e59b`. **Merged tip and CI: see § Gates at the merged tip
 (filled in when TAPICK-1 lands).**
 
-⚖ Robert, 2026-12-03T16:36:02Z (via the liaison): **"Fix both (Recommended)"**. D1 and D2 are fixed together with one
+⚖ the maintainer, 2026-12-03T16:36:02Z (via the liaison): **"Fix both (Recommended)"**. D1 and D2 are fixed together with one
 `tile_kinds_demo` re-record. Furnished rooms go 6 → 5 (Overworld and WhiteCastlePreVaultPeek lose their tiles,
 BlackCastleVault gains some), every placed cell moves, and logic is unchanged.
 ⚖ Planner ruling (planning-9): (a) CROSS-1's floor re-pinned 30 → 15 (test only). See § The red.

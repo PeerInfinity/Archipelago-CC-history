@@ -1,6 +1,6 @@
 # seedling-fidelity-releasepickup — the updates inside a freeze's dead span (wave 56)
 
-⚖ GO: Robert 2026-11-21 (planning-23's session), *"Launch W56 now (Recommended)"*, plus the launch GO for this brief.
+⚖ GO: the maintainer 2026-11-21 (planning-23's session), *"Launch W56 now (Recommended)"*, plus the launch GO for this brief.
 Scope: ONE new `contactFidelity` key, default OFF, covering wave 54's and 55's last freeze-edge hand-overs. No flip, no
 default change, no change to any existing key's ON branch.
 

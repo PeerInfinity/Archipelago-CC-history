@@ -1,6 +1,6 @@
 # Seedling fidelity WANDENEMYBODIES (wave 68) — `wandShotEnemyBodies`
 
-Session `seedling-fidelity-wandenemybodies` (planner `seedling-fidelity-planning-26`, wave 68). ⚖ GO: Robert, 2026-11-26
+Session `seedling-fidelity-wandenemybodies` (planner `seedling-fidelity-planning-26`, wave 68). ⚖ GO: the maintainer, 2026-11-26
 (*"All of these in parallel, if possible."* — the six-body wave), and the launch GO.
 
 | | |

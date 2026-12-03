@@ -1,12 +1,12 @@
 # seedling-js-item-live-delivery — host deliveries are written into the LIVE run on the JS runtime; no room rebuild
 
-Cloud slice (⚖ Robert 2026-11-18T01:41:07Z, *"Live apply, no rebuild (Recommended)"*): cure A of
+Cloud slice (⚖ the maintainer 2026-11-18T01:41:07Z, *"Live apply, no rebuild (Recommended)"*): cure A of
 `CC/docs/cloud-reports/seedling-js-item-reboot-diagnosis.md` (on `origin/claude/seedling-item-reload-diagnosis-7zosnt`
 @ `6f5f14492e`), held to `seedling-fidelity-planning-22`'s eight conditions. BASE `ed92d80127` (origin/main). The
 harness pinned the branch **`claude/seedling-js-item-live-delivery-p2enz8`**; there is no `seedling-js-item-live-delivery`
 branch. Evidence: `CC/docs/cloud-reports/seedling-js-item-live-delivery-evidence/`.
 
-## Summary for Robert
+## Summary for the maintainer
 
 Both of your reports are fixed on the JS runtime. When the AP server sends an item back, the JS page now writes it into
 the room you are standing in, the way the game's setters write the save. It no longer builds the room again.

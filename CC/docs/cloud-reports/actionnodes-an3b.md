@@ -6,7 +6,7 @@ Slice AN-3b of the ActionNodes substrate (content sets arc). Session `actionnode
 - Click-actions owner: `archipelago-cc-23`.
 
 Rulings it builds on:
-- **Robert, 2026-11-17T21:35:22Z:** "I want to add a separate button on the repeatable nodes to perform all remaining.
+- **The maintainer, 2026-11-17T21:35:22Z:** "I want to add a separate button on the repeatable nodes to perform all remaining.
   The default click action should be to perform once. I don't want to add a right click action."
 - **The 2026-11-18 replan:** AN-3a's two limits are folded in.
 - **The planner's rulings in this slice:**

@@ -11,7 +11,7 @@ As built. Branch `ledge1`, final tip **`ea702956e6`**:
 
 No preset moves. No engine-closure file is touched. Gitlinks 0.
 
-⚖ Robert, 2026-12-01 (via user-decisions-liaison-8):
+⚖ the maintainer, 2026-12-01 (via user-decisions-liaison-8):
 - Q1 "A per-spot pick";
 - Q2 "Keep its direction";
 - Q3 "Launch LEDGE-1".

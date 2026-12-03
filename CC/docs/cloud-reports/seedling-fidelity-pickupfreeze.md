@@ -1,6 +1,6 @@
 # seedling-fidelity-pickupfreeze — a pickup's first frame freezes the families that update after it (wave 51)
 
-⚖ GO: Robert 2026-11-17 (planning-21's session), *"Pickup turret freeze (Recommended)"*, plus the launch GO for this brief
+⚖ GO: the maintainer 2026-11-17 (planning-21's session), *"Pickup turret freeze (Recommended)"*, plus the launch GO for this brief
 (planning-22's session). Scope: ONE new `contactFidelity` key, default OFF. No flip, no default change.
 
 | | |

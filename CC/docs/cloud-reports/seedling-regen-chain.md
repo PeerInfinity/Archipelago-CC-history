@@ -2,9 +2,9 @@
 
 Branch `claude/seedling-regen-chain-command-y2p5fp`. The harness pinned this branch name, so the brief's
 `seedling-regen-chain` was not used. Base `origin/main` = **`d3f74f4978`** (`train: unbounded-grid-s2 56888ee976`).
-Launcher: js-21. Ruling: ⚖ Robert 2026-11-17T21:42:18Z, *"Regen-chain command (Recommended)"*.
+Launcher: js-21. Ruling: ⚖ the maintainer 2026-11-17T21:42:18Z, *"Regen-chain command (Recommended)"*.
 
-## Summary for Robert
+## Summary for the maintainer
 
 `node scripts/procgen/regen-seedling.mjs` now runs the Seedling playthrough's ten producer steps in the order
 recorded in `d416af4243`. That is the 8 steps from the step map, plus the template and the host settings, which run

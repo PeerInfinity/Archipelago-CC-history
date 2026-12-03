@@ -1,6 +1,6 @@
 # rule-engine-worker-load-failure: a named load failure when the worker's loadRules throws (option A)
 
-⚖ **Robert, 2026-11-01**: "A: named failure (Recommended)". Asked in `user-decisions-liaison`; js-15 verified it in
+⚖ **the maintainer, 2026-11-01**: "A: named failure (Recommended)". Asked in `user-decisions-liaison`; js-15 verified it in
 that session's transcript. The spec is `rule-engine-catch-and-report.md` § *WORKER ERROR INVESTIGATION*, §4 A.
 Options B and C, and C1 (`modeDataLoader`'s silent fallback), are out of scope and untouched.
 

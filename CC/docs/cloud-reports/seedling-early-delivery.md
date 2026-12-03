@@ -1,6 +1,6 @@
 # seedling-early-delivery — an item the server sends before the Seedling page has finished loading is not dropped, on wasm or JS
 
-Cloud slice for js-21 (`seedling-js-planning-21`). ⚖ Robert, 2026-11-18T15:36:30Z: *"Measure both wasm and js. I don't
+Cloud slice for js-21 (`seedling-js-planning-21`). ⚖ the maintainer, 2026-11-18T15:36:30Z: *"Measure both wasm and js. I don't
 want either to drop items that arrive from the server early."* The target: **neither runtime drops an early server item;
 an early item is applied once loading finishes, exactly once.** fidelity-22 reviews.
 
@@ -12,7 +12,7 @@ an early item is applied once loading finishes, exactly once.** fidelity-22 revi
   ran headless logic-only (`HEADLESS_LOGIC_ONLY_ARGS`), as `probe-seedling-seal-delivery.mjs` does.
 - **Evidence:** `CC/docs/cloud-reports/seedling-early-delivery-evidence/`.
 
-## Summary for Robert
+## Summary for the maintainer
 
 **The wasm runtime dropped nothing.** On the real page, an early item reached the game in every window I could drive:
 before the panel opened, before ▶ Start, during the AP load, and in the same moment as a teleport. The game's own

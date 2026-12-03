@@ -4,7 +4,7 @@ Branch `content-gen4`, based on `origin/main` `e6e571c4b2`. The design is GEN-D'
 is the planner's GEN-4 prompt.
 
 ⚖ Rulings in force:
-- Robert, 2026-11-25 (via liaison-6): "AN-TIME-4 and GEN-4 in parallel (Recommended)".
+- The maintainer, 2026-11-25 (via liaison-6): "AN-TIME-4 and GEN-4 in parallel (Recommended)".
 - GEN-1's rulings (Q1 to Q8), and GEN-3's planner ruling A (law (d) strict and local), unchanged.
 - Planner (content-5), 2026-11-25, on this slice's STOP (§ 6.1): **APPROVED**, use the gate-aware (a) and (c), on four
   conditions: (1) pin that with no entry gate the walk is `computeLongestShortestPath`, over committed rooms, with a

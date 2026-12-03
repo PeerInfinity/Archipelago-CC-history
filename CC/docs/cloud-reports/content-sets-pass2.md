@@ -5,7 +5,7 @@ js-21, frozen). The design is PASS-D's (`content-sets-passability-design.md` § 
 is the planner's PASS-2 prompt. The PASS-1 report is `content-sets-pass1.md`.
 
 ⚖ Rulings in force:
-- Robert, 2026-11-18: "One per slice", "Pack declares, world copies", "Separate, no lying looks".
+- The maintainer, 2026-11-18: "One per slice", "Pack declares, world copies", "Separate, no lying looks".
 - Planner, 2026-11-19: the `tileKinds` entry bakes `pass: "needs"` + `needs: <mechanic concept id>`. The obstacle id is
   DERIVED from the cell, not stored. The round trip, the drift report and `withTileKinds` check the gate by name.
   Erasing removes exactly that obstacle, and painting over the cell is refused.

@@ -7,7 +7,7 @@ main was not merged. Wasm page `seedling_bot_ap_p4g`, headless logic-only channe
 No pointer moved. Nothing under `worlds/seedling/`, `vendor/seedling`, `.github/`, the solver, `levelRun` or `CONTACT_FIDELITY`
 changed.
 
-## ⛔ ONE STOP, on L100. Robert rules (details in § L100)
+## ⛔ ONE STOP, on L100. The maintainer rules (details in § L100)
 
 The rule as built drops Fire from L100 `r4c10 → r2c3` (the flyer). On the game, Fire only **enters r2c3 hit-free**: the player is
 in c7 r2 at **t301 with 0 hits**. The brief's stop "the rule drops Fire from a row the game crosses with Fire only" therefore
@@ -141,7 +141,7 @@ The model agrees within a tick on the hits it predicts (`runs/l100-model.log`, `
     damages only by its standing drop.
   - The walk on to r2c3's exit is hit for **both** arms on my tapes, by the jellyfish in the waterfall column. It is not faster
     (so not a guard), but Fire cannot kill it, while a swinging Sword could (not attempted).
-- **The ruling Robert owes** (I did not pick one):
+- **The ruling the maintainer owes** (I did not pick one):
   1. **Accept the drop.** Read "crossing" as reaching the region's exit, which the flyer and jellyfish together make NO for Fire
      on every attempt here. Logic-neutral (r4c10 has no arrival). Nothing to change.
   2. **Keep L100's Fire** with a derived refinement: a body whose contact does not damage (`CHASERS[tag].contactHits === false`,

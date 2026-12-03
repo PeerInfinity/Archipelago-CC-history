@@ -8,7 +8,7 @@ updating the default graphics."*
 existing world field can carry a pack-declared tile kind without a generator change or a new field**, so, as the brief
 says, the slice STOPS there. Part 4's proof is therefore done at the level of the lookup and the chain, over a
 test-only fixture pack. No painter places a pack kind. The placement options are in § 3, for the planner to take to
-Robert.
+the maintainer.
 
 ## Commits
 
@@ -75,7 +75,7 @@ Where could a world carry a new tile kind?
 | `things` | **No** | (a) It is explicitly not a tile. Its schema says *"NOT an AP check and not a tile"*, and `mazeThings.js` cites the user's 2026-11-14 ruling. (b) The generator picks a holder only from concepts that have a `look` (`MAZE_CONTENT_ROLES.object.needs.look`), and `regionThings` bakes `look.color`, so a thing always has its own draw and the chain's base step could never be reached. A look-less kind is never placed. (c) It is one per region, look-only, and read on walk-on |
 | A new field | Yes, but it is a new world field plus a generator (or editor) writer | § 3.1 |
 
-### 3.1 The placement options for Robert
+### 3.1 The placement options for the maintainer
 
 **A. A new optional field, e.g. `tileKinds: [{x, y, kind}]` (kind = the pack concept key).** This follows the `things`
 pattern, so it stays outside the engine closure. It touches:
@@ -103,11 +103,11 @@ step that lets a person see a pack kind in a real world.
 **C. Re-rule `things`.** Let a thing whose concept declares a `base` and has no `look` be chosen and drawn through the
 chain (art → base → placeholder). It touches `MAZE_CONTENT_ROLES.object.needs` (eligibility: a generator change),
 `regionThings` (tolerate no look), the thing schema (`color` is already optional), and `mazeThingOverlay`
-(route through `drawMazeTile`). ⛔ It contradicts the 2026-11-14 ruling that a thing is not a tile, so only Robert
+(route through `drawMazeTile`). ⛔ It contradicts the 2026-11-14 ruling that a thing is not a tile, so only the maintainer
 can choose it.
 
 My recommendation is **B, then A**: one new optional field, written first by the editor (no generation rule to
-design), then by a generator rule once Robert has ruled on which concepts qualify, how many per region, and the
+design), then by a generator rule once the maintainer has ruled on which concepts qualify, how many per region, and the
 base-vs-passability point.
 
 ## 4. The proof (at the level the stop allows)

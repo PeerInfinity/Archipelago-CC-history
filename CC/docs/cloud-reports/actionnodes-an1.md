@@ -57,7 +57,7 @@ never performed (its exits are open in every loop, as the design's start gate sa
     "sources": {
       "actionnodes-design": { "type": "model", "model": "claude-fable-5-2", "date": "2026-11-15",
         "session": "actionnodes-design",
-        "approved": { "by": "Robert", "date": "2026-11-15", "ruling": "A14: accepted for initial testing, details adjustable" } },
+        "approved": { "by": "the maintainer", "date": "2026-11-15", "ruling": "A14: accepted for initial testing, details adjustable" } },
       "do-chores-change": { "type": "model", "model": "claude-fable-5-2", "date": "2026-11-15",
         "session": "actionnodes-design", "note": "Do Chores made repeatable (5 mana, Gold +3, limit 2); …" },
       "an1-boost-mana": { "type": "model", "model": "claude-opus-5-5", "date": "2026-11-15",

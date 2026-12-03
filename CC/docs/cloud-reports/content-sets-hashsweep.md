@@ -4,7 +4,7 @@ As built. A probe only: nothing was changed or committed in Archipelago-CC, and 
 Measured at `origin/main` `06ff24b174` (submodules: shared `25e7034`, bulletml-dodge `97b0db2`, mystery-clue-game
 `623de26`), in the worktree `Archipelago-CC-wt-hashsweep`. The scratch scripts are below (§ Scripts); none is committed.
 
-⚖ Robert, 2026-12-03T16:14:03.581Z (via user-decisions-liaison-9), Q2 "Next": **"Sweep for other % n picks"**.
+⚖ the maintainer, 2026-12-03T16:14:03.581Z (via user-decisions-liaison-9), Q2 "Next": **"Sweep for other % n picks"**.
 
 ## Why even n is a hard tie (the mechanism, so the table reads)
 

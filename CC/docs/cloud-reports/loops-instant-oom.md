@@ -1,6 +1,6 @@
 # LOOPS-I1 — Loop mode under Instant: an action the pool cannot afford drains and fails, as at normal speed
 
-Branch `loops-instant-oom`. Planner: concept-library-content-planning-3. ⚖ Robert 2026-11-21 ("Fix Loops Instant mode").
+Branch `loops-instant-oom`. Planner: concept-library-content-planning-3. ⚖ the maintainer 2026-11-21 ("Fix Loops Instant mode").
 
 ## The measured table
 

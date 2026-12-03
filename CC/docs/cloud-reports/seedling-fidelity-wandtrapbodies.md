@@ -1,6 +1,6 @@
 # Seedling fidelity WANDTRAPBODIES (wave 67) — `wandShotTrapBodies`
 
-Session `seedling-fidelity-wandtrapbodies` (planner `seedling-fidelity-planning-25`, wave 67). ⚖ GO: Robert, 2026-11-26
+Session `seedling-fidelity-wandtrapbodies` (planner `seedling-fidelity-planning-25`, wave 67). ⚖ GO: the maintainer, 2026-11-26
 (*"Draft W67 brief (Recommended)"*), and the launch GO.
 
 | | |

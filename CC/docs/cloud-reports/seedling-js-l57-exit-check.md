@@ -1,9 +1,9 @@
 # seedling-js-l57-exit-check — the JS runtime accepts the exit a boss fight adds (L57's mouth, L69's Lights exit)
 
-Cloud slice for `seedling-js-planning-24` (js-24). ⚖ Robert 2026-11-27T22:53:56Z (via `user-decisions-liaison-6`): *"Fix the L57
+Cloud slice for `seedling-js-planning-24` (js-24). ⚖ the maintainer 2026-11-27T22:53:56Z (via `user-decisions-liaison-6`): *"Fix the L57
 exit check (Recommended)"*. The clock was not touched (not licensed).
 
-## Summary for Robert
+## Summary for the maintainer
 
 **What was wrong.** Level 57 has no door of its own. You leave it through the Tentacled Beast's mouth, a teleporter the game
 creates only when the beast dies (`TentacleBeast.as:211-214`). The JS runtime only accepted an exit whose tile has a door that is

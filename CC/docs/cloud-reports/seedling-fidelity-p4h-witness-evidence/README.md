@@ -2,7 +2,7 @@
 
 Recorded LOCALLY on the p4h game (`seedling_bot_ap_p4h`, wasm a335206) on the headless logic-only channel
 (`__swfGpu.lost == 1`), a fresh page per tape, at the p4h port tip 723e3c4476. These are evidence, not fixtures:
-nothing here is enrolled in a test. Re-records into `fixtures/` each need Robert's OK.
+nothing here is enrolled in a test. Re-records into `fixtures/` each need the maintainer's OK.
 
 ## TentacleBeast (`tb-recordings/`, from `probe-seedling-bosskills.mjs --record`, `SEEDLING_PAGE=seedling_bot_ap_p4h`)
 Each file is a witness in the `fixtures/tentaclebeast-witness/` shape (`tape` + per-tick `samples`). Compared by

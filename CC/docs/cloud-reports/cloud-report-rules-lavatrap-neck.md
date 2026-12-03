@@ -6,7 +6,7 @@ Branch `claude/rules-lavatrap-neck-nw7jl5`, from `origin/land/rules-move-firegua
 Nothing under `worlds/seedling/`, `vendor/seedling` or `.github/` was touched. There is no solver, `levelRun`,
 `CONTACT_FIDELITY`, AS3 or level-data change.
 
-⚖ Robert (2026-11-17, direct): "T wired + K measured, 2 parallel". This slice is the wired T. K is not in it.
+⚖ the maintainer (2026-11-17, direct): "T wired + K measured, 2 parallel". This slice is the wired T. K is not in it.
 
 Evidence is in `CC/docs/cloud-reports/rules-lavatrap-neck-evidence/` (`runs/`, `tools/`, `tapes/`). Base measurements were
 taken in a detached worktree at `2b66279e52`, on the same box.
@@ -188,7 +188,7 @@ The delivered-set ids and the identity digests did not move: no level data chang
 
 ## Re-merge onto main
 
-Slice `rules-remerge-lavatrap`, branch `claude/rules-lavatrap-neck-remerge-h0n800`. ⚖ Robert (2026-11-18, direct): "Proceed to landing".
+Slice `rules-remerge-lavatrap`, branch `claude/rules-lavatrap-neck-remerge-h0n800`. ⚖ the maintainer (2026-11-18, direct): "Proceed to landing".
 A mechanical re-merge: resolution and regeneration only. No rule, producer, solver, `levelRun`, `CONTACT_FIDELITY` or level-data
 change. Nothing under `worlds/seedling/`, `vendor/seedling` or `.github/` was touched, and no submodule pointer moved.
 Evidence: `CC/docs/cloud-reports/rules-remerge-lavatrap-evidence/runs/`.
@@ -199,7 +199,7 @@ Evidence: `CC/docs/cloud-reports/rules-remerge-lavatrap-evidence/runs/`.
 | Conflicts | **18 files**: 15 generated (main's side, then regenerated), 3 hand-written test pins (both slices kept) | § Conflicts |
 | Movers vs main, all three presets | **Exactly the branch's 4, in each.** The route diff against main is **byte-identical to the source's own route diff** against its base | `route-diff-*.txt` |
 | Rows moved outside L76/L77/L78 | **None.** Outside those levels only atlas-id restamps move (plus, in the maze, its embedded sphere log's same name-only line) | `keywalk-*.txt` |
-| Seed 1 | `_Spoiler.txt` **byte-identical to main**. `_sphere_log.jsonl` differs in **exactly one line**: sphere 11.7's `new_accessible_regions`, the name-only change Robert ruled is not a sphere move | `seed1-sphere-log-diff.txt` |
+| Seed 1 | `_Spoiler.txt` **byte-identical to main**. `_sphere_log.jsonl` differs in **exactly one line**: sphere 11.7's `new_accessible_regions`, the name-only change the maintainer ruled is not a sphere move | `seed1-sphere-log-diff.txt` |
 | Derived-rule table | 108 rows / 51 regions / 6 excluded → **106 / 50 / 6**. Only L77's rows move, the same three as on T's base. CERT 1/16/0. `composedDisagrees` 0 | `probe-tip.log` |
 | engineMd5 | **`bec369878feb67081187edca62baa951`** (42 files), unchanged | `--print-engine-closure` |
 | Two-grid split | **Identical to the source's output**: L77 5 cells, L78 23 cells, every one a rule-T disc cell. 0 pushables and 0 rocks in either level | `two-grids.txt` |

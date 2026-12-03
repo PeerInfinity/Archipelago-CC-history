@@ -5,7 +5,7 @@ As built. Branch `tapick` (origin, pushed):
 - `6a221ad529`: the ONE merge of `origin/main` `b83b7b372e` (train 288, fidelity-stays-fixtures). Clean.
 - **`789025a23a` (the final tip):** comments, doc and one test title only. It corrects a claim of mine (§ *Correction*).
 
-⚖ Robert, 2026-12-03T07:59:09.544Z (via user-decisions-liaison-9), "Next": **"Text adventure pick fix (Recommended)"**.
+⚖ the maintainer, 2026-12-03T07:59:09.544Z (via user-decisions-liaison-9), "Next": **"Text adventure pick fix (Recommended)"**.
 
 ⚖ Planner (concept-library-content-planning-9), after Phase A:
 - **§1 accepted:** both picks are measurably worse at the real counts, so both are fixed.

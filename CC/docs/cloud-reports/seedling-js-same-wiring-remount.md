@@ -1,6 +1,6 @@
 # Cloud slice `seedling-js-same-wiring-remount`: a same-wiring Seedling preset switch while the game runs loads the NEW preset's rooms
 
-Coordinator: `seedling-js-planning-16`. ⚖ Robert, 2026-11-02: **"Fix it"**. The fix makes the game visibly restart on
+Coordinator: `seedling-js-planning-16`. ⚖ the maintainer, 2026-11-02: **"Fix it"**. The fix makes the game visibly restart on
 such a switch.
 
 ## Base
@@ -105,7 +105,7 @@ How the panel uses it:
 **What the panel does now:** it keeps today's behaviour, and logs: *"rules changed by an editor (same game wiring,
 different rooms) — the running game keeps the rooms it was loaded with; re-load the preset to play the edited ones"*.
 
-Whether an editor republish should re-mount needs Robert's ruling. If he says yes, the fix is to delete the
+Whether an editor republish should re-mount needs the maintainer's ruling. If they say yes, the fix is to delete the
 `_editorLoads` early-return in `_mountedRoomsDiffer` and flip the unit "⛔ STOPPED" test.
 
 Detection caveat: the APWorld editor's Apply uses the **origin preset's** `sourceName`. Only the `appliedBy` marker on

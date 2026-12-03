@@ -1,6 +1,6 @@
 # Cloud report: `seedling-fidelity-p4hport`: the JS model on the p4h build
 
-One slice of the Seedling model-fidelity arc (planner `seedling-fidelity-planning-23`). ⚖ GO: Robert, 2026-11-22T23:40Z.
+One slice of the Seedling model-fidelity arc (planner `seedling-fidelity-planning-23`). ⚖ GO: the maintainer, 2026-11-22T23:40Z.
 
 - **Start:** `e53aea23be3291b47c327ac16d2a4f6c6c4478f2` (P1, `seedling-p4h-beside`; wasm gitlink `a3352067`, not touched).
 - **Harness branch:** `claude/seedling-js-p4h-port-0bnbbr`. There was no re-merge or rebase.

@@ -4,7 +4,7 @@ Session `actionnodes-time-design` (Opus), 2026-11-25, for planner `concept-libra
 `an-time1`, base `origin/main` `73c96473f5`. Code commit `8c909c4332`; this report is the commit after it. The design is
 the AN-TIME-D session's own (`actionnodes-time-design`, in the planning notes).
 
-**Robert's rulings** (2026-11-25, collected before 03:56:16Z by liaison-5), verbatim where they bear on this slice:
+**The maintainer's rulings** (2026-11-25, collected before 03:56:16Z by liaison-5), verbatim where they bear on this slice:
 - *"Yes to Q1, Q2 and Q3 (Recommended)"*:
   - a window counts from the time spent this loop;
   - an early arrival waits and pays the time;
@@ -132,5 +132,5 @@ Counts measured by running the file's own bodies with a printing `expect`.
   (from `perform`) for its gate, and leave the event items to the logic.
 - **The wait in the Loops queue** (a `wait` verb priced by params, with no region-XP discount); the clock in the node
   card and the Resources panel; the pool-name labels (the design's 24 strings).
-- **The "completed before" marker and the minimal history** (Robert's Q6 ruling).
+- **The "completed before" marker and the minimal history** (the maintainer's Q6 ruling).
 - `needs.solved` (a flag from outside) has a model hook (`applyKnowledge`) and no logic source.

@@ -1,6 +1,6 @@
 # Cloud report: `rules-remerge-wand-nohit`
 
-Branch `claude/rules-remerge-wand-nohit-1r2pa4`. Ruling: Robert (direct, 2026-11-16), *"Cloud re-merge ×2"*. Planner: `seedling-rules-planning-8`.
+Branch `claude/rules-remerge-wand-nohit-1r2pa4`. Ruling: the maintainer (direct, 2026-11-16), *"Cloud re-merge ×2"*. Planner: `seedling-rules-planning-8`.
 
 This is a MECHANICAL re-merge of `claude/rules-nohit-wand-crosscheck-2tul2m` onto main. It adds no new logic.
 

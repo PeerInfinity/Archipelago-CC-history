@@ -1,6 +1,6 @@
 # seedling-fidelity-owlsuit — the Owl's body contact at its AS3 slot, and his "Suit" retaliation (wave 49)
 
-⚖ GO: Robert 2026-11-17 (planning-21's session), *"Owl suit contact (Recommended)"*, plus the launch GO for this brief.
+⚖ GO: the maintainer 2026-11-17 (planning-21's session), *"Owl suit contact (Recommended)"*, plus the launch GO for this brief.
 Scope: ONE new `contactFidelity` key, default OFF. No flip, no default change.
 
 | | |

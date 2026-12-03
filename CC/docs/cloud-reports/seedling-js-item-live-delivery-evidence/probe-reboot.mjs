@@ -110,7 +110,7 @@ if (CASE === 'l40' || CASE === 'l40-control') {
     out.snaps.push(snap('after 1800 idle ticks'));
 } else if (CASE === 'l39' || CASE === 'l39-control') {
     // The room is solved by the committed tape `r5-shaft` (three fire blocks on the three lock buttons), which ends
-    // one tile from `totempart 2`. Then the player steps left onto it, as Robert did.
+    // one tile from `totempart 2`. Then the player steps left onto it, as the maintainer did.
     rt.queueItems([newGame(39, 144, 608)]);
     tick();
     out.tape = { load: rt.game.botLoadTape(readFileSync(join(R, 'seedlingDemo/fixtures/tapes/r5-shaft.json'), 'utf8')), start: rt.game.botStart() };

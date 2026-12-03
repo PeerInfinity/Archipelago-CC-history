@@ -4,7 +4,7 @@ Branch `content-gen3`, based on `origin/main` `5ab77cf981`. The design is GEN-D'
 The brief is the planner's GEN-3 prompt.
 
 ⚖ Rulings in force:
-- Robert, 2026-11-24: "GEN-3, needs tiles (Recommended)".
+- The maintainer, 2026-11-24: "GEN-3, needs tiles (Recommended)".
 - GEN-1's rulings (Q1 to Q8), unchanged.
 - Planner, 2026-11-24, on this slice's STOP (§ 6.1): take **A**. Law (d) stays strict and local, as designed. The
   `s5-swim-pool` pool becomes the "rejected by (d)" pin, and the "accepted" pin moves to a fixture pocket room.

@@ -10,7 +10,7 @@ slice's licence.
   `seedling_bot_ap_p4g`, headless logic-only, `scripts/serve-nocache.py 8000`.
 - Bootstrap: `session_bootstrap.sh --all` → READY. pip's step FAILED (`/root/CC/pip.log`) and nothing here needed it.
 
-## Robert's remark: was it already measured?
+## The maintainer's remark: was it already measured?
 
 **No.** The existing witness, `fixtures/secondary-use-witness/secuse-l73-622-xc.json` (SECUSE W0, seedling-js-xc-model),
 is leg 622: L73 arriving from L74, `up` held, and on t0 nothing / X / C / X+C. That measures the **X+C same-tick

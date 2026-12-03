@@ -19,7 +19,7 @@ Every file sits at the same relative path it had in the main repo, so a citation
 
 ## Provenance
 
-Moved out of the main repo on 2026-11-29 (slice `h-ap1-history-repo`, from main 1e1d62594e). The blob ids were checked identical to the main repo's `git ls-tree` before the originals were removed. The main repo's `git log` is the history of everything here up to that date; this repo's log starts at the move.
+Moved out of the main repo on 2026-11-29 (slice `h-ap1-history-repo`, from main 1e1d62594e). The blob ids were checked identical to the main repo's `git ls-tree` before the originals were removed. The main repo's `git log` is the history of everything here up to that date; this repo's log starts at the move. The 2026-12-03 commit "Personal-info scrub: 'the maintainer', ~ paths, <scratchpad>" then replaced the maintainer's first name and absolute home paths in 104 files, so from that commit on those blobs differ from the main repo's; the commits before it keep the originals.
 
 ## Writing here
 

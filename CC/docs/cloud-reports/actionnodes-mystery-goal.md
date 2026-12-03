@@ -4,7 +4,7 @@ Session `actionnodes-mystery-goal` (Opus), 2026-11-27/28, for planner `concept-l
 `an-myst2` on main `4abdde5449` (which holds T232 mystery-placement, T234 AN-MYST-1 and T240 with mystery-bot-page and
 mystery-save-key). Code commit `a849058332`, walk + docs + screenshots `9470343ab9`, then this report.
 
-## 1. Robert's rulings, and the planner's
+## 1. The maintainer's rulings, and the planner's
 
 - **The launch (2026-11-27):** "One slice, goal + solver + walk (Recommended)".
 - **The goal design (2026-11-26):**
@@ -50,7 +50,7 @@ mystery-save-key). Code commit `a849058332`, walk + docs + screenshots `9470343a
   + `lastRefusal` on a refusal like walkTo … (b) `walk.regionId` drives `walking()` → … inOffice … make sure your
   lock/inOffice reading for AN worlds is what you want."* *"Keep my controller tests and the 9 mystery rows as your
   STOP gate."*
-- On the game id: *"Robert ruled 2026-11-27 (this session): "Yes, its own slice" — I give each world its own offline
+- On the game id: *"The maintainer ruled 2026-11-27 (this session): "Yes, its own slice" — I give each world its own offline
   save name, for every world (AN included)."* That slice landed as mystery-save-key (on main at the base). The Same
   Monday's offline game is `offline::<worldFingerprintOf>:1`: today `offline::194884ac1baeedc2:1`, which moved with the
   re-record. No row asserts the literal.
@@ -250,7 +250,7 @@ Locally (port 8131) it PASSED in 62 s.
 - Docs link census 459 → 461 (doc 345 → 347).
 - Sidecar entries unchanged (2462). preset_files.json is unchanged: no new preset.
 
-## 10. Non-goal questions: an open decision (for Robert, via the planner)
+## 10. Non-goal questions: an open decision (for the maintainer, via the planner)
 
 Today a case with a question other than the goal, or a way that `requires` another question, is refused
 (`mystery-pool-decision-pending`). What such a question's location would hold is the open "pool decision" (§ 9.2 of the
@@ -260,7 +260,7 @@ data is ready. Two candidate shapes:
 **(A) A locked token** (my Q-C). Each non-goal question's location holds a locked progression item, `Solved:
 <question>`, never in the pool or the fill, and `requires` becomes `has("Solved: <q>")`.
 - For: "solved" is held only once the page has really solved q; no event locations; no host change.
-- Against (the planner's reason, from Robert's intent): solving that question sends nothing into the multiworld. A
+- Against (the planner's reason, from the maintainer's intent): solving that question sends nothing into the multiworld. A
   check that can only hold its own token is not a real check.
 
 **(B) An auto-collected event plus a pool slot.** Each non-goal question is a real check holding a pool item (the

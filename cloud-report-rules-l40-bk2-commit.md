@@ -7,7 +7,7 @@
 | Session | `rules-l40-bk2-commit` (planner `seedling-rules-planning-6`), cloud, Opus |
 | Base | `origin/main` = `fe98f37f22` (R-A5 is on it: `a69ceaf6`) |
 | Branch | `claude/l40-bk2-rule-commit-1vnlyo` (the harness's designated branch) |
-| License | ⚖ Robert 2026-11-12 "Yes: commit it, then SHA-bound ask (Recommended)" (BK2 6.8 → 7.3, 45 of 88 seed-1 rows) |
+| License | ⚖ the maintainer 2026-11-12 "Yes: commit it, then SHA-bound ask (Recommended)" (BK2 6.8 → 7.3, 45 of 88 seed-1 rows) |
 | Environment | `session_bootstrap.sh --seedling` READY; the six non-wasm submodules initialised (no pointer moved); `minimal-spoilers` |
 | Scope messages | none arrived mid-run |
 

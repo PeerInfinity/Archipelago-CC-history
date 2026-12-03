@@ -1,6 +1,6 @@
 # seedling-fidelity-dialoguefreeze — a dialogue's later frames freeze the families that update after the NPC (wave 52)
 
-⚖ GO: Robert 2026-11-18 (planning-22's session), *"Dialogue-frame freeze (Recommended)"*, plus the launch GO for this
+⚖ GO: the maintainer 2026-11-18 (planning-22's session), *"Dialogue-frame freeze (Recommended)"*, plus the launch GO for this
 brief. Scope: ONE new `contactFidelity` key, default OFF. No flip, no default change.
 
 | | |

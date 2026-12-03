@@ -7,7 +7,7 @@ planner's (slot request to seedling-js-planning-30).
 
 ## 1. Rulings and answers
 
-- Robert, via user-decisions-liaison-9: Next = *"Mystery loop records (Recommended)"*. Q1 = *"Use noon-bell
+- The maintainer, via user-decisions-liaison-9: Next = *"Mystery loop records (Recommended)"*. Q1 = *"Use noon-bell
   (Recommended)"* (its names may appear in this repo; its world is AN-REC-3). Q2 (free text): *"…For now, let's just
   keep every loop. If that's a problem, then we can discuss what to remove later."* Then, 2026-12-03, relayed by
   planning-8: *"Sorry, I misread the image. Option B was what I previously requested, but I still want to keep all of

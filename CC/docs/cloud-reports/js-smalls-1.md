@@ -5,7 +5,7 @@ base `754b1909bb` (= `git merge-base HEAD origin/main` at launch). Gated slice t
 `d05f789087`, so it was merged as `102c1a97c4` and the push gates were re-run there (js-23: the tip runs stand for the
 diff; the train re-runs TT and the batches). This report is the last commit, docs-only, on top of the merge.
 
-⚖ Robert's rulings (session 5c21eccb, AskUserQuestion, 2026-11-26T19:16:17.687Z):
+⚖ the maintainer's rulings (session 5c21eccb, AskUserQuestion, 2026-11-26T19:16:17.687Z):
 
 1. Ruffle "Use the save" leftover: **"Leave it, note it in the UI (Recommended)"**, *"A one-line hint next to the
    switch: 'takes effect on the next game load'. Small js-arc slice or ride-along."*

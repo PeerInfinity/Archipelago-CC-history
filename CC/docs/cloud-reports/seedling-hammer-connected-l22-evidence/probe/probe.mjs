@@ -1,9 +1,9 @@
 // Real-server Seedling Playthrough check. node probe.mjs <server|local> <wsPort> [steps]
 // S=<out dir> HTTP_PORT=<dev server port>. Read-only: drives the app through its bus, settings and the JS runtime page.
-import { chromium } from '/home/robert/CC/Archipelago-CC-wt-hammer-connected-l22/node_modules/playwright/index.mjs';
+import { chromium } from '~/CC/Archipelago-CC-wt-hammer-connected-l22/node_modules/playwright/index.mjs'; // archived: was run from that worktree
 import { writeFileSync, mkdirSync, readFileSync } from 'node:fs';
-import { takeBoxLock, releaseBoxLock } from '/home/robert/CC/Archipelago-CC-wt-hammer-connected-l22/scripts/procgen/boxLock.js';
-takeBoxLock({ name: `hammer-connected-l22 probe ${process.argv[2]}`, kind: 'own-port', repo: '/home/robert/CC/Archipelago-CC-wt-sdc-connected-events', waitSec: 1800 });
+import { takeBoxLock, releaseBoxLock } from '~/CC/Archipelago-CC-wt-hammer-connected-l22/scripts/procgen/boxLock.js'; // archived: was run from that worktree
+takeBoxLock({ name: `hammer-connected-l22 probe ${process.argv[2]}`, kind: 'own-port', repo: `${process.env.HOME}/CC/Archipelago-CC-wt-sdc-connected-events`, waitSec: 1800 });
 const [scenario, port, stepsArg = ''] = process.argv.slice(2);
 const S = process.env.S; const HTTP = process.env.HTTP_PORT || '8130';
 const OUT = `${S}/run_${process.env.TAG || scenario}`; mkdirSync(OUT, { recursive: true });

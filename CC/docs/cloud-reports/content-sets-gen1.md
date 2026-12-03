@@ -3,7 +3,7 @@
 Branch `content-gen1`, based on `origin/main` `f901049815`. The design is GEN-D's (§ 4 GEN-1, as revised by § 9). The
 brief is the planner's GEN-1 prompt.
 
-⚖ Rulings in force (Robert, 2026-11-22):
+⚖ Rulings in force (the maintainer, 2026-11-22):
 - 16:32:57Z:
   - Q2: a new small pack, in GEN-2; GEN-1 uses a test-only fixture pack.
   - Q3: a kind qualifies only with `generate: true`.

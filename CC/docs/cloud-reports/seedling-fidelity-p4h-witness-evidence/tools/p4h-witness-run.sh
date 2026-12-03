@@ -1,8 +1,8 @@
 #!/bin/bash
-# Local p4h witness MEASURE pass (Robert GO 2026-11-22T23:40Z). Records game samples on p4h into an UNTRACKED dir;
+# Local p4h witness MEASURE pass (the maintainer GO 2026-11-22T23:40Z). Records game samples on p4h into an UNTRACKED dir;
 # nothing is committed. One fresh page per tape (the probe opens one per run).
-W=/home/robert/CC/Archipelago-CC-wt-fidelity-p4h-witness
-S=/tmp/claude-1000/-home-robert-CC-Archipelago-CC/027b9cf8-4743-46eb-908d-8c988113baa3/scratchpad
+W=$HOME/CC/Archipelago-CC-wt-fidelity-p4h-witness
+S=${SCRATCH:?}
 PORT=$1
 cd $W
 FX=frontend/modules/seedlingDemo/fixtures

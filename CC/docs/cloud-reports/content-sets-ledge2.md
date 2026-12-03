@@ -11,7 +11,7 @@ As built. Branch `ledge2`:
 
 No code changes. No engine-closure file is touched. Gitlinks 0.
 
-⚖ Robert, 2026-12-01 (via user-decisions-liaison-8):
+⚖ the maintainer, 2026-12-01 (via user-decisions-liaison-8):
 - Q1 "A per-spot pick (Recommended)";
 - Q2 "Keep its direction (Recommended)";
 - "Land ea702956e6" (LEDGE-1);
@@ -164,7 +164,7 @@ Every check below ran at **`4dd93fc5f9`**, the exact tip.
 
 ## Landing
 
-- ⚖ js-28: this rides as its own train, ALONE. The landing still needs Robert's OK bound to `4dd93fc5f9`, asked via
+- ⚖ js-28: this rides as its own train, ALONE. The landing still needs the maintainer's OK bound to `4dd93fc5f9`, asked via
   content-8 and liaison-8.
 
 ## Next

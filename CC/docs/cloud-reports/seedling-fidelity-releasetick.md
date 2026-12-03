@@ -1,6 +1,6 @@
 # seedling-fidelity-releasetick — the update a family takes on the tick a freeze releases (wave 55)
 
-⚖ GO: Robert 2026-11-21 (planning-23's session), *"W55: closing tick (Recommended)"*, plus the launch GO for this brief.
+⚖ GO: the maintainer 2026-11-21 (planning-23's session), *"W55: closing tick (Recommended)"*, plus the launch GO for this brief.
 Scope: ONE new `contactFidelity` key, default OFF, covering wave 54's two hand-overs. No flip, no default change, no
 change to any existing key's ON branch.
 

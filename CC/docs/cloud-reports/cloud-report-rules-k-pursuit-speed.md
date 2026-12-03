@@ -92,11 +92,11 @@ No class here falls back to `ENEMY_CLASSES.kill`. The arm is neither widened nor
 |---|---|---|---|
 | L72 L71→L73, item-less | **GAME NO** (hit t35) | — | charged ✔ |
 | L72 L73→L71, item-less | not witnessed item-less | — | charged |
-| L72 Dark Suit alone, both ways | **GAME YES** (`beam/L72-71to73-suit`, `-73to71-suit`, t376, 0 hits) | **none** (Dark Suit, no kill) | **FINDING**: the census arm excludes the Dark Suit (`KILL_ARM_EXCLUDED`), so tip charges `Dark Suit & arm`. A known over-charge, kept (⚖ Robert) |
+| L72 Dark Suit alone, both ways | **GAME YES** (`beam/L72-71to73-suit`, `-73to71-suit`, t376, 0 hits) | **none** (Dark Suit, no kill) | **FINDING**: the census arm excludes the Dark Suit (`KILL_ARM_EXCLUDED`), so tip charges `Dark Suit & arm`. A known over-charge, kept (⚖ the maintainer) |
 | L73 L72↔L74, Dark Suit | GAME NO (attempts t43, t117) | — | charged ✔ |
 | L74 L73→L75 and the Darkshield | GAME NO (attempt t81) | — | charged ✔ |
 | L74 L75→L73 | UNWITNESSED (a bulb hits) | — | charged |
-| L75 L74→L71, item-less | **GAME YES** (`movers/L75-74to71`, t216) | **none** (the two-runner jam) | **FINDING**, the known over-charge, kept (⚖ Robert) |
+| L75 L74→L71, item-less | **GAME YES** (`movers/L75-74to71`, t216) | **none** (the two-runner jam) | **FINDING**, the known over-charge, kept (⚖ the maintainer) |
 | L75 L71→L74 | UNWITNESSED (grenade blast t66) | — | charged |
 | L77 L78→L76 | GAME NO item-less (t15–37) | — | charged ✔ |
 | L77 L76→L78 | T decides it (trap kills, t32) | — | composed: unchanged (below) |

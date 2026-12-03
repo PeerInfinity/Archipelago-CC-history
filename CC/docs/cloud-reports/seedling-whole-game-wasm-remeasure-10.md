@@ -3,7 +3,7 @@
 **The whole-game Seedling wasm walk, seed 1, on the hammer STACK branch `hammer-stack-4sw` @`d8bd5bb578`, with
 `PRESS_KILL_START_WAIT` + `PRESS_KILL_REFUGE_BOMBS` + `DASH_STAND_SIGHT` + `LATCHED_HOLD_MOVE` ON. MEASURE ONLY.**
 
-Launcher: `seedling-hammer-phase-planning-16`. Ruling: Robert 2026-11-25 22:05 PST, *"Stack measure + re-measure-10
+Launcher: `seedling-hammer-phase-planning-16`. Ruling: the maintainer 2026-11-25 22:05 PST, *"Stack measure + re-measure-10
 (Recommended)"*. The harness pinned the branch **`claude/whole-game-wasm-remeasure-ckojg7`**, and every push went there. Nothing was
 fixed. The only code commits are the two cherry-picked MEASUREMENT-ONLY knob commits; everything else is evidence and this report.
 **Not for landing.**
@@ -14,7 +14,7 @@ fixed. The only code commits are the two cherry-picked MEASUREMENT-ONLY knob com
 - Base defaults = no env. At this base that means BOS, GSW, PM, SPL and KTA are ON (= re-measure-9's FLIP env), and the rest are OFF.
 - The walk is bimodal, so every number is a sample ("k/N runs").
 
-## Summary for Robert
+## Summary for the maintainer
 
 - **STACK passes entry 32 in 3 of 3 runs that reached it (3/4 overall); S2 stopped earlier, at entry 19.** S1, S3 and S4 reach
   **36/48**, through entries 32 and 33. They stop at **entry 37 "Level 068 - Health"**, on the exit `level_63__r6c9 -> level_65__r0c8`:
@@ -329,7 +329,7 @@ Also seen and recovered: 640-unit `shouldStop` cuts solved on the 2560 retry. Th
 
 ## The criterion today
 
-**Summary for Robert:** at `d8bd5bb578` with the STACK env, the whole-game wasm walk reaches **36/48 in 3 of 4 runs**, which is 5 entries past
+**Summary for the maintainer:** at `d8bd5bb578` with the STACK env, the whole-game wasm walk reaches **36/48 in 3 of 4 runs**, which is 5 entries past
 re-measure-9's 31/48. It passes entry 32 in every run that got there.
 - **The new first wall is entry 37**, the L63→L65 exit. Its refusal is *"levelRun: a WandShot in level 63 would collide with 5 Enemy-typed bod(ies) this
   run cannot place"*. It refuses identically under every env and matches no survey row. Behind it on the same goal, survey step 183 waits, and then

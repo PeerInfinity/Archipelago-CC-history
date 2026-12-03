@@ -5,7 +5,7 @@ base `origin/main` `722dbe6322`. Main did not move during the slice, so there wa
 
 Commit: `62c3f8731c` (the code, the row, the pins and the docs).
 
-**Robert's rulings:**
+**The maintainer's rulings:**
 - 2026-12-01T16:39:16Z (via user-decisions-liaison-8): *"AN-TIME-3 (Recommended)"*.
 - 2026-11-25 (the history ruling): *"…the next step up from that would be, for each completed action, store the actions
   that were performed in the loop where that action was first completed. Or optionally, also store the actions that were
@@ -138,7 +138,7 @@ A v1 save:
 
 **Vitest:** `actionNodes/loopRecord.test.js`, 10 pins:
 - the pure record (first/latest, prune, the cap, parse);
-- the runtime in Robert's scenario, Loop mode and `actNow`;
+- the runtime in the maintainer's scenario, Loop mode and `actNow`;
 - reload with loop 3 current;
 - the v1 load and the v1 key left untouched;
 - card == panel == view;

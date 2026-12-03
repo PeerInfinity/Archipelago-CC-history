@@ -4,7 +4,7 @@ Session `actionnodes-mystery-questions` (Opus), 2026-11-28, for planner `concept
 `an-myst3`, built on `an-myst2`'s tip `4e40bb6e60` (AN-MYST-2, licensed and queued, not on main yet). Code commit
 `a1fa7aec0e`; the main merge and this report follow (§ 11).
 
-## 1. Robert's rulings, and the planner's
+## 1. The maintainer's rulings, and the planner's
 
 - **The pool decision (2026-11-28, ~23:27Z):** "Real item + hidden marker (Recommended)". The option: "Each question is
   a normal check holding a pool item, so it sends a real item into the multiworld. A separate automatic "Solved:
@@ -16,12 +16,12 @@ Session `actionnodes-mystery-questions` (Opus), 2026-11-28, for planner `concept
   Q5 "Full: papers + requires (Recommended)".
 - **The planner's phase-A rulings:**
   - W = (c): vitest plus in-page fixtures, no new preset. The Same Monday stays byte-identical. The real 2-question
-    visits case is page-side work and Robert's to ask for; the planner takes it to the next replan.
+    visits case is page-side work and the maintainer's to ask for; the planner takes it to the next replan.
   - R: R1 + R2 in playback-bot, ×8 each, plus `an-mystery-goal-by-page` ×8. R1's two halves are named apart, so a red
     says which half died.
   - U: in the glue, `stop()` also ends the page's request when `isSolving()`.
   - Runner `failed`: approved as scoped. `withPageGlue` is the only producer, and a waiting `unreachable` stays
-    non-final. The runner header quotes both the 2026-10-11 line and Robert's launch word.
+    non-final. The runner header quotes both the 2026-10-11 line and the maintainer's launch word.
   - An added pin: every evaluator that can see a kind-less `Solved:` event must auto-collect it. Use a vitest on the
     synthetic three-question case. If an evaluator differs, STOP; don't add a kind.
   - A question the page solves unasked (a prerequisite) is accepted, and the glue must not ask it again. Pinned.
@@ -41,7 +41,7 @@ Session `actionnodes-mystery-questions` (Opus), 2026-11-28, for planner `concept
 4. *"COMMITTED CASE: none fits. Only cases/miniatures/same-monday and same-monday-typed have a visits.json, each with one
    question (q.who, requires []). custom-house-fire has 25 questions and real `requires` but it is an earned-papers case
    (rules.json, no visits, no visits.json). A visits case with two questions and a `requires` would be a new case or
-   fixture on this side; that is the user's to ask for."* I told them the planner will ask, so Robert is asked once.
+   fixture on this side; that is the user's to ask for."* I told them the planner will ask, so the maintainer is asked once.
 5. *"Not tested by me: any of this against your host (only the stand-in host here …)."*
 
 **mystery-planning-archipelago-2** (the host's owner; read at main 4abdde5449, game at 24cbc121ee):
@@ -136,7 +136,7 @@ Its Case region compiles to (seed 1):
 
 | Consumer | Reads | Change |
 |---|---|---|
-| `loopModeRunner._runLoop` | `done` / `unreachable` / path kinds | New branch: `failed` → status `failed — <reason>`, `stop()`, `deps.onFailed(plan)`. Not `done` (no `onFinished`), not a retry. Header quotes the 2026-10-11 ruling and Robert's launch word. |
+| `loopModeRunner._runLoop` | `done` / `unreachable` / path kinds | New branch: `failed` → status `failed — <reason>`, `stop()`, `deps.onFailed(plan)`. Not `done` (no `onFinished`), not a retry. Header quotes the 2026-10-11 ruling and the maintainer's launch word. |
 | `loopModeRunner._continuation` | `done` / `unreachable` end the loop | `failed` ends the loop too; the next plan reports it. |
 | `playbackBotUI` | `onFinished` | New `onFailed`: the bot goes inactive and re-renders, then hands off to the panel's reporter. |
 | `playbackBotPanel` | — | New `onFailed` dep: publishes `playbackBot:loopRunFailed {reason, substrate, loops, pageFailure?}` (registered publisher; `LOOP_RUN_FAILED_EVENT`). |
@@ -202,7 +202,7 @@ are taken and put back.
 ## 8. Item 5 and the follow-ups
 
 - **The world (W = c):** no new preset. A real-page walk where "the goal follows a non-goal question" needs a visits
-  case with two questions and a `requires`, which is new page-side work (mystery-template-forms) and Robert's to ask
+  case with two questions and a `requires`, which is new page-side work (mystery-template-forms) and the maintainer's to ask
   for. The planner takes it to the next replan. That case is THE follow-up that makes it a real-page walk; until then
   the goal-follows path is pinned in vitest (both play paths on the synthetic case).
 - **The visible reader after Victory:** fixed in the glue (§ 6).

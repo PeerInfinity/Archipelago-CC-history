@@ -1,7 +1,7 @@
 # Content sets — LAB-BIOME: the maze lab stops reading a sidecar's region biome as its palette
 
 Slice LAB-BIOME (Opus), worktree `Archipelago-CC-wt-lab-biome`, branch `lab-biome`, base `origin/main` `817d620e30`.
-Code commit `27a735d84a`. Pre-existing defect; Robert chose to fix it on 2026-11-24.
+Code commit `27a735d84a`. Pre-existing defect; the maintainer chose to fix it on 2026-11-24.
 
 ## 1. The cause
 

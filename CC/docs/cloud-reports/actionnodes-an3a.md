@@ -5,7 +5,7 @@ Branch `actionnodes-an3a` on AN-1b's frozen tip `origin/actionnodes-an1b` `e8f7f
 main yet). Planner: `concept-library-content-planning-3`. The first half of design Slice 3. **No click code**: the click
 (perform once) and the "perform all remaining" button are AN-3b, after the click-actions series (CA-S2/CA-S3).
 
-Rulings it builds on: Robert 2026-11-16T17:41:55Z (movement), 19:59:48Z (discovery), 2026-11-17T21:35:22Z (the click:
+Rulings it builds on: the maintainer 2026-11-16T17:41:55Z (movement), 19:59:48Z (discovery), 2026-11-17T21:35:22Z (the click:
 a separate perform-all button on repeatable nodes, default click = once, no right click); the planner's multi-entry
 ruling (REPLAN 2026-11-17); the planner's ruling (a) on the overlay API (below).
 

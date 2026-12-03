@@ -1,6 +1,6 @@
 # seedling-fidelity-plainspan — a plain pickup (`APItem`) taken on a freeze's frame (wave 59)
 
-⚖ GO: Robert 2026-11-24 (planning-24's session), *"Plain pickups in a rock span (Recommended)"*, plus the launch GO for
+⚖ GO: the maintainer 2026-11-24 (planning-24's session), *"Plain pickups in a rock span (Recommended)"*, plus the launch GO for
 this brief. Scope: ONE new `contactFidelity` key, default OFF. No flip, no default change, and no change to any existing
 key's ON branch.
 

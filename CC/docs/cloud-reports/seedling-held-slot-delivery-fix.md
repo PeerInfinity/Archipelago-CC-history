@@ -2,14 +2,14 @@
 
 **F1 (a named failure when the game stops the tape early) + F2 (one idle lead tick after a held slot delivery).**
 
-Launcher: `seedling-js-planning-21` (js-21). Ruling: Robert, 2026-11-17T22:35:11Z (transcript c54da6ff), *"Loud error + idle
+Launcher: `seedling-js-planning-21` (js-21). Ruling: the maintainer, 2026-11-17T22:35:11Z (transcript c54da6ff), *"Loud error + idle
 tick, one slice (Recommended)"*. Diagnosis: `CC/docs/cloud-reports/seedling-seed2-stall-diagnosis.md` on
 `origin/claude/seedling-seed2-stall-diagnosis-xbn3k1` (@7bb9917ce8).
 
 Branch: **`claude/seedling-held-slot-delivery-fix-qetr98`** (the harness pinned it; no plain `seedling-held-slot-delivery-fix`
 branch was pushed). The branch is BASE + the fix commit `257f7375` + this report. It carries no measurement code.
 
-## Summary for Robert
+## Summary for the maintainer
 
 - **Seed 2 now plays past the stall.** Entry 5 (`level_12__r0c37 -> level_21`) plays its 859 ticks: the old 858 plus the one
   idle tick. The walk then goes on to **13/48** checks. It stops at entry 14 with a *named solver refusal* on a different leg,

@@ -1,11 +1,11 @@
 # seedling-js-held-retry — the JS page runs wasm's two solve policies: the held 4× retry, and the fresh solve after a refused continuation
 
 BUILD + LANDING PACKET. Cloud slice, launched by `seedling-js-planning-24` (js-24); `seedling-hammer-phase-planning-17` copied.
-⚖ Robert 2026-11-27 17:47:30Z *"Fix the retry only (Recommended)"* → 17:48:11Z *"Include the fallback (Recommended)"*.
+⚖ the maintainer 2026-11-27 17:47:30Z *"Fix the retry only (Recommended)"* → 17:48:11Z *"Include the fallback (Recommended)"*.
 Not licensed and not touched: the game-clock carry across JS room boots (`jsRuntimeCore.js:688/695`) and the L57 exit check
 (`jsRuntimeCore.js:1755-1761` at base).
 
-## Summary for Robert
+## Summary for the maintainer
 
 **The JS page now does what the wasm page does when a solve runs out of effort.** If the solver runs out of its work limit
 and has no plan, the JS page asks once more with 4× the limit, the room held, as wasm does. If that runs out too, the bot

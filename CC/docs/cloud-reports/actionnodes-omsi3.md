@@ -4,7 +4,7 @@ Session `actionnodes-omsi2` (Opus; the AN-OMSI-2 session, continued), 2026-11-25
 `concept-library-content-planning-5`. Branch `an-omsi3`, based on `origin/an-omsi2` `775449f1b3` (AN-OMSI-2, which
 has its land OK and is queued as train 214). Code commits `1cb8bd2369` and `a909998e38` (the fix in § 6); this report is the commit after them.
 
-**Robert's license** (2026-11-25, just before 03:05:35Z): "Both, in parallel" (AN-OMSI-3 and the AN-TIME design).
+**The maintainer's license** (2026-11-25, just before 03:05:35Z): "Both, in parallel" (AN-OMSI-3 and the AN-TIME design).
 
 ## 1. The rows and their batches
 

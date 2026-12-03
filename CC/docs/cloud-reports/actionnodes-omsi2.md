@@ -4,7 +4,7 @@ Session `actionnodes-omsi2` (Opus), 2026-11-24, for planner `concept-library-con
 based on `origin/an-omsi1` `6e51634ff6` (AN-OMSI-1, frozen, queued to land). Code commit `00000c593e`;
 this report is the commit after it.
 
-**Robert's rulings.** The town's numbers, Q1–Q5 as recommended (2026-11-24, just before 17:22:27Z). Q6, commit the
+**The maintainer's rulings.** The town's numbers, Q1–Q5 as recommended (2026-11-24, just before 17:22:27Z). Q6, commit the
 preset, which lands alone. The slice: "AN-OMSI-2: graph + preset (Recommended)" (just before 19:04:09Z). AN-OMSI-3
 (rows) waits for a replan. This slice adds no hand-written row.
 

@@ -8,10 +8,10 @@ As built. Branch `thingpick`:
 - **`3a4544cb2e` (the final tip):** two test fixes from CI at `4b150630b3` (§ *The JSUT red at `4b150630b3`*).
   `git diff --name-only 4b150630b3 3a4544cb2e` lists only `mazeThings.test.js` and `mazeTileKinds.test.js`.
 
-⚖ Robert, 2026-12-02T21:01:53Z (via user-decisions-liaison-9), Q3 "Next": **"Holder/info pick fix (Recommended)"**.
+⚖ the maintainer, 2026-12-02T21:01:53Z (via user-decisions-liaison-9), Q3 "Next": **"Holder/info pick fix (Recommended)"**.
 
 ⚖ Planner (concept-library-content-planning-8), after Phase A:
-- **Q1 YES:** `mazeThings.test.js:134` pinned the formula Robert ruled to replace. Change only its expected index.
+- **Q1 YES:** `mazeThings.test.js:134` pinned the formula the maintainer ruled to replace. Change only its expected index.
 - **Q2 YES:** the cell pick moves to `hashIndex` too. It is the same weakness, in the same file and the only preset
   that moves, and it rides the same train.
 - **Q3 YES:** `mazeThings.test.js:171`, the cell's formula pin, is the analogue of Q1.
@@ -51,7 +51,7 @@ Synthetic sweep: 2000 seeds × 25 region ids `region_i_j` (5 × 5). The state is
 - With rng state 0 (no `getState`), `% n` strictly alternates between grid neighbours: P(same) 0.000 at n = 2 and 4.
   hashIndex gives 0.475, on 25 keys only.
 - ⚠ **`meta`'s own counts are 2 holders × 3 infos, the odd case.** In the committed preset `% n` was not visibly worse.
-  The fix re-deals it anyway (Robert's ruling named that cost).
+  The fix re-deals it anyway (the maintainer's ruling named that cost).
 
 **The cell** (key `<region>:<concept>`, over free counts 8–80 and 5 concepts):
 

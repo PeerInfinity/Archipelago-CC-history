@@ -1,6 +1,6 @@
 # Cloud report: `rules-l99-sided-killlock`: a durable kill-lock gated by side, and `seedling_er` regenerated under it
 
-Planner: `seedling-rules-planning-8`. ⚖ Robert 2026-11-15: "Rule + ER regen slice (Recommended)".
+Planner: `seedling-rules-planning-8`. ⚖ the maintainer 2026-11-15: "Rule + ER regen slice (Recommended)".
 Branch `claude/rules-l99-sided-killlock-0a6pw7`.
 
 Base: `git rev-parse origin/main` = `75e45c964d9ce37b3eb6db3c1e887b9b873b484c`.

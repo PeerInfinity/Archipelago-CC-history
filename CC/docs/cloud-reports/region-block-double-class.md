@@ -2,7 +2,7 @@
 
 Local slice, coordinator `seedling-js-planning-15` (js-15). Base `efbeb33501`. Branch `region-block-double-class`.
 
-⚖ **Robert, 2026-11-01** (verbatim, relayed by js-15): *"I want to launch a session to fix it, and also to remove the
+⚖ **the maintainer, 2026-11-01** (verbatim, relayed by js-15): *"I want to launch a session to fix it, and also to remove the
 presets for games that we can't support, like Zillion.  We should also add them to the template exclude list if
 they're not there already."*
 
@@ -84,9 +84,9 @@ temporary files afterwards.
   presetRun, tutorialPresetsLive, standingValues, check-worldgen-package-sidecars, applyPostPresetMerge,
   messageHandler.connect / serverBuild, plus `test/test_python_tests_needed.py`.
 
-### Other candidates: Robert's ruling
-The measured list went to `user-decisions-liaison`. ⚖ **Robert, 2026-11-01**, relayed verbatim:
-- (a) SMZ3: *"Remove SMZ3, and either retire the test or find a better preset to use for it."* He typed this himself
+### Other candidates: the maintainer's ruling
+The measured list went to `user-decisions-liaison`. ⚖ **the maintainer, 2026-11-01**, relayed verbatim:
+- (a) SMZ3: *"Remove SMZ3, and either retire the test or find a better preset to use for it."* They typed this themselves
   rather than choosing "remove, keep as fixture", so SMZ3's rules.json was **not** re-homed as a fixture.
 - (b) everything else: *"Keep all (Recommended)"*.
 

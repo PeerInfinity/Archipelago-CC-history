@@ -1,7 +1,7 @@
 # seedling-fidelity-wallflyerbodies — the wallflyers as a census entity family (wave 43)
 
 Session `seedling-fidelity-wallflyerbodies`, planner `seedling-fidelity-planning-20`.
-⚖ GO: Robert 2026-11-14, *"wallFlyerBodies slice (Recommended)"*: census only, a new entity family, no behaviour
+⚖ GO: the maintainer 2026-11-14, *"wallFlyerBodies slice (Recommended)"*: census only, a new entity family, no behaviour
 change, no contactFidelity key, no flip.
 
 | | |

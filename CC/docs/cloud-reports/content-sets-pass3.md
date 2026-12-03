@@ -5,10 +5,10 @@ queued with js-21). The design is PASS-D's (`content-sets-passability-design.md`
 brief is the planner's PASS-3 prompt. The earlier slices' reports are `content-sets-pass1.md` and `content-sets-pass2.md`.
 
 ⚖ Rulings in force:
-- Robert, 2026-11-18: "One per slice", "Pack declares, world copies", "Separate, no lying looks".
-- Robert, 2026-11-19T20:14:17Z: *"I ok the landing, and approve your plan"*, which approved this slice with a HARD STOP
+- The maintainer, 2026-11-18: "One per slice", "Pack declares, world copies", "Separate, no lying looks".
+- The maintainer, 2026-11-19T20:14:17Z: *"I ok the landing, and approve your plan"*, which approved this slice with a HARD STOP
   if any existing level's logic changes.
-- Robert, 2026-11-19T23:33:09Z, at the part-1 checkpoint, with § 2's item (d) in front of him: *"Yes, please
+- The maintainer, 2026-11-19T23:33:09Z, at the part-1 checkpoint, with § 2's item (d) in front of them: *"Yes, please
   continue."*
 
 ## Commits
@@ -88,7 +88,7 @@ On the pre-fix engine and autopather, 3 of the 5 tests red.
   of them moved.
 - They would surface only through an APWorld-editor round-trip save of one of those regions, and the hub keeps them
   frozen.
-- I stopped and reported this. Robert: *"Yes, please continue."*
+- I stopped and reported this. The maintainer: *"Yes, please continue."*
 
 The same measurements were repeated at the code tip `3b4a3a762e`:
 - the extraction probe equals part 0's;

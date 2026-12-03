@@ -5,7 +5,7 @@ items in `loops-instant-oom.md` § "Follow-ups (named, not fixed here)".
 
 - **Step 1, `3a77ba7eb8`:** `deductMana` snaps a float sliver to exactly 0.
 - **Step 2, `d4fa0445ff`:** an action is priced once, at the region level it has when it starts, at every speed
-  (⚖ Ruling A, Robert, 2026-11-21).
+  (⚖ Ruling A, the maintainer, 2026-11-21).
 
 ## Measured (step 0)
 
@@ -59,7 +59,7 @@ path". Three other places also charge an action whole at its start price:
 
 So the per-frame re-pricing at normal speed was the odd one out, which is the brief's STOP condition.
 
-⚖ **Ruling A (Robert, 2026-11-21):** an action is priced ONCE, at the region level it has when it starts, at every
+⚖ **Ruling A (the maintainer, 2026-11-21):** an action is priced ONCE, at the region level it has when it starts, at every
 speed. Instant stays as LOOPS-I1 left it.
 
 ## The fixes

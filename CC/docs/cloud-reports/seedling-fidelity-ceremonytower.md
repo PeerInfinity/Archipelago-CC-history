@@ -1,6 +1,6 @@
 # seedling-fidelity-ceremonytower — the one update a family takes on a freeze's edge frames (wave 54)
 
-⚖ GO: Robert 2026-11-19 (planning-22's session), *"W54: ceremony tower + span release (Recommended)"*, plus the launch GO
+⚖ GO: the maintainer 2026-11-19 (planning-22's session), *"W54: ceremony tower + span release (Recommended)"*, plus the launch GO
 for this brief. Scope: ONE new `contactFidelity` key, default OFF, covering the two gaps wave 53 handed back. No flip, no
 default change, no change to any existing key's ON branch.
 

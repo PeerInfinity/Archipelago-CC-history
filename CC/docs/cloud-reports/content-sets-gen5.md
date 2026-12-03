@@ -4,7 +4,7 @@ Branch `content-gen5`, based on `origin/main` `6c9374b8da`. The brief is the pla
 content planning 6).
 
 ⚖ Rulings in force:
-- Robert, 2026-11-26 (via liaison-6): "Launch 1 + 2 in parallel now (Recommended)". This is slice 2; slice 1
+- The maintainer, 2026-11-26 (via liaison-6): "Launch 1 + 2 in parallel now (Recommended)". This is slice 2; slice 1
   (AN-MYST-1) works in `actionNodes/` and `mysteryArchipelago/`, which this slice does not touch.
 - Planner: a NEW pack, not a ledge added to `furniture`, so furniture's pins and identity do not move.
 - Planner (content-6), 2026-11-26, on this slice's status message: **choice (a) APPROVED** (the pack added to

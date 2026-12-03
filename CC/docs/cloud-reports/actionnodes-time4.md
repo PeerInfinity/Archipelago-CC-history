@@ -4,19 +4,19 @@ Session `actionnodes-time4` (Opus), 2026-11-25, for planner `concept-library-con
 `origin/an-time2` `72e73ccaeb` (AN-TIME-1 + AN-TIME-2, frozen). Code commit `6bd1d42021`; this report is the commit
 after it, then the one merge of main, `e949eb185e` (§ 8).
 
-## 1. Robert's rulings and the mystery owner's answers
+## 1. The maintainer's rulings and the mystery owner's answers
 
-**Robert, 2026-11-25** (asked in this session; mystery-planning also asked and heard the same answers):
+**The maintainer, 2026-11-25** (asked in this session; mystery-planning also asked and heard the same answers):
 - Names: *"Yes, case names (Recommended)"*. The preset may be called The Same Monday and carry the case's visit
-  labels and paper titles. Robert said the same to mystery-planning: *"Yes to names in the preset."*
-- Items: the papers shuffled (mystery-planning's recommendation, agreed). Robert then asked: *"Would it make sense for
+  labels and paper titles. The maintainer said the same to mystery-planning: *"Yes to names in the preset."*
+- Items: the papers shuffled (mystery-planning's recommendation, agreed). The maintainer then asked: *"Would it make sense for
   this to be a configurable setting?"* I said each value can be built today as its own graph, but a switch between
-  them is a format addition. He ruled *"Shuffled now, setting later (Recommended)"*: one preset with the papers
+  them is a format addition. They ruled *"Shuffled now, setting later (Recommended)"*: one preset with the papers
   shuffled, and the other value, *each visit keeps its paper*, in a follow-up slice with its own design check.
 
 **mystery-planning** (uds `718286.sock`), quoted:
 - On names: *"They have not been asked about a preset under the case's own name … I will not stretch a yes given
-  for the fixture to the preset."* (Answered by Robert, above.)
+  for the fixture to the preset."* (Answered by the maintainer, above.)
 - On structure: *"Unit: hour, whole units, no minutes. Day: 3 hours; in the story it runs from nine to noon on a
   Monday. No time windows at all in this version."* The five visits (id, label, cost, `after`, `needs.read`), as built
   in `cases/miniatures/same-monday/world/case.json`:
@@ -45,7 +45,7 @@ false`). Its five `files[].visit` entries and `delivery: {day: 3, unit: "hour"}`
 | `after` | `watch` after `[["inn"]]` (same day); every other node after the start |
 | Gates | *needs read X* = `requires.stats: {X: 1}`; the stat `X` (*Read: <paper title>*) comes from the boon `paper-X` |
 | Items | five boons, one per paper, named by the paper's title, `gives.mana: 0`; no filler, no extra hour |
-| Provenance | `case` (the case file at `7a9ae373c5`), `an-time4` (the mapping, with Robert's approval) |
+| Provenance | `case` (the case file at `7a9ae373c5`), `an-time4` (the mapping, with the maintainer's approval) |
 
 - **The format.** Only existing fields. The gate list's additions (`window`, `clock`, `knowledge`, `pool`,
   `substrate_state`): `clock` and `pool` are used. The case has no windows, and with the papers shuffled a gate is an
@@ -54,7 +54,7 @@ false`). Its five `files[].visit` entries and `delivery: {day: 3, unit: "hour"}`
   this preset the row proves the item gate instead.
 - **The copy decision: keep `fixtures/visits-day.json`.** It is not a duplicate. It is the same case structure in the
   OTHER form: each visit teaches its own paper as a knowledge flag (a locked `Knows:` event), which is the
-  *keeps its paper* value of Robert's setting. It pins the knowledge path that `an-time-knowledge-gate` and
+  *keeps its paper* value of the maintainer's setting. It pins the knowledge path that `an-time-knowledge-gate` and
   `actionTime*.test.js` exercise, and this graph does not. The two compile to different rules: the fixture's answer
   is `Has(Knows: Paper C)` with every visit `True`; here the checks are item-gated. Deleting either would lose a form.
   The AN-OMSI-2 precedent (delete the twin) applied there because the twin fed the same search. Here it doesn't.
@@ -217,9 +217,9 @@ planner's report back and in memory. A commit cannot quote its own runs.
 
 ## 9. Not in this slice; next
 
-- **The setting** *each visit keeps its paper* (Robert: *"setting later"*). The knowledge form is the `visits-day`
+- **The setting** *each visit keeps its paper* (the maintainer: *"setting later"*). The knowledge form is the `visits-day`
   fixture's. Choosing between the two forms is a format or compiler addition and needs its own design check.
-- **The mystery page's bridge** (mystery-planning, 2026-11-25, after Robert made connecting visits the priority):
+- **The mystery page's bridge** (mystery-planning, 2026-11-25, after the maintainer made connecting visits the priority):
   - it wants `slot_data.mystery = {story, version, case, goal, locations, items}` on this world;
   - it wants a version hash from a generated case export;
   - it wants `loop` in `mystery:state`.
@@ -234,4 +234,4 @@ planner's report back and in memory. A commit cannot quote its own runs.
   - the mystery side's `visits.json` version is `c37eaf43730f`;
   - `slot_data.mystery` has the shape above;
   - whether the goal is checked by the question being solved (`questionSolved`) or stays the plain goal location
-    is **open, for Robert's next replan**.
+    is **open, for the maintainer's next replan**.

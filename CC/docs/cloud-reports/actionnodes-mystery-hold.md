@@ -1,6 +1,6 @@
 # AN-MYST-5 — the Loops bot holds still while the mystery page is solving (as-built)
 
-Slice AN-MYST-5 (Opus), planner `concept-library-content-planning-7`. Robert's ruling (2026-12-01T00:38:09Z, via
+Slice AN-MYST-5 (Opus), planner `concept-library-content-planning-7`. The maintainer's ruling (2026-12-01T00:38:09Z, via
 user-decisions-liaison-8): "Hold-bot fix + batch split, in parallel (Recommended)"; this slice is part (1). Branch
 `an-myst5`, built on `an-myst4` @`37e0189e6c` (AN-MYST-4, train 261).
 

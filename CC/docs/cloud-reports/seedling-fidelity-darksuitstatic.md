@@ -1,6 +1,6 @@
 # seedling-fidelity-darksuitstatic — the dark suit's retaliation into a static body (wave 46)
 
-⚖ GO: Robert 2026-11-16 (planning-21's session), *"Darktrap Dark Suit (Recommended)"*, plus the launch GO for this
+⚖ GO: the maintainer 2026-11-16 (planning-21's session), *"Darktrap Dark Suit (Recommended)"*, plus the launch GO for this
 brief. Scope: ONE new `contactFidelity` key, default OFF; a census of the static-contact classes; their retaliation
 declared from the AS3. No flip, no default change.
 

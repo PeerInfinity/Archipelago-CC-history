@@ -5,7 +5,7 @@
 - **Branch:** `claude/seedling-js-bridge-art-xfy37l`. The harness pinned this branch; there is no `seedling-js-bridge-art`
   push. I did not push main.
 - **Code commit:** `65f35e55`. This report is the last commit: it was first committed with the batch and lab results pending, then updated in a follow-up commit (no history rewrite).
-- ⚖ The decision: Robert, 2026-11-01 (Decision 3, "Launch follow-up (Recommended)").
+- ⚖ The decision: the maintainer, 2026-11-01 (Decision 3, "Launch follow-up (Recommended)").
 
 ## The gap (re-verified)
 

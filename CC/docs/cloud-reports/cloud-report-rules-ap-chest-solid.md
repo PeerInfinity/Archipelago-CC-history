@@ -6,7 +6,7 @@ and derived from `APChest.as`/`Chest.as` and the level data. It contains no leve
 or STRICTER**, and the movers are on L11, L25 and L38 only. No location changes integer sphere at seed 1. engineMd5 is
 unchanged, and closure ∩ diff = ∅. The certifier is 1/13/0 on both arms, with OPEN_L63 the only problem.
 
-The continuation (⚖ Robert: ER re-draw → "Accept the new draw"; the far side after an opening → "Make it exact") is in § Latch.
+The continuation (⚖ the maintainer: ER re-draw → "Accept the new draw"; the far side after an opening → "Make it exact") is in § Latch.
 It also covers § CI reds at 3574bda127 (4 tests), § Survey step 35 (L26), pin (B) and mutant (C). The first pass's sections below
 are kept, and where the latch moved a number, § Latch gives the current one.
 

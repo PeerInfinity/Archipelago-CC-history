@@ -11,7 +11,7 @@ Commits:
 
 The design is `actionnodes-time-design` § 4, § 5 (minimal part) and § 8 (its AN-TIME-2 row).
 
-**Robert's rulings** (2026-11-25, collected before 03:56:16Z by liaison-5):
+**The maintainer's rulings** (2026-11-25, collected before 03:56:16Z by liaison-5):
 - *"Yes to Q1, Q2 and Q3"* and *"Yes to Q4 and Q5"*.
 - Q6/Q7: *"…just a list of which things have been done in at least one previous loop … I also want to have a way to
   indicate, on the action node, whether it has been completed before."*

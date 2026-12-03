@@ -143,11 +143,11 @@ The only guarding class is the lavarunner. Every puncher and drill is dropped by
 |---|---|---|---|
 | L72 L71→L73, item-less | **GAME NO** | hit t35 | charged ✔ |
 | L72 L73→L71, item-less | UNWITNESSED | — | charged |
-| L72 Dark Suit alone, both ways | **GAME YES** | `beam/L72-71to73-suit`, `-73to71-suit`, t376, 0 hits | known over-charge, KEPT (⚖ Robert) |
+| L72 Dark Suit alone, both ways | **GAME YES** | `beam/L72-71to73-suit`, `-73to71-suit`, t376, 0 hits | known over-charge, KEPT (⚖ the maintainer) |
 | L73 L72↔L74, Dark Suit | GAME NO | attempts t43, t117 | charged ✔ |
 | L74 L73→L75 and the Darkshield | GAME NO | attempt t81 | charged ✔ |
 | L74 L75→L73 | UNWITNESSED | a bulb hits | charged |
-| L75 L74→L71, item-less | **GAME YES** | `movers/L75-74to71`, t216 (the two-runner jam) | known over-charge, KEPT (⚖ Robert) |
+| L75 L74→L71, item-less | **GAME YES** | `movers/L75-74to71`, t216 (the two-runner jam) | known over-charge, KEPT (⚖ the maintainer) |
 | L75 L71→L74 | UNWITNESSED | grenade blast t66 | charged |
 | L77 L78→L76 | GAME NO item-less | t15–37 | charged ✔ |
 | L77 L76→L78 | item-less: T decides it (trap kills, t32); **Dark Suit alone: UNWITNESSED** | — | charged: FINDING 1 |
@@ -198,7 +198,7 @@ The only guarding class is the lavarunner. Every puncher and drill is dropped by
 | `table.rows` | 106 → 99 | the 7 K-level rows |
 | `table.regions` | 50 → 47 | their 3 regions |
 
-## Seed 1 sphere log (verbatim, ⚖ Robert's T ruling: sub-region names only)
+## Seed 1 sphere log (verbatim, ⚖ the maintainer's T ruling: sub-region names only)
 
 ```
 sphere 68 new_accessible_regions: -['level_72', 'level_74', 'level_75'] +['level_72__r0c11', 'level_72__r10c8', 'level_72__r11c11', 'level_72__r11c6', 'level_72__r5c4', 'level_72__r6c17', 'level_72__r9c10', 'level_72__r9c12', 'level_72__r9c14', 'level_73__r4c4', 'level_73__r5c7', 'level_73__r8c2', 'level_74__r1c7', 'level_74__r2c11', 'level_74__r2c2', 'level_74__r8c18', 'level_75__r0c4', 'level_75__r10c4', 'level_75__r10c6', 'level_75__r11c3', 'level_75__r11c5', 'level_75__r13c3', 'level_75__r3c3', 'level_75__r8c4', 'level_75__r8c6']

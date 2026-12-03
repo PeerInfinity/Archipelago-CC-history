@@ -20,7 +20,7 @@ the solver, `levelRun` or `CONTACT_FIDELITY` changed. The only level-data change
 | 4. the smallest move | **YES**, 40 px | every placement up to 35.8 px (22 of them, on an 8 px grid) is hit on the model under at least one input, from t1 to t64 (`runs/move-search8.log`). The three 40 px spots all pass 1 on the game; (32,24) is the one that keeps both crossings and the L72 side as they were (table in B) |
 | a stop | **none hit** | no kill lock in L73 (no `lock` entity). Derived-rule table 108 rows / 6 excluded / certifier **1/16/0**, unchanged. ER certifier **1/16/0**, unchanged. No AS3, solver or `levelRun` change |
 | the census | on the unmoved room, **5 model screen hits**: L73 (64,16) plus 4 pit-spawn landings that no edge arrives through (L16 (208,32), L16 (192,80), L40 (208,448), L40 (352,448); GAME: hit at t1 on every input, the model naming the bob). With the move, **0** screen hits remain that a door arrives through | `runs/l73-only.json`, `runs/census-final.log`, table in A |
-| beyond the screen | **4 FINDINGs** (chase tier: a homer faster than the player, awake at the boot): L77 (96,288) from L78, L72 (16,256) from L71, L80 (32,16) from L71 and L105 (208,64) from L104 have **no clean straight-line input** (each is hit, dies, or leaves). L77 is the plain case: hit at t15–37 or thrown back to L78 | table in A; Robert decides; no patch |
+| beyond the screen | **4 FINDINGs** (chase tier: a homer faster than the player, awake at the boot): L77 (96,288) from L78, L72 (16,256) from L71, L80 (32,16) from L71 and L105 (208,64) from L104 have **no clean straight-line input** (each is hit, dies, or leaves). L77 is the plain case: hit at t15–37 or thrown back to L78 | table in A; the maintainer decides; no patch |
 
 ## Setup
 
@@ -101,7 +101,7 @@ half `scripts/procgen/seedlingLandingContact.js`, with unit rows in `seedlingLan
 | L73 (32,128) | level_72 | `(--also)` also | hit@143,left->L72@146 / clear / left->L72@6 / dies / dies | hit@143(bulb@80,80) / clear / left->L72 / hit@9(lava@L73) / hit@9(lava@L73) | L73 control |
 | L14 (48,64) | level_15__r1c5 | `bob@64,64` near gap 10 | **UNWITNESSED** in the final run: the page crashed at tick 0 twice (`A valid external Instance reference no longer exists`). An earlier unprimed run read idle hit@47 → L15, up hit@119, down clear, left clear, right hit@7 → L15 | idle hit@47 (bob@64,64), down clear | near band (control); a clean input exists either way |
 
-**Proposed general remedies (NOT applied; Robert decides each):**
+**Proposed general remedies (NOT applied; the maintainer decides each):**
 - **R1 — pit-spawn landings inside a body (L16 (208,32), L16 (192,80), L40 (208,448), L40 (352,448)).** These are the
   `entrance_spawn` of an `out_pit_*` exit: the tile the binding would land a player on if anything arrived "up"
   through a pit. Nothing does today. AP_1 has no edge into them, and `seedling_er`'s placements (seed 1) pair only

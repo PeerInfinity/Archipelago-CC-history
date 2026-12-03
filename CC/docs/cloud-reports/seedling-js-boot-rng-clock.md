@@ -1,10 +1,10 @@
 # seedling-js-boot-rng-clock — JS room boots declare their random stream and carry the game clock
 
-Cloud slice for `seedling-js-planning-24` (js-24); `seedling-hammer-phase-planning-17` copied. ⚖ Robert 2026-11-28T02:08:21Z (via
+Cloud slice for `seedling-js-planning-24` (js-24); `seedling-hammer-phase-planning-17` copied. ⚖ the maintainer 2026-11-28T02:08:21Z (via
 `user-decisions-liaison-6`): *"Random stream + clock together"*. BUILD + RE-MEASURE + LANDING PACKET. Plus js-24's extra arm JA
 ("Hand JS L20 to js-24"), measure only.
 
-## Summary for Robert
+## Summary for the maintainer
 
 **What JS rooms now start with.** Every JS room start (a host teleport, the solver's re-entry into a room, a restore) now says what the
 game state is, the way the wasm game already did:
@@ -83,7 +83,7 @@ a restore was pending.
   This is the page's own state, read at the boot: no wasm number is copied, and it is never 0.
 - **split / cosmetic**: `:203` `export const JS_BOOT_RNG = Object.freeze({ split: true, cosmetic: 0 });`. It must equal
   `SHIPPED_RNG.split` / `.cosmetic`, and a test holds it so. One constant cannot serve both, because `wasmArrival` imports
-  `jsRuntimeCore`. The cosmetic stream is declared, never simulated (⚖ Robert 2026-10-10 / 10-25).
+  `jsRuntimeCore`. The cosmetic stream is declared, never simulated (⚖ the maintainer 2026-10-10 / 10-25).
 - **fp**: not staged, as the wasm arrival leaves it out. No model reads it, and the JS frame has no FlashPunk LCG.
 - **clock**: `:755` `const carriedClock = declared || restorePending ? null : carriedClockOf(session);`. `carriedClockOf` (`:1385`)
   returns the run's `savedClock` (its `gameTime`) once the run has stepped. Before the run's first tick, it returns the clock the
@@ -141,7 +141,7 @@ Mutant reds (`evidence/mutants.txt`; each run on a copy, the file restored byte-
 
 The suite number for the pushed SHA comes from CI.
 
-## The JS-pinned rows that moved (Robert's caveat)
+## The JS-pinned rows that moved (the maintainer's caveat)
 
 Each was attributed by turning one half off at a time: m1 = the stream off, m4 = the clock off, m2 = `split` alone off
 (`evidence/moved-rows-attribution.txt`). At base all 60 rows of those 4 files pass.

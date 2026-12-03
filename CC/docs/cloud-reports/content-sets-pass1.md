@@ -3,7 +3,7 @@
 Branch `content-pass1`, based on `origin/content-tile3` `42b755ce31` (TILE-3, land OK, queued as TRAIN 158 and not on
 main yet). The design is PASS-D's (`content-sets-passability-design.md`, the planner's plans directory), § 3 "PASS-1".
 
-⚖ Robert, 2026-11-18T18:00:14Z:
+⚖ the maintainer, 2026-11-18T18:00:14Z:
 - values: *"One per slice (Recommended)"*, so this slice adds `walkable` and `blocked` only;
 - where: *"Pack declares, world copies (Recommended)"*;
 - look vs logic: *"Separate, no lying looks (Recommended)"*.

@@ -1,6 +1,6 @@
 # Cloud report: `seedling-fidelity-p4hfix` — the two gaps the p4h game witnesses found
 
-One slice of the Seedling model-fidelity arc (planner `seedling-fidelity-planning-23`). ⚖ GO: Robert, 2026-11-23 ("Fix slice first (Recommended)", plus the launch GO).
+One slice of the Seedling model-fidelity arc (planner `seedling-fidelity-planning-23`). ⚖ GO: the maintainer, 2026-11-23 ("Fix slice first (Recommended)", plus the launch GO).
 
 - **Start:** `b03a12492bf79512fd69c60d3e42991e721be85f` (the p4h port tip `723e3c4476` plus the evidence commit). There was no re-merge or rebase. The wasm gitlink and the `vendor/seedling` pin were not touched.
 - **Harness branch:** `claude/p4h-model-fidelity-gaps-4w88kb`. The local branch is `seedling-fidelity-p4hfix`.
@@ -9,7 +9,7 @@ One slice of the Seedling model-fidelity arc (planner `seedling-fidelity-plannin
   - `347bd26b`: `fidelityP4hWitness.test.js` and the constants census;
   - `fae51eda`: a cite correction and the solver surface's line moves. **This is the last code head.**
   - This report.
-- **Verdict: PASS on both gaps, behind an INTERIM gate (read this first).** Both causes are **generic model defects**: the AS3 lines are the same on p4g, and the p4h tapes are simply the first to reach them. The license is "the `bossdraws` arm only, p4g byte-identical", so both fixes are gated on `bossDraws`. **Lifting the gates was measured.** With both gates removed, the p4g acceptance md5 is unchanged and the p4g gate battery is green (1485/1485). Lifting them is Robert's call (see Hand-overs).
+- **Verdict: PASS on both gaps, behind an INTERIM gate (read this first).** Both causes are **generic model defects**: the AS3 lines are the same on p4g, and the p4h tapes are simply the first to reach them. The license is "the `bossdraws` arm only, p4g byte-identical", so both fixes are gated on `bossDraws`. **Lifting the gates was measured.** With both gates removed, the p4g acceptance md5 is unchanged and the p4g gate battery is green (1485/1485). Lifting them is the maintainer's call (see Hand-overs).
 
 ## Gap 1: the "whirlpool pull" was the Swim channel across a death rebuild
 
@@ -82,7 +82,7 @@ The setup was the port's: an uncommitted vitest setup calling `setModelBuildDefa
   - `seedlingSoundCues`: 3;
   - `fidelityOwlSuit`: 2;
   - `fidelityP4hPort`: 3.
-- **None of the 28 changes.** They compare p4g recordings, oracles and goldens, or stagings chosen on the p4g schedule. Their p4h counterparts are the evidence recordings, which are now green in the new rows. The re-record list in the port's report stands unchanged, and it is still Robert's OK.
+- **None of the 28 changes.** They compare p4g recordings, oracles and goldens, or stagings chosen on the p4g schedule. Their p4h counterparts are the evidence recordings, which are now green in the new rows. The re-record list in the port's report stands unchanged, and it is still the maintainer's OK.
 
 ## Gates
 
@@ -108,7 +108,7 @@ The setup was the port's: an uncommitted vitest setup calling `setModelBuildDefa
 
 ## Hand-overs
 
-- **Robert / the planner: lift the two interim gates.** In `levelRun.js`, the gates are `bossDraws && state.swim` (the death tick) and the two `if (bossDraws)` lines (`armRockLocksForGroup`, `stepArmedRockLocksNow`). The lift was measured as inert on every committed p4g gate (above). It changes p4g only where nothing is witnessed: a death while the Swim channel is open, and a walk through L112's exit after a kill.
+- **The maintainer / the planner: lift the two interim gates.** In `levelRun.js`, the gates are `bossDraws && state.swim` (the death tick) and the two `if (bossDraws)` lines (`armRockLocksForGroup`, `stepArmedRockLocksNow`). The lift was measured as inert on every committed p4g gate (above). It changes p4g only where nothing is witnessed: a death while the Swim channel is open, and a walk through L112's exit after a kill.
 - **Census classification.** `ROCK_LOCK_FADE` (0.01) and the new fade's literals were auto-classified `structural`. A gameplay row (`rule`) would be more honest, and the census owner may want to re-classify them.
 - **Hammer.** No change to `solverBot.js`, `tentacleBeastPolicy.js`, the ladder or the arms. The solver sees the open lock through `liveSolidOpts` on p4h, which matters once there is an Owl executor (step 234).
 

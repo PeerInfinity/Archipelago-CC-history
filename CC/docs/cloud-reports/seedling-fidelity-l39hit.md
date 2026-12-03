@@ -1,6 +1,6 @@
 # Seedling fidelity L39HIT — the walk's L39 hit is a forecast gap (`pulserForecastPulse`, OFF) (wave 47)
 
-Planner `seedling-fidelity-planning-21`, wave 47. ⚖ GO: Robert 2026-11-16, *"Yes, witness slice (Recommended)"*: a
+Planner `seedling-fidelity-planning-21`, wave 47. ⚖ GO: the maintainer 2026-11-16, *"Yes, witness slice (Recommended)"*: a
 diagnosis, plus a model fix behind one new key, default OFF, only if the cause is the model's. No flip, no default change.
 
 ## 1. Start, head, branch

@@ -13,7 +13,7 @@ As built. Branch `cross1`:
   - At the merged tip, the re-record of `tile_kinds_demo` was **byte-identical** to cross1's preset (`git status` clean).
   - `git diff --name-only origin/main...HEAD` is this slice's 10 files.
 
-⚖ Robert, 2026-12-02 (via user-decisions-liaison-8, transcript 643493b9):
+⚖ the maintainer, 2026-12-02 (via user-decisions-liaison-8, transcript 643493b9):
 - Q1 "Ledges on the bot's routes (Recommended)";
 - Q2 "Keep guard, longest only (Recommended)": law (c) stays as it is today, and **(c+) is not built**;
 - Q3 "Launch CROSS-1".
@@ -74,7 +74,7 @@ In `placeTileKinds`:
   - WhiteCastlePreVaultPeek (7,11)→(14,11), 7 → 9;
   - CreditsRoomFarSide (4,0)→(5,9), 10 → 12. This is the bot's +2: a ledge right below the FarSide entrance sends the
     first leg round.
-- WhiteCastleVault, PreVaultPeek and FarSide have one exit each, so law (c) is vacuous there. This is the cost Robert
+- WhiteCastleVault, PreVaultPeek and FarSide have one exit each, so law (c) is vacuous there. This is the cost the maintainer
   accepted with "Keep guard, longest only".
 - The "(b) without (c+)" figures CROSS-D quoted (5 pairs, +10 steps; bot +2) were re-measured on this build and match.
 - The bot's 24 legs captured at the merged tip `0b51f02f70` are **identical** to the pre-merge capture.

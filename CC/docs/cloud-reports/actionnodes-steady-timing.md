@@ -1,6 +1,6 @@
 # AN-MYST-6 — steady The Same Monday's loop count (as-built)
 
-Slice AN-MYST-6 (Opus), planner `concept-library-content-planning-7`. Robert's ruling (2026-12-01T04:45:11Z, via
+Slice AN-MYST-6 (Opus), planner `concept-library-content-planning-7`. The maintainer's ruling (2026-12-01T04:45:11Z, via
 user-decisions-liaison-8): "Steady Same Monday timing (Recommended)". Branch `an-myst6`, built on `an-myst5`
 @`6e6cf44818`, with one merge of main `f00ab85a1d` (train 263-r2, which contains AN-MYST-5). Final tip
 **`abc54a89f48828d4d9e13a49dbad9a2435879432`**.

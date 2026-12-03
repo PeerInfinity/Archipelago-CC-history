@@ -10,8 +10,8 @@ The ONE merge of the main SHA holding AN-MYST-3 is still to come; § 11 is fille
 
 ## 1. Rulings
 
-- **Robert, 2026-11-28 ~23:27Z (the pool decision):** "Real item + hidden marker (Recommended)".
-- **Robert, 2026-11-30 19:34Z (this slice):** "Yes, ask mystery-template-forms (Recommended)". They write a visits case with 2+
+- **The maintainer, 2026-11-28 ~23:27Z (the pool decision):** "Real item + hidden marker (Recommended)".
+- **The maintainer, 2026-11-30 19:34Z (this slice):** "Yes, ask mystery-template-forms (Recommended)". They write a visits case with 2+
   questions and a `requires` chain, and the content sets arc adds the real-world walk.
 - **Standing:** the page's questions are the location checks; the final one is the goal. The Playback Bot drives the page's
   own solver, and walks are "Load + bot plays to Victory".

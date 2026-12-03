@@ -3,7 +3,7 @@
 Branch `content-tile3`, based on `origin/content-tile2` `3cc9fa2a51` (TILE-2, frozen and queued). This follows
 TILE-2's report § 3.1, option B.
 
-⚖ Robert, 2026-11-17T22:59:21Z:
+⚖ the maintainer, 2026-11-17T22:59:21Z:
 - placement: *"Editor first, then generator (Recommended)"*;
 - passability: *"I will eventually want passability to be declared, and I might want more types than just passable and
   impassable, but we can go with "placed kinds are walkable" for now."*
@@ -224,10 +224,10 @@ is covered by `check-maze-lab`.
 
 ## 9. Next slice's line
 
-The two later steps from Robert's rulings, both his to schedule:
+The two later steps from the maintainer's rulings, both theirs to schedule:
 - **A generator rule that places declared kinds.** It needs rulings on which concepts qualify (any row with a base, or
   a maze `tile` role), how many go in a region, and by what hash, since there is no RNG draw.
-- **Declared passability**, with more than two values per Robert. That is logic, so it brings the field into the
+- **Declared passability**, with more than two values per the maintainer. That is logic, so it brings the field into the
   engine closure's concerns and the derived-rule pins.
 
 Smaller follow-ups:

@@ -10,10 +10,10 @@ Session `actionnodes-rec3` (Opus 5.5), planner `concept-library-content-planning
 
 ## 1. Rulings
 
-- Robert, 2026-12-03T01:26:04Z, "Next": **"Mystery loop records (Recommended)"**.
-- Robert, 2026-12-03T01:41:40Z, Q1: **"Use noon-bell (Recommended)"**. This OKs noon-bell's names (people and places) in
+- The maintainer, 2026-12-03T01:26:04Z, "Next": **"Mystery loop records (Recommended)"**.
+- The maintainer, 2026-12-03T01:41:40Z, Q1: **"Use noon-bell (Recommended)"**. This OKs noon-bell's names (people and places) in
   Archipelago-CC and its public pages, and puts its world first.
-- Robert, 2026-12-03T01:47:48Z, Q2: *"…For now, let's just keep every loop."* Every loop is kept and sent. Option B (the
+- The maintainer, 2026-12-03T01:47:48Z, Q2: *"…For now, let's just keep every loop."* Every loop is kept and sent. Option B (the
   agreed later pruning) is NOT built.
 - Planner, during the slice:
   - (a) the compiler writes a mana-0 `boosts` row for every event item, with no runtime or gameState change, and

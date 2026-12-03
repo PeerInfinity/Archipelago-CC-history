@@ -2,7 +2,7 @@
 
 Slice AN-1b of the ActionNodes substrate (content sets arc), session `actionnodes-an1b` (Opus 5.5), 2026-11-16/17.
 Branch `actionnodes-an1b` on AN-2's frozen tip `origin/actionnodes-an2` `48b7d39c30` (not on main yet: TRAIN 137).
-Rulings it takes in (Robert, 2026-11-16, verbatim in the content-sets plan): 17:41:55Z movement ("once a node becomes
+Rulings it takes in (the maintainer, 2026-11-16, verbatim in the content-sets plan): 17:41:55Z movement ("once a node becomes
 reachable in a loop, it stays reachable for the rest of the loop, and moving between nodes is free. Reachability
 resets when the loop resets"), 19:59:48Z discovery + explore (D1–D6), 21:09:12Z no visible links back to start, and
 the planner's two rulings under it (two-way edges; the discovery fixes fold into this slice). Also PL-2's "next slice's

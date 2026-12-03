@@ -9,7 +9,7 @@ As built. Branch `kindpick`:
     byte-identical, so no re-record was needed.
   - `git diff --name-only 58892c82b3 HEAD` is this slice's 9 files.
 
-⚖ Robert, 2026-12-02 (via user-decisions-liaison-8, uuid 5886f717), Q2 "Next": **"Kind-pick fix (Recommended)"**.
+⚖ the maintainer, 2026-12-02 (via user-decisions-liaison-8, uuid 5886f717), Q2 "Next": **"Kind-pick fix (Recommended)"**.
 
 ⚖ Planner (concept-library-content-planning-8) after Phase A: the brief's fix (§ "The fix": the plain high bits) is
 overturned. Take option A: `hashIndex(key, n)` = `floor(fmix32(hash32(key)) · n / 2³²)`, with `fmix32` beside `hash32`
@@ -100,7 +100,7 @@ regions, the sphere log and every room's `longestShortestPath` are **byte-equal 
     goes round it (+2), and the fix keeps that ledge (it is a route cell, so CROSS-1's preference places it there).
   - The fix removes PreVaultPeek (7,11)→(14,11) and FarSide (4,0)→(5,9) (+2 each). FarSide's was the bot's +2 at CROSS-1.
   - ⚠ **CROSS-D and CROSS-1 quoted "5 pairs, +10 steps" under a different, unstated control.** Those figures are not
-    comparable with these. The planner is carrying the correction to Robert.
+    comparable with these. The planner is carrying the correction to the maintainer.
 
 ## Tests and pins
 
