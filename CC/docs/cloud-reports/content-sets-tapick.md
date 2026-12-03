@@ -3,7 +3,10 @@
 As built. Branch `tapick` (origin, pushed):
 - `aa7f703343`: the code, the tests, the docs and the preset (on `origin/main` `7ea2e23f15`).
 - `6a221ad529`: the ONE merge of `origin/main` `b83b7b372e` (train 288, fidelity-stays-fixtures). Clean.
-- **`789025a23a` (the final tip):** comments, doc and one test title only. It corrects a claim of mine (§ *Correction*).
+- `789025a23a`: comments, doc and one test title only. It corrects a claim of mine (§ *Correction*). Licensed:
+  "Land 789025a23a (Recommended)", 2026-12-03T16:14:03.581Z.
+- **`a7eb18d56b` (the slot tip):** the re-merge of `origin/main` `88caa967d8` (trains 290–292) for the slot request
+  (§ *Resume*).
 
 ⚖ the maintainer, 2026-12-03T07:59:09.544Z (via user-decisions-liaison-9), "Next": **"Text adventure pick fix (Recommended)"**.
 
@@ -219,3 +222,76 @@ preset, served from a temporary copy in this tree that was removed afterwards. "
 - **§ In scope 5, "the existing text-adventure rows stay green as written":** one went red. Ruled (A): the
   expectation was wrong, and the code is unchanged.
 - **§ Gates, "Shots … two rooms":** only one text-adventure room exists in a moved preset.
+
+## Resume: the re-merge onto `88caa967d8` and the slot packet
+
+The queue owner is now seedling-js-planning-31. Its packet list is below, everything at the EXACT tip
+**`a7eb18d56b045729a59d073485896c629cd02898`**: `origin/tapick`, and the merge of `origin/main` `88caa967d8` into
+`789025a23a`.
+
+**The merge.** It had 2 conflicts, both generated word counts: `docs/json/developer/procgen/README.md` and
+`frontend/modules/procgenDocs/generated/docsIndex.js`. Both were resolved by taking main's side and regenerating
+(`generate-procgen-reference.mjs`; `--check` rc 0). 0 gitlinks. `git diff origin/main a7eb18d56b` is this slice's 8
+files.
+
+**Merge proof:**
+- `git diff --name-only 789025a23a a7eb18d56b` equals main's own diff since the merge base: **65 paths each way**.
+- Per-file `git patch-id --stable` over those 65 paths: 63 equal. 2 differ: the README and `docsIndex.js` above,
+  regenerated over the merged text.
+- My 8 files, comparing patch-ids pre-merge (`7ea2e23f15..789025a23a`) against post-merge (`88caa967d8..a7eb18d56b`):
+  **6 SAME** (`text-adventure.md`, `mazeThings.js`, `hashIndex.js`, `textAdventureContent.test.js`,
+  `textAdventureRoom.js`, `meta_trial/AP_1/AP_1_rules.json`).
+- 2 DIFF, both generated: `README.md` and `docsIndex.js`. Each differs from main by word counts only (total 591,621 →
+  591,705; text-adventure.md 2542 → 2626).
+
+**Local, at `a7eb18d56b`:**
+- 12/12 producer `--check` rc 0.
+- `check-sidecar-fields` ALL PASS (2514 entries).
+- `generate-procgen-reference --check`, `check-procgen-docs`, `check-maze-lab`: rc 0. The last two queued on the box
+  (`--wait-for-box`) behind another tree's `npm test`.
+- Bounded vitest: 32 files, 1060/1060. Plus all of `procgenCore/` and `docLinks`: 90 files, 2561/2561.
+
+**Enumerators, main `88caa967d8` → tip:**
+
+| enumerator | main | tip | why |
+|---|---|---|---|
+| `bindingContract.test.js` SHIPPING (`procgenCore/*.js` + `elements/*.js`, tests excluded) | 105 | **106** | `hashIndex.js` joins; `it.each(SHIPPING)` gains 1 row, which passes |
+| `documentLibrary.test.js` importer census (files importing `documentLibrary{,Memory,Idb}.js`) | 17 | 17 | — |
+| `documentLibrary.test.js` IndexedDB openers | 2 | 2 | — |
+| `procgenCore/` tracked files | 195 | 196 | `hashIndex.js`. No test pins a literal procgenCore file list |
+| procgen docs (`docLinks` FILES, `*.md`) | 33 | 33 | — |
+| slow test files | 43 | 43 | none touched |
+| train test files | 53 | 53 | none touched |
+| JSUT suite, vitest unfiltered (CI) | 32431 | **32439** (+8) | `textAdventureContent` 29 → 36 tests (+7), and SHIPPING +1 |
+| slow battery (CI) | 474 | 474 | — |
+
+**Closure, re-measured at the tip:**
+- engineMd5 `8626ed2f79ca3dd501c2df8e0777e469`, 42 files.
+- engine closure ∩ diff = ∅. `hashIndex.js` is not in the closure list (`~/.cache/tapick/closure.txt`, 42 lines, 0
+  hits).
+- 0 of the 53 train-tier closures intersect the diff.
+
+**`meta_trial` vs main (JSON path diff):** exactly 9 leaves, all under
+`/preset_sidecars/1/region_2_2/playable_payload`:
+- `prose/{name,description}`
+- `things[0]/{concept,name,description,says}`
+- `things[0]/info/{concept,name,body}`
+
+0 leaves outside it. `regions`, `sphere_log` and `procgen_metadata` are byte-equal.
+
+**CI at `a7eb18d56b`** (read once, after the planner reported all runs final; no pollers ran):
+
+| run | id | result |
+|---|---|---|
+| train_only (`unittests_frontend.yml -f train_only=true`) | 47203482812 | success: 3/3 shards; 18 + 17 + 18 = 53 files; 63 + 57 + 46 = 166 tests passed |
+| JSUT (push) | 47203484042 | success: suite **32439 passed / 0 skipped / 0 failed**; slow 474/474 |
+| ut (push) | 47203484110 | success |
+| TT | 47203488487 | success. In-app totals all green: 109, 142, 15, 23, 31, 41, 55 and 62 run, 0 failed. Headroom OK on every batch: fast 34–35 %, incremental 21–22 %, apworld 30 %, playback-bot 38 %, seedling-js-solver 38 %, seedling-wasm 39 %, seedling-js 62 % of 600 s |
+| `tutorials` batch (`test-substrates-manual.yml -f batch=tutorials`) | 47203510822 | success: 25 run, 25 passed. Headroom OK 159.2 s of 600 s (27 %) |
+| ×8 `meta-trial-plays` | 47203522699 | Rate: 8/8 passed |
+| ×8 `tasw-thing-examine-in-play` | 47203527785 | Rate: 8/8 passed |
+| ×8 `maze-thing-shows-text` | 47203532751 | Rate: 8/8 passed |
+| ×8 `meta-trial-maze-tile-art` | 47203538295 | Rate: 8/8 passed |
+| ×8 `meta-trial-composite-map-art` | 47203543284 | Rate: 8/8 passed |
+| ×8 `feature-check-content-theme-maze-look` | 47203549140 | Rate: 8/8 passed |
+| survey `route=both shards=12` (default bound, through 4.2) | 47203516796 | success: full 42/42 SOLVED, route-only 29/29 SOLVED, boot checks 13/13. **0 movers per step** on both routes against main's control **47203567392** (at `88caa967d8`, the same inputs; dispatched for this packet, since none existed at that SHA). Fields compared: verdict, ticks, agreesWithKnown, refusal, replans, passes, goals, all present on every row; same step keys. `check-frontier` rc=1 (`coverage.full (answer)`) is identical to the control's, by design, and `campaign-frontier.json` is byte-identical. Artifacts: `~/.cache/tapick-ci/survey2/`. |
