@@ -1,8 +1,8 @@
 # Content sets HFIX-1: the maze biome pick by `hashIndex`, the tile-kind cell rank by a finalised hash; `tile_kinds_demo` re-recorded (as-built)
 
 Branch `hfix` in `Archipelago-CC-wt-hfix`, based on `origin/tapick` `789025a23a` (TAPICK-1, which holds
-`procgenCore/hashIndex.js`). The pre-merge tip is `586dd9e59b`. **Merged tip and CI: see § Gates at the merged tip
-(filled in when TAPICK-1 lands).**
+`procgenCore/hashIndex.js`). The pre-merge tip is `586dd9e59b`; the **merged tip is `b918c2347f`** (main `d21acd8ecc`, see
+§ Gates at the merged tip).
 
 ⚖ the maintainer, 2026-12-03T16:36:02Z (via the liaison): **"Fix both (Recommended)"**. D1 and D2 are fixed together with one
 `tile_kinds_demo` re-record. Furnished rooms go 6 → 5 (Overworld and WhiteCastlePreVaultPeek lose their tiles,
@@ -159,9 +159,69 @@ regenerated. The history sentences (CROSS-1's 17 ledges and so on) are kept as h
 
 - **§ Gates "an existing row changes status"**: CROSS-1's floor of 30 was fitted to one high draw (53 at the tip; the
   comment's "34" is CROSS-1's own time). A test-only re-floor to 15 was ruled by the planner.
+- **§ Gates (bounded vitest)**: the bounded set missed `scripts/procgen/lintGateLabels.test.js` (it reads every
+  test's label), and JSUT caught it; see § Gates at the merged tip.
 - **§ In scope 1**: no new formula was needed; `hashIndex(key, n)` fits as is.
 - The bot row's ledge entries did not drop (8 = 8) even though ledges went 20 → 12.
 
 ## Gates at the merged tip
 
-(pending: TAPICK-1's landed main SHA)
+TAPICK-1 landed as train 296, so main = `d21acd8ecc`. One merge into `hfix`: **`b918c2347f`** (parents `586dd9e59b`,
+`d21acd8ecc`). The only conflicts were the generated docs census (procgen `README.md`, `procgenDocs/generated/
+docsIndex.js`): I took main's side and regenerated (`--check` rc 0). The merge moved only main's changes:
+- the 8 hand files' `git patch-id --stable` (vs the base, then vs main) are identical before → after;
+- only the 2 census files' patch-ids changed (the counts rebase);
+- the diff vs main is the same 10 paths;
+- the `mystery-clue-game` gitlink in the merge is main's (`a9b3f64`), so gitlinks vs main = 0.
+
+Local, at `b918c2347f`:
+- **The licence, re-proved vs main**: main's preset = the pre-slice preset (cmp), and the tip's = the re-record (cmp).
+  Only `preset_sidecars` differ; the rooms are as in the table above; `longestShortestPath` is equal in all 9.
+- 12/12 producer states `--check` rc 0. `ci-producer-checks`: 100 run, 0 red, 1 skipped (wasm).
+- `check-sidecar-fields` ALL PASS (2514 entries). `generate-procgen-reference --check`, `check-procgen-docs` and
+  `check-maze-lab` rc 0.
+- Bounded vitest, 303 files (sweep 287 + named): 6136 passed, 2 failed, 4 skipped. The 18 red files are the same set
+  as before, all ENOENT `wasm/builds.json`. Slow: 3 files, 10/10.
+- The engine closure md5 `8626ed2f…` is unchanged; closure ∩ diff = ∅.
+- Train closures ∩ diff **0/53**. Slow closures ∩ diff 3/43 (the three above, run).
+- No procgenCore file is in the diff (196 → 196 files). Its one effect there is an import: `mazeRegionBiomes.js` now
+  imports `procgenCore/hashIndex.js` (importers 3 → 5, with its test) and no longer `contentIdentity.js`.
+- `documentLibrary` importers 18 → 18. Links in the edited docs unchanged (maze 29, pipeline-presets 6, README 40).
+
+CI at `b918c2347f` (the exact tip):
+- push: JSUT `47262122055`, unittests `47262122424`, type check `47262121705`, Analyze `47262121877`
+- dispatched: `train_only` `47262171191`, TT `47262174346`, ×8 `playback-bot-tile-kinds-demo` `47262177495` (the only
+  configured row that reads the preset), survey `route=both shards=12` `47262180874` vs the main control at
+  `d21acd8ecc` `47246293988` (same bound)
+
+**Gate miss (mine): JSUT `47262122055` at `b918c2347f` FAILED one row**: `scripts/procgen/lintGateLabels.test.js`
+"every finding on the tree today is one the allowlist already knows". It flagged
+`mazeRegionBiomes.test.js:159 [name-over-a-roster]` because the new PAIR LAW title typed "totals 2 and 4" while its
+body derives `n` from `ids.length`. My bounded set chose its files by the preset roster and the touched modules. The
+lint enumerates EVERY test file's labels, so it was never in that set. Fix `1eea4bc754` (test only): the row's lists
+are named (`PAIR_LAW_LISTS`, one row per id, weight 1, so each total = its length) and the title interpolates
+`${PAIR_LAW_LISTS.map((ids) => ids.length).join(' and ')}`. The body is unchanged. `git diff --name-only b918c2347f
+1eea4bc754` = `mazeRegionBiomes.test.js` only, so the dispatched rows at `b918c2347f` are QUOTED for the final tip.
+Local: `lintGateLabels.test.js` + `mazeRegionBiomes.test.js` 38/38.
+
+Results (dispatches at `b918c2347f`; push runs at the final tip **`1eea4bc754`**):
+All green (read once):
+- **ut** `47266119402` success at `1eea4bc754`.
+- **JSUT** `47266119631` success at `1eea4bc754`: suite **32472 passed, 0 skipped, 0 failed** (3 shards); slow battery
+  474/474.
+- **train_only** `47262171191` success, 3/3 shards: 18 + 18 + 17 = **53 files, 46 + 63 + 57 = 166 tests**, all
+  passed. Every other job was skipped by design.
+- **TT** `47262174346` success, every job green. HEADROOM OK in every batch:
+  - incremental 116.6 / 112.9 s of 600 (19%)
+  - fast 170.7 / 167.3 s (28%)
+  - playback-bot 250.9 s (42%)
+  - seedling-wasm 272.2 s (45%)
+  - seedling-js 341.2 s (57%)
+  - seedling-js-solver 179.0 s (30%)
+  - apworld 155.4 s (26%)
+
+  (Where two figures are given, they are the bundled and unbundled runs.)
+- **×8** `playback-bot-tile-kinds-demo` `47262177495`: **Rate: 8/8 passed**.
+- **Survey** `route=both shards=12` `47262180874` vs the main control `47246293988` (`d21acd8ecc`), both through 4.2
+  (the frontier's own bound, the same in both): route-only 29/29 SOLVED in both; full 42/42 SOLVED in both. Every step
+  has the same verdict (SOLVED) in tip and control. Every shard rc=0 in both.
