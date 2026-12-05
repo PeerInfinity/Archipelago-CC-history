@@ -2,7 +2,7 @@
 
 Session `actionnodes-rec5` (Opus 5.5), planner `concept-library-content-planning-9`. Branch `an-rec5` on mpa-3's pin
 commit `0b17950241` (branch `mystery-pin-closing-film`, base origin/main `c867ecf9f1`; it moves only the game gitlink
-a9b3f64 → 6ac6469). Commit: __COMMIT__.
+a9b3f64 → 6ac6469). Commit: `25e72b69a9` (one commit; pushed).
 
 **A preset train of ONE new preset**, `action_nodes_closing_film`. The 5 existing ActionNodes presets are byte-identical.
 One compiler-side change: `DEFAULT_COMBINATION_BUDGET` 4096 → 8192 (§ 3, planner GO).
@@ -172,7 +172,17 @@ page every text is blurred except the loop tabs and the loop chips.
 
 ## 9. CI at the exact tip
 
-__CI__
+All at the exact tip `25e72b69a9`.
+
+| Check | Run | Result |
+|---|---|---|
+| ut (`unittests`, push) | 47544278471 | success |
+| JSUT (`JavaScript Unit Tests`, push) | 47544278398 | success. `ci-vitest-summary`: suite **32702 passed, 0 skipped, 0 failed** (1609 files); slow battery 480/480 (46 files). The 13 local reds (§ 6) are the worktree's no-wasm gap; CI is the number |
+| TT (`test-templates.yml`, dispatched) | 47544298335 | success, 12/12 jobs. playback-bot **33/33** (`an-mystery-closing-film-record` PASSED 3.6 s); fast 111/111; bundled fast 111/111; incremental 41/41 and bundled 41/41; seedling-js 55/55; seedling-js-solver 16/16; seedling-wasm 23/23; apworld 142/142; the ALTTP spoiler and multiclient jobs green |
+| Headroom (`check-batch-headroom`, in TT) | 47544298335 | all OK: playback-bot 154.6 of 600 s (26%); fast 161.8 / 162.1 (27%); incremental 116.2 / 114.6 (19%); seedling-js 312.6 (52%); seedling-js-solver 188.3 (31%); seedling-wasm 329.9 (55%); apworld 137.6 (23%) |
+| ×8 `an-mystery-closing-film-record` (`test-substrates-repeat.yml`) | 47544301497 | success; job log **"Rate: 8/8 passed"** (3.9–4.1 s each) |
+| ×8 `an-mystery-noon-bell-record` (the refactored row; planner's ask) | 47544304272 | success; job log **"Rate: 8/8 passed"** |
+| Seedling survey (route=both, shards=12) | 47544307301 | success, every shard rc=0. Merge: full 42/42 SOLVED, route-only 29/29 SOLVED, BOOT-CHECKS 13/13 ×2. **write-frontier rc=0**. Per step vs main's 47203567392 (`survey.json` `rows` and `route.json` `steps`, through-4.2 and through-4.2-route-only, timing keys stripped): **0 of 42 and 0 of 29 differ**. ⚠ check-frontier rc=1, identical on main's 47203567392 (the known main red AN-REC-3 reported), so it is not this slice's |
 
 ## 10. ⚑ For mpa-3 (neither is a STOP; the row is green)
 
