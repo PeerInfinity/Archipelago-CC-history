@@ -202,7 +202,7 @@ It also said: "Labels-on-registry Q: agree with your default (no; P3 attaches)."
 | fast | 165.9 s | 28% |
 | incremental | 114.7 s | 19% |
 
-- **Train tier** `train_only` dispatch `47556648679`: shard 1/3 success; shards 2 and 3 were still running when this was written (see the addendum).
+- **Train tier** `train_only` dispatch `47556648679`: **success**, all 3 shards (completed 19:36Z, 19:51Z, 20:02Z).
 
 content-9 accepted `linkRole: 'both'` ("The linkRole 'both' addition is fine").
 
