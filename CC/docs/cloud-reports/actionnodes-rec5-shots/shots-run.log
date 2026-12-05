@@ -1,0 +1,7 @@
+# box lock: TAKEN by actionnodes-rec5 shots.mjs (browser, pid 982905) — head 0b1795024, 10 tracked change(s) frozen (untracked paths excluded: a measuring run writes logs)
+record [{"loop":1,"actions":[{"visit":"booth","at":0},{"visit":"roof","at":1}]},{"loop":2,"actions":[{"visit":"pitches","at":0},{"visit":"office","at":1},{"visit":"taproom","at":2},{"visit":"gridlock","at":3},{"visit":"tomas","at":4}]},{"loop":3,"actions":[{"visit":"watch","at":0},{"visit":"joss","at":2}]},{"loop":4,"actions":[{"visit":"foyer","at":0}]},{"loop":5,"actions":[{"visit":"office","at":0},{"visit":"pitches","at":1},{"visit":"basement","at":2}]}]
+kept [1,2,3,4,5] observations {"o.two_ways":1,"o.hatch":2,"o.hatch_bar":5,"o.locks":2,"o.who_how":3,"o.calder_card":2,"o.card":2,"o.three":2,"o.hart":2,"o.boyd":2,"o.where_who":5,"o.reyes_basement":3,"o.not_room":3,"o.tape":2,"o.cage":2,"o.claim":3,"o.away":1,"o.found":3,"o.empty":5}
+questions ["q.how","q.who","q.where","q.afternoon"] chosen {"q":"q.how","marks":["1","2","2","3","2","2","2","2","2","5","3","3","2","2","3","1","1","2","2"]}
+tabs drawn ["1","2","3","4","5"]
+bot finished — 5 loops
+page errors 0 []
