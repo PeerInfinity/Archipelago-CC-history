@@ -120,3 +120,21 @@ sides; exactly three move, as listed in §4: `rulesDocOps.test.js` 126 → 127, 
 ## 8. Next
 
 Follow-ups for the planner: the three pre-existing script reds in §5. Nothing else is left of the channel.
+
+## Re-merge after train 315 (HAZ-3R, 2026-12-06)
+
+- Merge `ee044b55289086c963822d2a2925c685468bd611` = `haz3` `6f09cc846e` + `git merge --no-ff` of origin/main
+  `72beaf4af1951528e8e03261e08ac3dec3aeb799` (after train 315, tile-k-arm-prime). CLEAN, no conflict, no regen.
+- `git diff 72beaf4af1 ee044b5528` is **byte-identical** to `git diff 0543341100 6f09cc846e` (41 files, +56/−114);
+  no committed preset moves vs main.
+- `git grep -a -i hazardopts` = 0 hits (K added no use).
+- engineMd5 `8626ed2f79ca3dd501c2df8e0777e469` (42 files) at the merge; the 42 closure files are byte-identical at main
+  (`git diff --quiet` over them) → main's engineMd5 is the same; closure ∩ the 41 = ∅.
+- `generate-procgen-reference --check` rc 0; `check-procgen-docs` ALL CHECKS PASSED; `ci-producer-checks --jobs=4`
+  100 run / 0 red / 1 skipped / 0 known-red, tree unchanged (5m39s).
+- Bounded vitest: `apworldEditor/` + `procgenPipeline/` + every touched test + `mazeExportRefusal` +
+  `mazeDerivationStatus`: 100 files / 2787 tests passed; `mazeExportRefusal.slow` (slow config) 1/1.
+- Corpus pins at the merge: rule_gate **83**, corpus **126**, obstacles **733** — unchanged; main's values identical
+  (the pin files are untouched between `0543341100` and main, and K's preset changes did not move them).
+- Pushed `haz3` 6f09cc846e..ee044b5528 (fast-forward). CI at ee044b5528: ut push 47687875720, JSUT push 47687875771,
+  TT dispatch 47687880209, `train_only` dispatch 47687882893.
