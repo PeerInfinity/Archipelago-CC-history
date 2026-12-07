@@ -1,0 +1,101 @@
+# box lock: TAKEN by shot-region-graph-an-boxes.mjs (browser, pid 111871) — head 326b0fc54, 0 tracked change(s) frozen (untracked paths excluded: a measuring run writes logs)
+{
+  "rules": "./presets/_an_boxes_mixed.rules.json",
+  "servers": {
+    "before": {
+      "port": "8162",
+      "run": {
+        "preset": "direction-aware",
+        "overlaps": 0,
+        "anBoxOverlaps": null,
+        "anIntruders": null,
+        "grouping": {
+          "grouping": "soft",
+          "groupStrength": 0.5,
+          "floorGap": 160
+        },
+        "settings": {
+          "strength": 0.7,
+          "spacing": 40,
+          "exits": "all"
+        },
+        "nodes": 121,
+        "anBlocks": null,
+        "totalMs": 170.09999999403954
+      },
+      "drawn": {
+        "always": [
+          "the quay",
+          "the town",
+          "the yard"
+        ],
+        "overlaps": [
+          "the town × the yard",
+          "the quay × the yard"
+        ],
+        "intruders": [
+          "boathouse in the town"
+        ]
+      },
+      "errors": []
+    },
+    "after": {
+      "port": "8161",
+      "run": {
+        "preset": "direction-aware",
+        "overlaps": 0,
+        "anBoxOverlaps": 0,
+        "anIntruders": 0,
+        "grouping": {
+          "grouping": "soft",
+          "groupStrength": 0.5,
+          "floorGap": 160
+        },
+        "settings": {
+          "strength": 0.7,
+          "spacing": 40,
+          "exits": "all"
+        },
+        "nodes": 121,
+        "anBlocks": {
+          "blocks": 3,
+          "members": 5,
+          "disagreements": 0,
+          "pad": 16,
+          "iterations": 300
+        },
+        "totalMs": 233.09999999403954
+      },
+      "drawn": {
+        "always": [
+          "the quay",
+          "the town",
+          "the yard"
+        ],
+        "overlaps": [],
+        "intruders": []
+      },
+      "errors": []
+    }
+  },
+  "toy": {
+    "rules": "./modules/actionNodes/fixtures/regions-toy.rules.json",
+    "drawn": {
+      "always": [
+        "???",
+        "the quay",
+        "the town"
+      ],
+      "overlaps": [
+        "the town × the quay",
+        "the town × ???"
+      ],
+      "intruders": [
+        "notice in the town",
+        "boathouse in the town",
+        "square in the quay"
+      ]
+    },
+    "errors": []
+  }
+}
