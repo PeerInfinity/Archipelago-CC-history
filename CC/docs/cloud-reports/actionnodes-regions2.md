@@ -85,3 +85,30 @@ L3[chairman_no@15:00] L4[keybook@12:00 chairman@15:00 found@17:00]; 15/15 observ
 `actionnodes-regions2-shots/` (`shots.mjs`, `shots-run.log`): `1-page-after-the-loops.png`, `1b-loop-tabs-close.png`,
 `2-region-graph-boxes.png` (the panel is narrow, so the box labels are not legible; the members are in the log),
 `3-resources-place.png`. 4 loops, 0 page errors.
+
+## Re-merge onto train 330 (AN-NOONBELL-1) — tip `c4327f5caa`
+
+Robert's OK of `5c369b6dca` (7a0e6034) could not land: train 330 (`21cf1b1d57`) also edits
+`tests/testCases/actionNodesMysteryTests.js`. On planning-12's word the branch merged origin/main **`8fcfe5a5a7`** once
+(merge `c4327f5caa`, parents `5c369b6dca` and `8fcfe5a5a7`). The OK does not carry over: the planner re-asks for the new tip.
+
+- **The one conflict:** that file's import block. It was resolved as the union: 330's `foreignStates` added to the
+  `mysteryFirstLoops.js` import, plus this slice's `travelUnits`, `regionWords` and `unitAmountOf` imports. Every other
+  hunk auto-merged.
+  - vs parent 1 (`5c369b6dca`): exactly 330's change, 46 changed lines = its +33/−13.
+  - vs parent 2 (main): exactly this slice's change, 125 changed lines = +118/−7.
+- **Last Tide's row reads only its own story's states.** It runs `typedRecordByPage` → `botPlaysFixture`, so its gate is
+  `askedAbout(seen, mystery.story)`. Both of its `pinFirstLoops` calls pass `story` into `paperLoopsOf`. This slice's own
+  code (`regionsOnThePage`, the travel record, the picker load) reads no `seen.states`.
+- **Local gates:** `node --check` OK. Generated files already matched (nothing to regenerate). compile `--check` 7/7.
+  Closure ∩ diff 0. Gitlinks 0. `check-sidecar-fields` ALL PASS 2530. Bounded vitest 47 files / 1175 passed. No local
+  browser run.
+- **CI at `c4327f5caa`:**
+  - ut `48015959969` ✓.
+  - TT `48015958281` ✓, playback-bot job:
+    - `[PROGRESS 25/36] an-mystery-noon-bell-record PASSED 3.6s`
+    - `[PROGRESS 26/36] an-mystery-closing-film-record PASSED 3.6s`
+    - `[PROGRESS 27/36] an-mystery-last-tide-record PASSED 4.8s`
+    - `HEADROOM OK test-substrates/playback-bot: 164.4 s of 600.0 s (27%)`
+  - ×8 `48015966529`: **`Rate: 8/8 passed`**.
+  - JSUT `48015959947` and train_only `48015962297`: RUNS_PENDING
