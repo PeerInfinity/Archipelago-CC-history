@@ -1,0 +1,8 @@
+# box lock: TAKEN by actionnodes-regions2 shots.mjs (browser, pid 696375) — head 1ee1ff445, 8 tracked change(s) frozen (untracked paths excluded: a measuring run writes logs)
+record [{"loop":1,"actions":[{"visit":"keybook","at":0},{"visit":"ask_nadia","at":2},{"visit":"watch_warned","at":6},{"visit":"yard_warned","at":10}]},{"loop":2,"actions":[{"visit":"watch","at":6},{"visit":"yard_no","at":10}]},{"loop":3,"actions":[{"visit":"chairman_no","at":6}]},{"loop":4,"actions":[{"visit":"keybook","at":0},{"visit":"chairman","at":6},{"visit":"found","at":10}]}]
+kept [1,2,3,4] observations {"o.noon":1,"o.locked":1,"o.warned_shelf":1,"o.ledger_shelf":2,"o.taken_when":2,"o.key_out":1,"o.nadia_wary":1,"o.okoro_takes":2,"o.nobody_else":2,"o.where_who":3,"o.ice":1,"o.fleet":1,"o.ferry":2,"o.trask_saw":2,"o.ledger_curlew":4}
+tabs drawn ["1","2","3","4"]
+region boxes [{"box":"the quay","members":["noon","keybook","watch_warned","watch"]},{"box":"the upper town","members":["ask_nadia","chairman","chairman_no"]},{"box":"the boatyard","members":["yard_warned","found","yard_no"]}]
+place line "You are at the boatyard."
+bot finished — 4 loops
+page errors 0 []
