@@ -104,3 +104,40 @@
    - the mystery generator's byte test.
    A goal-carry change must also sweep tests that drive `buildTopDownEnvelope`/`runTopDownToStep`.
 3. The brief's "5 Seedling dirs byte-unchanged" is held by diff + producer `--check`, not by a byte pin (accepted).
+
+## 1b — re-tip over NES S1 (train 333)
+
+Train 333 (NES ROM S1, exact tip `1d8deb937c`) lands ahead of this fix. Its `nesRom/manifest.test.js` pinned the old
+constant goal for `procgen_topdown/AP_1`: on the merged trial it expected `{kind:'constant'}` and got
+`{kind:'item', item:12}`. `4d80bdfefd` stays frozen.
+
+- Branch `topdown-goal1b` = `4d80bdfefd` + one merge of `1d8deb937c`, tip **`317ddbfcb2`** (parents `4d80bdfefd`,
+  `1d8deb937c`).
+  - The merge was clean. S1 brings 21 new files (`nesRom/*`, `scripts/nesrom/pack-maze-world.mjs`).
+  - Nothing needed regenerating: `generate-procgen-reference --check`, `check-procgen-docs` and the quicklaunch
+    `docsIndex --check` were all current.
+- Diff proof: `git diff $(git merge-tree --write-tree 4d80bdfefd 1d8deb937c) 317ddbfcb2` = only
+  `nesRom/manifest.test.js`, +23/−3.
+- Test changes:
+  - **AP_1 case, retitled.** The goal is the item its own `completion_condition` checks (Victory, id 12). The
+    12-instance / dedupe assertions are kept; they were never reached on the merged trial. Measured: 12 instances
+    → 9 gates, unique by canonical rule.
+  - **New synthetic constant-goal case** (nes-maze-rom-planning's call: synthetic, not `seedling_atlas_maze`, which
+    may gain a real goal). It takes a deep copy of AP_1 with `completion_condition = {type:'constant', value:true}`.
+    Then `m.goal` is `{kind:'constant'}` and the packed header `goal_item` is 0. Victory is still placed (at Chalice
+    Home), so the builder does NOT infer a goal from a placed item.
+  - **Mutation.** Forcing the goal from the placed Victory makes that case red (1 failed | 6 passed); restored.
+- What moved: the packed topdown AP_1 is 654 → 654 bytes, with exactly one byte different: offset 0x14
+  (`goal_item`), 0 → 12. The manifest minus `goal` is identical, and `data_version` is unchanged (0x9401a3ac).
+- Local gates:
+  - bounded vitest, 12 files / 154 tests green: all nine `nesRom/*.test.js`, `topDownGoalCarry`, `slotInitialise`
+    and the mystery street generator test;
+  - producers: topdown 12 checked / 0 red; the spiral producer OK for spiral and tile-kinds-demo;
+    `check-topdown-steps` ALL PASS; the mystery generator re-run byte-identical;
+  - engine closure: md5 `8626ed2f79ca3dd501c2df8e0777e469`, 42 files; closure ∩ diff = ∅.
+- CI at `317ddbfcb2`, ALL GREEN:
+  - JSUT push 47987495702: success;
+  - ut 47987495584: success;
+  - TT 47987501934: success, HEADROOM OK in all 9 batches (19–60%; seedling-js 60% is the highest);
+  - train_only 47987505034: all three shards succeeded.
+- Robert's land OK 37a50637 binds to `4d80bdfefd`. This tip needs a fresh ask.
