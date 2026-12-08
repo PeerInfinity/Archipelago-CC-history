@@ -61,8 +61,7 @@ pins use pairs that come through the percent round trip exactly.
     - playback-bot 167.5/600 s (28%), seedling-js 352.4 (59%), apworld 138.5 (23%), seedling-js-solver 184.4 (31%);
     - incremental 115.3 (19%), seedling-wasm 331.0 (55%), fast 162.9 (27%);
     - bundled: incremental 118.2 (20%), fast 165.1 (28%).
-  - Train tier 47958566957 (dispatch `train_only`; the slice touches no train-tier subject): still running at writing.
-    Its verdict went to the planner.
+  - Train tier 47958566957 (dispatch `train_only`; the slice touches no train-tier subject): success, 3/3 shards.
 
 ## Next
 - The OPEN finding above (an epsilon on the floor) is queued by planning-12 for Robert.
