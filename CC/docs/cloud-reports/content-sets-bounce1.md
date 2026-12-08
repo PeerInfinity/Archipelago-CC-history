@@ -125,3 +125,33 @@ It does not make `null` mean "checked clean", and topDown / entranceShuffle / gr
   (ruled; it rides in this train).
 - §In scope 2: the validator warning reaches the panel (ruled: keep).
 - §Gates: a fresh-branch push of `bounce1` started no CI run; all three were dispatched.
+
+## At the merge SHA (2026-12-08)
+
+`bounce1` tip **88295411cf** = merge of `origin/main` **3586a3d691** (train 331, D3 landed) into 8b5ebf4626, with 0
+conflicts. Pushed without force.
+
+- **Spiral refusal:** 0 fires over 26 generated SHIPPED_PRESETS, plus `cloudberry-sphere-demo` (sphereGrowth; its own
+  `stepCompile`), so 27/27.
+- **library-spiral-demo seeds 1–50:** 50 clean, Right arrow in the pool 50/50.
+- **Red control:** the old pack `0b3f5b39` is refused 50/50 (`region_0_1__loc_right`, Right arrow). The old id has 0
+  hits.
+- **Engine closure:** md5 `8626ed2f79ca3dd501c2df8e0777e469` (42 files); closure ∩ diff = ∅.
+- **Local checks:**
+  - bounded vitest: 16 files, 637/637;
+  - 3 region-library round-trips: PASS;
+  - `generate-procgen-reference --check`: MATCH;
+  - Generate.py seed 1 (full accessibility): rc 0, and its rules are byte-identical to the pre-merge dump. Dirt was
+    reverted.
+- **CI at 88295411cf:**
+  - ut 48030613520 ✓;
+  - JSUT 48030613259 ✓ (3 shards 1649 files / 33465 tests; slow 52/497, the same as main);
+  - TT 48030614546 ✓ (every HEADROOM OK, max seedling-wasm 55%);
+  - train_only 48030619833 ✓ (59 files / 192 tests, the same as main 48015326954).
+- **JSUT per-file delta vs main's run 48015324763 at 3586a3d691:**
+  - `spiralReachRefusal` +2 (new);
+  - `flashSeedlingAtlasKnob` 7→9;
+  - `regionLibraryValidator` 26→29;
+  - `apworldEditor/regionRegenerateLibrary` 258→268. That file is not in the diff. Its rows are derived as served entry ×
+    committed region of the entry's substrate, so `bn_stack` enrols 10 rows: the `four` doc, p3 and p4 ×
+    `region_{1_0,2_0,2_1,1_1,0_1}` (bounce). They are listed verbatim by a local verbose run, 268/268.
