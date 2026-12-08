@@ -111,4 +111,4 @@ Robert's OK of `5c369b6dca` (7a0e6034) could not land: train 330 (`21cf1b1d57`) 
     - `[PROGRESS 27/36] an-mystery-last-tide-record PASSED 4.8s`
     - `HEADROOM OK test-substrates/playback-bot: 164.4 s of 600.0 s (27%)`
   - ×8 `48015966529`: **`Rate: 8/8 passed`**.
-  - JSUT `48015959947` and train_only `48015962297`: RUNS_PENDING
+  - JSUT `48015959947` ✓; train_only `48015962297` ✓ (3/3 train shards). D3 landed (main `3586a3d691`); the tip merges onto it clean (planning-12), so no further merge.
