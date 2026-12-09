@@ -1,0 +1,6 @@
+# box lock: TAKEN by actionnodes-countten1 shots.mjs (browser, pid 1947872) — head c862a05fb, 12 tracked change(s) frozen (untracked paths excluded: a measuring run writes logs)
+record [{"loop":1,"actions":[{"visit":"ask_bell","at":0},{"visit":"count_seven","at":2},{"visit":"watch_warned","at":5},{"visit":"ruth_no","at":6}]},{"loop":2,"actions":[{"visit":"count_seven","at":2},{"visit":"watch","at":5},{"visit":"found_locked","at":6}]},{"loop":3,"actions":[{"visit":"hattie","at":0},{"visit":"count_seven","at":2},{"visit":"count_again","at":4},{"visit":"watch_safe","at":5}]},{"loop":4,"actions":[{"visit":"hattie","at":0},{"visit":"count_seven","at":2},{"visit":"watch","at":5},{"visit":"found","at":6}]}]
+kept [1,2,3,4] observations placed 16 of 16 by loop {"1":6,"2":5,"3":4,"4":1}
+tabs drawn ["1","2","3","4"]
+bot finished — 4 loops
+page errors 0 []
