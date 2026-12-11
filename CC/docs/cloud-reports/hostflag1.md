@@ -134,3 +134,12 @@ Both are `@ci-box`, so no CI arm sees them, and their banked greens are stale at
 - js-38 owns the 2 pre-existing reds.
 - Follow-up: move the 48 local `arg` copies in other gates to `./reference/lib.mjs`'s `arg`.
 - The R5 four run whenever someone has the Cloudberry site / maze fixtures staged: `--host=` now reaches them.
+
+## Correction (planner, 2026-12-11)
+
+The base-vs-tip control for `seedling-atlas-play` did NOT measure the base. The base tree's wasm artifact was not staged, so
+the gate printed `SKIP: seedling wasm artifact not staged …` and exited 0 with no total line (0.9 s). "base 4/1" above is
+therefore wrong; the base was unmeasured here. A later independent run (box-red-bisect, at 0b7a663143 on its own
+server) measured 4/1 with the same FAIL line. The `sphere-batch-stepping` base control ran the base gate script against
+this slice's served worktree (the frontend was unchanged apart from the generated instruments.js), so it is not a clean
+base-server measurement either.
