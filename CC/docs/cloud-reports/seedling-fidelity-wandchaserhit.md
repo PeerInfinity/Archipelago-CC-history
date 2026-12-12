@@ -1,7 +1,7 @@
 # Seedling fidelity WANDCHASERHIT (wave 74): `wandShotChaserHit`
 
 Session `seedling-fidelity-wandchaserhit` (planner `seedling-fidelity-planning-32`, wave 74).
-⚖ GO: Robert, 2026-12-05T20:59:51.151Z (*"Wand-vs-chaser model half (Recommended)"*), and the launch GO.
+⚖ GO: the maintainer, 2026-12-05T20:59:51.151Z (*"Wand-vs-chaser model half (Recommended)"*), and the launch GO.
 
 | | |
 |---|---|

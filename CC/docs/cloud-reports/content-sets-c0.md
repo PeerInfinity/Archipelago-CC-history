@@ -4,7 +4,7 @@
 - **Planner:** concept-library-content-planning-9. **Reviewer:** tile-primitives-design-11.
 - **Worktree:** `~/CC/Archipelago-CC-wt-content-c0`, branch `content-c0`, base origin/main `cb6f60f3f9`.
 - **Tip:** `a32d6824ae6706e482eca7a50d840a91125cbb65`, one commit, 22 files, +2016/−22.
-- **Licence:** Robert 2026-12-05T04:09:46Z, "Launch all in order (Recommended)", for the maze Seedling-features plan. Design rulings R1–R8 are in that plan, § 5 (`NewDocs/plans/maze-seedling-features-plan.md`).
+- **Licence:** the maintainer 2026-12-05T04:09:46Z, "Launch all in order (Recommended)", for the maze Seedling-features plan. Design rulings R1–R8 are in that plan, § 5 (`NewDocs/plans/maze-seedling-features-plan.md`).
 - **Phase 0:** `NewDocs/plans/content-sets-c0-phase0.md`. GO from content-9 (six conditions) and from design-11 (six conditions); both are quoted below.
 - **Derivability census:** `NewDocs/plans/tile-derivability-census/` (design-11, 2026-12-05). Its harness and rooms were COPIED into a test fixture.
 

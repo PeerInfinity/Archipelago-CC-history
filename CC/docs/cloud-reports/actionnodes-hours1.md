@@ -10,13 +10,13 @@ behaviour now, because no hosted case has `box: "learnt"`.
 
 ## 1. Rulings and words
 
-- Robert, typed, uuid 4c0941ca (2026-12-06T20:52:20.838Z): *"I would like to set up a way for the case data to decide
+- The maintainer, typed, uuid 4c0941ca (2026-12-06T20:52:20.838Z): *"I would like to set up a way for the case data to decide
   if and when to show the hours for each node."*
-- Robert's answers, uuid cc43ca3f: **"When its paper is held (Recommended)"**, **"Say 'not now', no wait
+- The maintainer's answers, uuid cc43ca3f: **"When its paper is held (Recommended)"**, **"Say 'not now', no wait
   (Recommended)"**, **"Hide 'after' reasons too"**. The second pick, "One line per shared label", was WITHDRAWN (uuid
   0fa21f20, then b3f827bd **"Decide later (Recommended)"**). So there is no label grouping here.
 - ⚖ **The game doc's "one line" clause is deliberately NOT followed.** The game's case-format.md § visits.json ends: "…
-  and shows visits that share a label as one line". This host keeps shared-label visits as separate nodes, by Robert's
+  and shows visits that share a label as one line". This host keeps shared-label visits as separate nodes, by the maintainer's
   deferral (b3f827bd). It is not a miss.
 - **mpa-3 (pin owner), verbatim:** "OK from me as pin owner on the hunk 99d556b → 26727237e1094648e16e99cdb3fcc771f5c4645d.
   I verified it independently: 2672723 is an ancestor of the game's origin/main, and at 2672723 same-monday
@@ -27,7 +27,7 @@ behaviour now, because no hosted case has `box: "learnt"`.
   "opens …" text appears before the hours are known.
 - **Planner rulings (Phase 0 Q1–Q6):**
   - The field is `mystery.box = {kind: "learnt", told: {…}}`, derived from the export (no graph-format field).
-  - Q1 (a): the manual wait is proven at the API level only. Q1 (b), a Wait control, goes to Robert.
+  - Q1 (a): the manual wait is proven at the API level only. Q1 (b), a Wait control, goes to the maintainer.
   - Q2: a hidden node's bot wait label and planner reasoning lines lose "(opens …)". Masking its planner "too late"
     reason was also accepted.
   - Q3: the region graph `after` edges are accepted as a known leak.
@@ -151,7 +151,7 @@ Measured locally in the worktree at the tip's content.
 - ⚠ **No manual Wait control.** With the window hidden and auto-wait refused, a player has no manual Wait control; they
   reach an early window only by spending time on other visits. A `wait` entry queued through the Loops API
   (`gameState.addCustomAction('wait', …)`) does let the hidden early node start and complete (pin iv). A Wait control is
-  a new player-visible control and is with Robert via the planner.
+  a new player-visible control and is with the maintainer via the planner.
 - ⚠ **Region-graph `after` edges.** The Region Graph draws every `after` edge (A→N forward exits), so which visits a
   hidden `after` waits on still shows. Only the reason text is hidden. Regions are out of scope.
 - "short by N h" mana texts on a node inside its window include no wait, so no hour leaks there. In the planner, a
@@ -161,11 +161,11 @@ Measured locally in the worktree at the tip's content.
 
 - ⚠ **ActionNodes refuses two nodes of one name (`duplicate-name`).** Visits that share a label (four-oclock-alarm's
   desk_early / sam_waiting / sam, shop / shop_late, sack / sack_no) need distinct node names in the graph. The fixture
-  uses "…, early" and "…, refused". This belongs with Robert's deferred grouping question; the planner is logging it.
+  uses "…, early" and "…, refused". This belongs with the maintainer's deferred grouping question; the planner is logging it.
 - In four-oclock-alarm, `sam`'s window is told in the `sam` paper itself, so its hours stay hidden until that paper is
   held. mpa-3: "Don't 'fix' that; it's the case's design."
 - `sack` also has a window with `told_in: null` beside its `after_told_in`.
 
 ## 8. Next slice's line
 
-Hosting four-oclock-alarm as a world (not asked yet), once Robert rules on label grouping and on a Wait control.
+Hosting four-oclock-alarm as a world (not asked yet), once the maintainer rules on label grouping and on a Wait control.

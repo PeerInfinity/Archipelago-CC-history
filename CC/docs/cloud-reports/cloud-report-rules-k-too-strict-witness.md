@@ -171,7 +171,7 @@ In the armless closure (every item except Sword, Spear, Wand and Shield), 0 new 
 - L99 r2c7↔r8c10 (D* 20.4);
 - the pinch rows L72 r11c6↔r5c4 and L74 r2c11↔r2c2.
 
-If Robert wants them, they would be hand rulings with this evidence, or a θ below 24 with a smaller margin.
+If the maintainer wants them, they would be hand rulings with this evidence, or a θ below 24 with a smaller margin.
 
 ## §4 What moves for seeds (task 4)
 
@@ -181,8 +181,8 @@ If Robert wants them, they would be hand rulings with this evidence, or a θ bel
 |---|---|---|---|---|
 | the condition's 19 rows | `seedling_playthrough_maze` | 0 / 0 | 92 → 92 | 0 / 0 |
 | the condition's 19 rows | `seedling_er` | 0 / 0 | 92 → 92 | **3** (L99 r2c7, r6c12, r8c10) / 0 |
-| Robert's 11 rows as listed | maze | 0 / 0 | 92 → 92 | 0 / 0 |
-| Robert's 11 rows as listed | ER | 0 / 0 | 92 → 92 | 0 / 0 |
+| the maintainer's 11 rows as listed | maze | 0 / 0 | 92 → 92 | 0 / 0 |
+| the maintainer's 11 rows as listed | ER | 0 / 0 | 92 → 92 | 0 / 0 |
 | upper bound: K dropped from all 162 rows | maze | 0 / 0 | 92 → 92 | 0 / 0 |
 | upper bound: K dropped from all 162 rows | ER | 0 / 0 | 92 → 92 | 3 (the same L99 regions) / 0 |
 

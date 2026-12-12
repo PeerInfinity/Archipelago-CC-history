@@ -1,10 +1,10 @@
 // TAARR-1 probe: count arrival prints per activation / click, and the host events the iframe receives.
 // argv: <mode>  mode = bus (as tapick's script) | tab (click the panel's tab like a user) | reactivate (bus x3)
-import { chromium } from '/home/robert/CC/Archipelago-CC-wt-taarrival/node_modules/playwright/index.mjs';
-import { takeBoxLock } from '/home/robert/CC/Archipelago-CC-wt-taarrival/scripts/procgen/boxLock.js';
+import { chromium } from '~/CC/Archipelago-CC-wt-taarrival/node_modules/playwright/index.mjs';
+import { takeBoxLock } from '~/CC/Archipelago-CC-wt-taarrival/scripts/procgen/boxLock.js';
 const MODE = process.argv[2] || 'bus';
 const OUT = '/tmp/claude-1000/s/038208736619/scratchpad';
-takeBoxLock({ name: `taarrival probe ${MODE}`, kind: 'browser', repo: '/home/robert/CC/Archipelago-CC-wt-taarrival', waitSec: 1800 });
+takeBoxLock({ name: `taarrival probe ${MODE}`, kind: 'browser', repo: '~/CC/Archipelago-CC-wt-taarrival', waitSec: 1800 });
 const ARR = 'Most rooms are on the way';
 const browser = await chromium.launch();
 const page = await browser.newPage({ viewport: { width: 1400, height: 900 } });

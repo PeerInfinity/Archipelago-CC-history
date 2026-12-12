@@ -6,7 +6,7 @@ change. Game pin on the base: `frontend/modules/mystery-clue-game` at `a9b3f64` 
 
 ## 1. Ruling
 
-Robert, 2026-12-04T05:28:38.740Z (via user-decisions-liaison-9): **"Noon-bell 18/18 test"**: "the test now requires
+The maintainer, 2026-12-04T05:28:38.740Z (via user-decisions-liaison-9): **"Noon-bell 18/18 test"**: "the test now requires
 all 18 observations placed. Small and test-only: the game fix it needs landed in train 291. It closes the loop-records
 work."
 

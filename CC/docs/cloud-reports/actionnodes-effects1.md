@@ -10,19 +10,19 @@ Session `actionnodes-effects1` (Opus 5.5), planner `concept-library-content-plan
   docs-index counts, which were regenerated.
 
 **Frozen tip: `4d3764eeddad3ca0bb418f4307fc29fb3870ff95`.** The landing is content-10's to request from js-35, after
-Robert's SHA-bound land word.
+The maintainer's SHA-bound land word.
 
 No committed preset moves, and no hosted case's behaviour moves. No hosted case has `effects`, so `caseLinksForGraph`
 returns null for every committed world, and no committed graph has `shuts`.
 
 ## 1. Rulings and words
 
-- Robert, typed, uuid **33713f1a** (2026-12-06T23:18:41Z): **"I agree with the plan you described."** The plan was:
+- The maintainer, typed, uuid **33713f1a** (2026-12-06T23:18:41Z): **"I agree with the plan you described."** The plan was:
   - model causes and `needs.caused` as `after`, so discovery hides those visits until one of their causes is first
     made;
   - keep AN-HOURS-1's reason-hiding, extended to "never said";
   - build `shuts` as its own setting.
-- Robert's wording pick, uuid **a4e63719** (2026-12-06T23:25:57Z): **W1, "Say which visit shut it (Recommended)"**.
+- The maintainer's wording pick, uuid **a4e63719** (2026-12-06T23:25:57Z): **W1, "Say which visit shut it (Recommended)"**.
   The exact text is `shut: "<shutter name>" was done this loop`. It lives in one place, `actionModel.js`
   `shutWhyOf`.
 - **mpa-3 (pin owner)** OK'd the gitlink. They confirmed my reading of the export:
@@ -213,4 +213,4 @@ and still refused with `travel` removed, by both readers. Our pin stays at 1eddf
 - Hosting count-at-ten needs nothing more from AN for effects. Its export maps, and the compile check passes the test
   read. What remains is the world itself.
 - Hosting last-tide (travel and regions) needs a travel slice first. Until then it is refused by name.
-- Still deferred by Robert: label grouping, and a Wait control (its own slice when a learnt case is hosted).
+- Still deferred by the maintainer: label grouping, and a Wait control (its own slice when a learnt case is hosted).

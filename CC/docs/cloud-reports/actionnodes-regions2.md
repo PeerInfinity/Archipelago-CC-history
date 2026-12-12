@@ -1,6 +1,6 @@
 # AN-REGIONS-2 — The Last Tide hosted as the first ActionNodes world with regions (as built)
 
-Slice of `concept-library-content-planning-11` (then `-12`). Robert's rulings (2026-12-07): **"Also host Last Tide"**,
+Slice of `concept-library-content-planning-11` (then `-12`). The maintainer's rulings (2026-12-07): **"Also host Last Tide"**,
 **"Two steps (Recommended)"**, **"Yes, use them (Recommended)"** (the names, a8ebc313), **"Separate, numbered
 (Recommended)"** (shared labels, a0630cd5), **"Real time: h and min"** (the unit, 4d02a1be — built by AN-UNITS-1, train 327).
 
@@ -88,7 +88,7 @@ L3[chairman_no@15:00] L4[keybook@12:00 chairman@15:00 found@17:00]; 15/15 observ
 
 ## Re-merge onto train 330 (AN-NOONBELL-1) — tip `c4327f5caa`
 
-Robert's OK of `5c369b6dca` (7a0e6034) could not land: train 330 (`21cf1b1d57`) also edits
+The maintainer's OK of `5c369b6dca` (7a0e6034) could not land: train 330 (`21cf1b1d57`) also edits
 `tests/testCases/actionNodesMysteryTests.js`. On planning-12's word the branch merged origin/main **`8fcfe5a5a7`** once
 (merge `c4327f5caa`, parents `5c369b6dca` and `8fcfe5a5a7`). The OK does not carry over: the planner re-asks for the new tip.
 

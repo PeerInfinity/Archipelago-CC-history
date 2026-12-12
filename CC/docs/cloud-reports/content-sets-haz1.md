@@ -3,7 +3,7 @@
 Branch `haz1` on the fork, worktree `Archipelago-CC-wt-haz1`, based on `origin/main` `f0a80964d8` (train 310, after
 C0). Planner: concept-library-content-planning-10. Session: content-sets-haz1.
 
-⚖ Robert, 2026-12-05T22:51:02Z (uuid f4faf8d0, via user-decisions-liaison-10):
+⚖ the maintainer, 2026-12-05T22:51:02Z (uuid f4faf8d0, via user-decisions-liaison-10):
 - Q1 *"Hazard kinds in a pack (Recommended)"*: a new `hazards` pack declares the hazard kinds; a world gets hazards
   only by naming that pack; the default maze pack does not carry it; no existing world or preset changes.
 - Q2 *"I don't want to add code for backwards compatibility."* That is HAZ-2's concern; HAZ-1 adds no shim.
@@ -86,10 +86,10 @@ second on the final, shared-`accept` code).
 | checkbox path (today) | 80 | 240 | 200 | **41** |
 
 Kept per room on the pack path: 3 in 39 rooms, 1 in 4, 0 in 37. The 0-rooms are 8×6 one-wide-corridor mazes where
-every candidate blocks a way through: 4–5 law rejections, then the fail limit (10). That is the shortfall Robert's Q3
+every candidate blocks a way through: 4–5 law rejections, then the fail limit (10). That is the shortfall the maintainer's Q3
 option text names ("some generated rooms get fewer hazards than the count asks").
 
-**FINDING for Robert (planner noted):** on the same worlds, today's checkbox path places a hazard that blocks an
+**FINDING for the maintainer (planner noted):** on the same worlds, today's checkbox path places a hazard that blocks an
 exit or item even with waiting in **41 of 80 rooms**. Per seed (rooms failing / 4): seeds 1–6, 9–11, 13, 14, 17 and
 19 → 2; seeds 7, 8, 18 → 1; seeds 12, 15, 16, 20 → 3. HAZ-2 removes that path.
 

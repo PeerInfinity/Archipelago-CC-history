@@ -1,12 +1,12 @@
 # AN-COUNTTEN-1: Count at Ten hosted as a typed ActionNodes world (as built)
 
-Slice of `concept-library-content-planning-12`. Robert's rulings:
+Slice of `concept-library-content-planning-12`. The maintainer's rulings:
 - **"Host Count at Ten (Recommended)"** (d933264a, 2026-12-07, after AN-REGIONS-2).
 - **"Yes, use them (Recommended)"** (the names) and **"Yes, numbered (Recommended)"** (shared labels), both b9b26262,
   2026-12-08.
 - **"OK in CI logs (Recommended)"** (e1b73a4d, 2026-12-08T20:22:44Z): observation ids may print in CI logs.
 
-- **Robert, "Allow it; fix the test (Recommended)"** (20abbdf8, 2026-12-09T05:56:22Z): the case stays as generated at
+- **The maintainer, "Allow it; fix the test (Recommended)"** (20abbdf8, 2026-12-09T05:56:22Z): the case stays as generated at
   seed 1. The record row checks the visits the run made, and accepts a visit skipped because the case was already won.
 - Branch `an-countten1` on the fork, tip **`d805c2bcf2`** (`d805c2bcf2a6cec785c3de0de45f97274de642bf`). Three commits:
   - the build `aaed6b4bc7` on origin/main `c862a05fb7` (train 339);
@@ -23,7 +23,7 @@ Slice of `concept-library-content-planning-12`. Robert's rulings:
 | `actionNodes/actionCountAtTen.test.js` (33 tests) | `describeTypedWorld` (graph = export field by field, compile byte-identical, the others untyped, a two-loop record with first loop `ask_bell`, `hattie`); the two numbered groups as ruled; the names pin (below). |
 | `actionNodes/fixtures/units-before.strings.json` | Count at Ten enrolled: 172 texts from the same collector at this tree (no printer code changed). The other 7 worlds' bytes are untouched. `actionUnits.test.js`: comment only. |
 | `tests/testCases/actionNodesMysteryTests.js` + substrates config | Row **`an-mystery-count-at-ten-record`** (Playback Bot), `typedRecordByPage` over the new preset (no `asThePicker`: no regions to read). |
-| `actionNodes/fixtures/skippedVisits.js` + `skippedVisits.test.js` (5 tests) | The shared `typedRecordByPage` check "a full run made every visit" became "every visit the run made is the record's, and a visit not made waits on the win" (Robert 20abbdf8, below). |
+| `actionNodes/fixtures/skippedVisits.js` + `skippedVisits.test.js` (5 tests) | The shared `typedRecordByPage` check "a full run made every visit" became "every visit the run made is the record's, and a visit not made waits on the win" (the maintainer 20abbdf8, below). |
 | Docs | `action-nodes.md` (Count at Ten bullet, the row sentence, the typed-world list), `mystery.md` (the record list); the README index and `docsIndex.js` regenerated. |
 
 ### The graph's numbers, and where each was read (all from `visits.json` unless said)
@@ -47,7 +47,7 @@ Slice of `concept-library-content-planning-12`. Robert's rulings:
   - found's `after` is told in `paper-found_locked`, and found_locked's in `paper-ruth_no`;
   - watch_safe and watch_warned have `after: false` (never said);
   - every other window is `null` (told in the main story).
-- **Numbered groups**, in file order (Robert's ruling):
+- **Numbered groups**, in file order (the maintainer's ruling):
   - "Watch the box office at the interval, from behind the coat rail": (1) watch_safe, (2) watch_warned, (3) watch.
   - "Bring Ruth Adeyemi to the lighting box": (1) found, (2) found_locked, (3) ruth_no.
 - No entity is copied, and no effect label appears anywhere.
@@ -55,7 +55,7 @@ Slice of `concept-library-content-planning-12`. Robert's rulings:
 ### The names pin (no not-OK'd name written in code)
 
 The names are read from the case.
-- **The shown set:** what was put to Robert, meaning the visit labels, the paper titles, the questions' `asks` and
+- **The shown set:** what was put to the maintainer, meaning the visit labels, the paper titles, the questions' `asks` and
   `clock[0]`.
 - **The unshown set:** every person entity and every two-word `others` answer that the shown set does not carry. That is
   3 names. The 3 people shown are the OK'd ones.
@@ -139,7 +139,7 @@ Ordered as it happened.
   [8,8,8] [8,8,8] [8,18,18,18])`.
 - Cause: the goal's paper sits on a question slot (q.who), so Victory arrives mid-run, and Victory had no boost row
   (default 10).
-- The planner ruled (a): a separate slice, **AN-GOALMANA-1**. Robert then ruled that the runtime gives the goal item
+- The planner ruled (a): a separate slice, **AN-GOALMANA-1**. The maintainer then ruled that the runtime gives the goal item
   0 mana, with no preset change. It landed in train 346 (`7daaf8ce9e`).
 
 ### 2. The merge, `0dbd0fb931` — STOPPED on a skipped visit
@@ -159,7 +159,7 @@ Ordered as it happened.
   - `noon_bell` and `closing_film` also do. Each also needs a second paper, which sits on a visit.
   - Count at Ten is the only one whose goal needs no visit's paper.
   - Seeds 1–8 of count-at-ten: only seeds 2 and 7 put the paper on found itself.
-- Robert ruled **"Allow it; fix the test"** (20abbdf8).
+- The maintainer ruled **"Allow it; fix the test"** (20abbdf8).
 
 ### 3. The row fix, `d805c2bcf2` — green
 

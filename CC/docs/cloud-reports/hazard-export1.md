@@ -119,7 +119,7 @@ When an unpriced maze room with moving hazards goes through a library set's deri
 ## Brief premises overturned
 
 - **The brief's `HAZARD_LENGTHS` drift premise.** `packStructure.test.js:299` (`⛓ HAZ-1 — the shapes and their lengths are hazardPathGen's own lists`) already pins `HAZARD_LENGTHS` to `hazardPathGen`'s `LINEAR_LENGTHS`/`LOOP_LENGTHS`. `mazeHazardRule` reads `hazardPathGen` directly, and `HAZARD_RULE_MAX_LCM` is computed from those lists (= 8), not hardcoded.
-- **Generated vs hand rooms are indistinguishable at the export:** the payload carries no provenance marker. That is why (c) went to Robert rather than being decided here.
+- **Generated vs hand rooms are indistinguishable at the export:** the payload carries no provenance marker. That is why (c) went to the maintainer rather than being decided here.
 
 ## Defects found on the way
 
@@ -129,6 +129,6 @@ When an unpriced maze room with moving hazards goes through a library set's deri
 
 ## Next
 
-- A generator-side provenance marker, only if Robert ever wants hand and generated hazard rooms told apart at the export.
+- A generator-side provenance marker, only if the maintainer ever wants hand and generated hazard rooms told apart at the export.
 - Priced hazard rooms (still refuse) are their own slice.
 - Option B is not started.

@@ -13,7 +13,7 @@ Does L72, played from the real landing tile (11,1), need a weapon and NOT the Da
 
 ## Answer
 
-**Robert is right on both counts, from the landing tile:**
+**The maintainer is right on both counts, from the landing tile:**
 - **The Dark Suit is not needed** to reach r6c17 (and from there r5c4 and r11c11). Sword ×1, Ghost Spear and Shield ×2 each give a
   hitless line on two fresh pages, every one killing `lavarunner@136,88` before it could touch the player.
 - **The Wand does not work.** It is GAME NO, with a source reason.
@@ -261,7 +261,7 @@ box, and no source reason was found. Both cells stay **UNWITNESSED**.
 | r0c11→r2c10 | no arm | RULE STRICTER | RULE STRICTER |
 | others | | UNWITNESSED | UNWITNESSED |
 
-**For Robert's decision:**
+**For the maintainer's decision:**
 - The door-fix rule is acceptable in the suit direction (stricter).
 - It is **looser on the Wand**: wherever runner@136,88 guards the route, the Wand should leave the ARM set.
 - Removing the suit requirement on r6c17/r5c4/r11c11 would be the game-equal rule for Sword/Spear/Shield ×2, but it changes no sphere

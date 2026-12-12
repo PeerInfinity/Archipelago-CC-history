@@ -1,6 +1,6 @@
 # TAARR-2 — the text adventure prints its arrival once (resync skip + pin)
 
-Robert's ruling (06:04:45Z, via planning-9): "Fix it (Recommended)". Probe: `content-sets-taarrival.md`.
+The maintainer's ruling (06:04:45Z, via planning-9): "Fix it (Recommended)". Probe: `content-sets-taarrival.md`.
 
 **Tip `c0644dca4d25d4e913864ade34495b8e651ee965`** on `origin/taarrival2`, one commit on `origin/main` `d7b7f9e0ee`
 (still main's head when re-measured at the end). The branch is pushed; it is NOT on main. Landing goes through the

@@ -1,10 +1,10 @@
 # AN-REGIONS-1 — regions and travel in ActionNodes, as a general feature (as built)
 
 Branch `an-regions1` on the fork, base `an-effects1` @ `4d3764eedd`, tip `96a7125507`. Shared `b80d829` (on shared's
-main). Step 1 of two (⚖ Robert 2026-12-07, "Two steps"): the feature, tested on a made-up graph, plus a headless check
+main). Step 1 of two (⚖ the maintainer 2026-12-07, "Two steps"): the feature, tested on a made-up graph, plus a headless check
 that the game's Last Tide case can be won. Hosting Last Tide is AN-REGIONS-2.
 
-## Rulings it was built to (Robert, 2026-12-07)
+## Rulings it was built to (the maintainer, 2026-12-07)
 
 - Regions are scoped: nodes are sub-regions, grouped into regions ("We're currently doing something like that for Seedling").
 - Travel is **added to the visit's price**: an act on a node in another region charges travel + its own time as ONE action. Moves stay free.
@@ -53,13 +53,13 @@ that the game's Last Tide case can be won. Hosting Last Tide is AN-REGIONS-2.
 - (E) the bot plan ring marks the AN member nodes, never their box; Seedling's member → merged node map is unchanged in the mixed world, so the cells its solver routes draw on are the ones they were.
 - Mutants, each red: nothing boxed (11 red), no one-node box (9), badge on the AN box, AN key toggles, merged saves the box, placement reads the box.
 
-**Layout, measured (D).** Direction-aware layout at the defaults (grouping `soft`) on the mixed world, merged view, graph look and map look: `report.overlaps` stays **0** before and after. My own bounding-box count (parent/child pairs excluded) goes 0 → **2**: the town box × the yard box, and the town box × boathouse. The cause is that soft grouping does not keep a compound's members together — the same effect gives today's nested Seedling (no AN) **414** such pairs (189 under twoStep). No layout code changed; keeping AN boxes tight would be a separate layout ask (cc-23 offers it to Robert).
+**Layout, measured (D).** Direction-aware layout at the defaults (grouping `soft`) on the mixed world, merged view, graph look and map look: `report.overlaps` stays **0** before and after. My own bounding-box count (parent/child pairs excluded) goes 0 → **2**: the town box × the yard box, and the town box × boathouse. The cause is that soft grouping does not keep a compound's members together — the same effect gives today's nested Seedling (no AN) **414** such pairs (189 under twoStep). No layout code changed; keeping AN boxes tight would be a separate layout ask (cc-23 offers it to the maintainer).
 
 **Positions (cc-23 condition 4, from the first draft).** Positions are saved only on a node drag (`graphInteractionManager.js:30`), never on a world switch; under per-group boxing the store follows the user's view as before (`ui.nodePositions` for separate/nested, `ui.mergedNodePositions` for merged), and no box parent enters either.
 
 ## Words (all in one place each)
 
-`actionNodes/regionWords.js`: "+1 h to get to the quay" (card), "1 h to get to the quay, then …" (click line), "You are at the town." (Resources), "the way to X now takes … (queued with …): queue it again" (gate). Robert accepted items 1–4. The first draft's Sub-regions title and node-look hint were dropped with the per-world override.
+`actionNodes/regionWords.js`: "+1 h to get to the quay" (card), "1 h to get to the quay, then …" (click line), "You are at the town." (Resources), "the way to X now takes … (queued with …): queue it again" (gate). The maintainer accepted items 1–4. The first draft's Sub-regions title and node-look hint were dropped with the per-world override.
 
 ## Runs
 

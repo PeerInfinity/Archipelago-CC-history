@@ -3,7 +3,7 @@
 Branch `haz2` on the fork, worktree `Archipelago-CC-wt-haz2`, built on **HAZ-1** `haz1` @ `44937556d4` (train 312 with
 train B). Planner: concept-library-content-planning-10. Session: content-sets-haz2. Shared stays at `5adab7e`.
 
-⚖ Robert's rulings, verbatim:
+⚖ the maintainer's rulings, verbatim:
 - 2026-12-05T22:51:02Z (uuid f4faf8d0): Q1 *"Hazard kinds in a pack (Recommended)"*; Q2 (free text) *"I don't want to
   add code for backwards compatibility."*; Q3 *"Only harmless placements (Recommended)"*.
 - 2026-12-06T02:18:06Z (uuid 77a0b2a3): *"HAZ-2, then Closing Film"*; Q3 *"Reword to 'up to 3' (Recommended)"* ("The
@@ -91,7 +91,7 @@ preset or recorded output of the definition exists.
 | Initialise | 9 rooms, 3 each (no law) | REFUSED: "the world's content stack [maze, hazards] was not loaded" | 9 rooms: 0,0,0,0,3,0,3,3,3, each neutral; `procgen_metadata.exists = [hazards]` |
 | Regenerate | 3 each | REFUSED: "a "maze" region needs the content pack(s) [maze, hazards], and no loaded content set holds them" | lands; hazards where the law allows |
 
-The "before A" refusal was the STOP that went to Robert (answered by ca7c5186 and c2bd8b47).
+The "before A" refusal was the STOP that went to the maintainer (answered by ca7c5186 and c2bd8b47).
 
 **`tile_kinds_demo` (committed; `procgen_metadata.1.exists = [furniture, ledges]`), regenerate in the editor.**
 - Base: REFUSED in 5 of 9 rooms: "maze biome "scattered" places tile kinds, but the world names no pack under "what
@@ -226,4 +226,4 @@ Removing it changes the APWorld regenerate op's shape (`rulesDocOps` validates `
 
 Built on `haz1`, which rides in train 312 with train B. Main is NOT merged yet: the planner gives the cue when 312 lands.
 Then merge main once, and re-measure on 312's main: the derived-table md5 (js-33: `2b3ff8e3` after 311), SHIPPING, the
-C0 corpus pins and the producer `--check`s. The landing ask goes to Robert on the merged tip.
+C0 corpus pins and the producer `--check`s. The landing ask goes to the maintainer on the merged tip.

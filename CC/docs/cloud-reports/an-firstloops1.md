@@ -1,7 +1,7 @@
 # an-firstloops1: `pinFirstLoops` rebuilds its expected from the host on every poll (test-only)
 
-- **Slice:** AN-FIRSTLOOPS-RACE-1 (Opus, local). Planner: `concept-library-content-planning-13`. Picked under Robert's
-  pace ruling (uuid 02684096, "About 3 slices"); offered to Robert as "Fix the Count at Ten test flake … Test-only".
+- **Slice:** AN-FIRSTLOOPS-RACE-1 (Opus, local). Planner: `concept-library-content-planning-13`. Picked under the maintainer's
+  pace ruling (uuid 02684096, "About 3 slices"); offered to the maintainer as "Fix the Count at Ten test flake … Test-only".
   Bound by js-38's GUARD: build `expected` only from what the host actually received, never from the page; a mutant
   that drops a state must stay RED.
 - **Base:** `origin/main` @ `1799c45828`. **Branch:** `an-firstloops1` on the fork. **Commit:** `cadb510585`.

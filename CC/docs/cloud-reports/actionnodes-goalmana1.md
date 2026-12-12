@@ -15,8 +15,8 @@ The brief's fix was (a): a mana-0 `boosts` row for the goal item in the compiled
 Phase 0 measured it with a throwaway probe: each preset gets +6/-0 lines, one hunk, the row as boosts' last key. That
 part was as predicted. **But every boosts row is also a Resources-panel row** (runtime `model.boons` →
 `_publishBoosts` → `resourceLedger.setBoosts` → `resourcesPanel.js` one row per boost). So all 7 worlds would show
-"Victory: 0 held: nothing". That is player-visible, so the session stopped and the question went to Robert.
-⚖ **Robert 2026-12-08: "Victory gives 0 mana (Recommended)"**: the runtime's table gives the goal item 0. There is no
+"Victory: 0 held: nothing". That is player-visible, so the session stopped and the question went to the maintainer.
+⚖ **the maintainer 2026-12-08: "Victory gives 0 mana (Recommended)"**: the runtime's table gives the goal item 0. There is no
 block row, no preset moves, and the panel is unchanged.
 
 ## As built (7 files, +85/-13)

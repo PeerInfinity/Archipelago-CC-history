@@ -1,6 +1,6 @@
 # AN-UNITS-1 — a clocked world prints amounts as clock time (as built)
 
-Slice of `concept-library-content-planning-11`. Robert's ruling (2026-12-07, via mystery-planning-archipelago-3):
+Slice of `concept-library-content-planning-11`. The maintainer's ruling (2026-12-07, via mystery-planning-archipelago-3):
 **"Real time: h and min"**. Last Tide counts in half hours, and the card printed `<n> <unit>`, so it would have
 said "+2 half hour". The fix: print clock time, as in "+1 h to get to the boatyard", "+30 min", "You would wait 1 h 30 min".
 
@@ -89,5 +89,5 @@ M4 above holds it.
 ## Known gap (ruled)
 
 loopUI's queue row prints "Progress: <floor units> of <amount>". At 30 minutes a unit it reads **"Progress: 1 of 1 h"**
-(1 unit done out of 2). Robert ruled "Both as time" (89df5ad6); a follow-up slice does it with `formatPoolTime`, and
+(1 unit done out of 2). The maintainer ruled "Both as time" (89df5ad6); a follow-up slice does it with `formatPoolTime`, and
 its 60-minute text ("1 of 2 h" → "1 h of 2 h") is the pin that slice moves. Untouched here.

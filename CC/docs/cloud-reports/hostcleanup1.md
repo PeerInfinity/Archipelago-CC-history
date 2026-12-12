@@ -1,14 +1,14 @@
 # HOST-CLEANUP-1 — gates read `--name=` with lib's `arg`; `ci-gates.mjs` refuses a flag it does not read (as-built)
 
 - Session: `content-sets-hostcleanup1` (Opus), planner `concept-library-content-planning-13`.
-- ⚖ Robert 2026-12-10, Q2: **"Finish the --host cleanup (Recommended)"**. Tooling only; no player-visible change.
+- ⚖ the maintainer 2026-12-10, Q2: **"Finish the --host cleanup (Recommended)"**. Tooling only; no player-visible change.
 - Base `origin/main` 692d248a38 (train 373, HOST-FLAG-1). Branch `hostcleanup1` on the fork:
   - `fd68776eda` hostcleanup1: gates read --name= with lib's arg; ci-gates refuses a flag it does not read
   - `725820c937` standing-values: re-bank 26 rows at fd68776eda (hostcleanup1)
 - 56 files, 0 gitlinks. The only file outside `scripts/procgen/` is the generated
   `frontend/modules/procgenDocs/generated/instruments.js` (8 lines: one script's helper name).
 
-## The count (Robert's option said "48"; measured at base)
+## The count (the maintainer's option said "48"; measured at base)
 
 - In `scripts/procgen`, 249 files define an argv helper named `arg`. **51 of them are gates** (`check-*.mjs`, out of
   106); 198 are not.

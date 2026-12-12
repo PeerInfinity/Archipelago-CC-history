@@ -4,9 +4,9 @@ Branch `an-progress1`, tip `27b7c19545` (base `origin/main` `c249769e6d`; AN-UNI
 Session: Opus implementation slice; planners concept-library-content-planning-11 → -12.
 
 ## Rulings
-- ⚖ Robert 2026-12-07, uuid 89df5ad6 — "Both as time (Recommended)": the queue row's "Progress:" prints both numbers as
+- ⚖ the maintainer 2026-12-07, uuid 89df5ad6 — "Both as time (Recommended)": the queue row's "Progress:" prints both numbers as
   time in every case; Last Tide "30 min of 1 h"; the hour cases "1 of 2 h" → "1 h of 2 h".
-- ⚖ Robert 2026-12-08, uuid d580121c — "Same as the queue line (Recommended)": the current-action label's "Progress:"
+- ⚖ the maintainer 2026-12-08, uuid d580121c — "Same as the queue line (Recommended)": the current-action label's "Progress:"
   (`loopRenderer.js`, hardcoded "mana") uses the same printer in the same slice; mana worlds byte-unchanged.
 
 ## What was built
@@ -42,7 +42,7 @@ Session: Opus implementation slice; planners concept-library-content-planning-11
   - R1 revert the queue row line alone → "Progress: 1 of 1 h", "Progress: 3 of 2 h" (2 red; mana row green).
   - R2 revert the label line alone → "Progress: 1 of 2 mana", "Progress: 3 of 4 mana" in the half-hour world (2 red).
 
-## OPEN finding — percent round trip floors a whole unit down (pre-existing, not fixed; queued by planning-12 for Robert)
+## OPEN finding — percent round trip floors a whole unit down (pre-existing, not fixed; queued by planning-12 for the maintainer)
 Both lines rebuild the amount done from a percentage, `(progress / 100) * cost`. At 1 unit of a 3-unit action that is
 `0.9999999999999998`, which floors to 0: "Progress: 0 h of 1 h 30 min" (before this slice: "0 of 1.5 h"). It changes
 what players see, so it is left for a later slice (an epsilon on the floor, or rounding to the pool's resolution). The
@@ -64,4 +64,4 @@ pins use pairs that come through the percent round trip exactly.
   - Train tier 47958566957 (dispatch `train_only`; the slice touches no train-tier subject): success, 3/3 shards.
 
 ## Next
-- The OPEN finding above (an epsilon on the floor) is queued by planning-12 for Robert.
+- The OPEN finding above (an epsilon on the floor) is queued by planning-12 for the maintainer.

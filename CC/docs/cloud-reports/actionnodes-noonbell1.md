@@ -1,6 +1,6 @@
 # AN-NOONBELL-1 — the mystery rows read only their own story's states (as built)
 
-Slice of `concept-library-content-planning-11`. Robert's ruling (2026-12-07, via user-decisions-liaison-10, uuid
+Slice of `concept-library-content-planning-11`. The maintainer's ruling (2026-12-07, via user-decisions-liaison-10, uuid
 9d9e676b-1611-4871-ac0b-ab70d2628c9a): **"Fix it (Recommended)"**. This is a test-only fix for the Noon Bell record row's
 timing leak, so that D3 (`tile-d3-exit-pocket`, `4a674d3148`) can land unchanged.
 

@@ -1,6 +1,6 @@
 # Seedling fidelity WANDSWINGDRILL (wave 70) — `itemPressHeldBySlash`, `drillSightLineGame`
 
-Session `seedling-fidelity-wandswingdrill` (planner `seedling-fidelity-planning-26`, wave 70). ⚖ GO: Robert, 2026-11-27
+Session `seedling-fidelity-wandswingdrill` (planner `seedling-fidelity-planning-26`, wave 70). ⚖ GO: the maintainer, 2026-11-27
 (*"All of these in parallel, if possible."*, option "Draft W70: W68's two gaps"), and the launch GO.
 
 | | |

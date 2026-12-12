@@ -2,7 +2,7 @@
 
 - **Slice:** TOPDOWN-GOAL-1 (Opus, local), planner `concept-library-content-planning-12`. Follows the measure-only
   slice topdown-goal0.
-- **Rulings (Robert, 2026-12-08, through user-decisions-liaison-11):** 8aa75dd8 (scope a fix, measure first; "This is a
+- **Rulings (the maintainer, 2026-12-08, through user-decisions-liaison-11):** 8aa75dd8 (scope a fix, measure first; "This is a
   bug in the existing presets"); **940fa6c6** "Yes, carry the goal over"; **e4e347b6** "Yes, just use Triforce" (AP_7–9,
   no Victory added); **467fce50** "Yes, include it" (mystery_street_test, the same rule as the other 13).
 - **Base:** `origin/main` @ `c249769e6d`. **Branch:** `topdown-goal1` on the fork. Commits `2cdd4fe027` (the fix + 13
@@ -140,4 +140,4 @@ constant goal for `procgen_topdown/AP_1`: on the merged trial it expected `{kind
   - ut 47987495584: success;
   - TT 47987501934: success, HEADROOM OK in all 9 batches (19–60%; seedling-js 60% is the highest);
   - train_only 47987505034: all three shards succeeded.
-- Robert's land OK 37a50637 binds to `4d80bdfefd`. This tip needs a fresh ask.
+- The maintainer's land OK 37a50637 binds to `4d80bdfefd`. This tip needs a fresh ask.

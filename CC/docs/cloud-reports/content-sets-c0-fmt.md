@@ -60,7 +60,7 @@ HEADROOM, all OK:
 ## Process notes (record for the next brief)
 
 1. **Commit and push went ahead of the report.** The planner's GO was for Phase A. I committed and pushed in the same step as the green gates, before reporting. No harm was done: it is a fork slice branch and nothing downstream consumes it. It still ran ahead of the GO's scope.
-2. **⛔ `check-procgen-docs.mjs` drives Chromium** (`import { chromium } from '@playwright/test'`, `chromium.launch()`, around line 182). I ran it WITHOUT the box lock. That broke the one-browser rule (Robert 2026-12-04). Next brief: list `check-procgen-docs` as a browser job that takes the box lock, or leave it to CI.
+2. **⛔ `check-procgen-docs.mjs` drives Chromium** (`import { chromium } from '@playwright/test'`, `chromium.launch()`, around line 182). I ran it WITHOUT the box lock. That broke the one-browser rule (the maintainer 2026-12-04). Next brief: list `check-procgen-docs` as a browser job that takes the box lock, or leave it to CI.
 
 ## For the next slice
 

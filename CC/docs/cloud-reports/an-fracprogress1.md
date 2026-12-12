@@ -3,7 +3,7 @@
 Branch `an-fracprogress1` (fork), tip `ddac315546` = `fd0369504b` (the slice) + merge of origin/main `17c9a97a18` +
 `ddac315546` (docs index regenerated after the merge). Planner: concept-library-content-planning-13.
 
-## Rulings (Robert, 2026-12-09, relayed and verified by the planner)
+## Rulings (the maintainer, 2026-12-09, relayed and verified by the planner)
 
 - 42d33f9f "Fractional Progress (Recommended)": the slice started as a per-world switch, default OFF.
 - c3248b4f: step "Every minute (Recommended)"; zero "'0 min' on all clock worlds (Recommended)".
@@ -33,7 +33,7 @@ Examples (all pinned): "Progress: 1.4 of 3 mana"; "Progress: 24 min of 1 h"; "Pr
 ## Phase 0 findings that overturned the brief
 
 - The brief named `loopUI.js` as the caller; `loops/loopRenderer.js` is the second (no change needed in either).
-- OFF printed "Progress: 0 h of 30 min" for the whole of a 1-unit action in 30-min worlds (0 always "0 h"). Robert
+- OFF printed "Progress: 0 h of 30 min" for the whole of a 1-unit action in 30-min worlds (0 always "0 h"). The maintainer
   ruled "0 min" (c3248b4f); only the progress line moved, every other zero amount keeps formatPoolTime's "0 h".
 - Before the switch was dropped: the six clocked mystery worlds were the useful candidates (their line was inert,
   "0 h of 1 h" until done); the two mana worlds were not.
@@ -44,7 +44,7 @@ Stored costs are whole tenths (pinned: every committed preset's loop_costs and e
 cost both lines print is `_estimateActionCost`, which applies the region-XP discount (`proposedLinearFinalCost` =
 base / reduction(level)) wherever xpEffect is "cost" — the default for every non-AN world, and the two AN mana worlds.
 10 at L1 = 9.524 (total prints "9.5"): the plain floor showed "9.5 of 9.5" for the last ~0.25 % BEFORE the end. 3 at
-L1 = 2.857 (total "2.9"): the plain floor could never reach the total ("2.8 of 2.9" at the end). Robert's 04af013f
+L1 = 2.857 (total "2.9"): the plain floor could never reach the total ("2.8 of 2.9" at the end). The maintainer's 04af013f
 clamp fixes both; also applied at minute steps (fixture costs 1.04 h / 0.96 h; no committed clocked world discounts —
 their xpEffect is "none").
 

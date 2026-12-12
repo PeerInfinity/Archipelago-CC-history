@@ -13,20 +13,20 @@ r6c17→r0c11 Shield×2 / Wand lines at (240,116)?
 - This slice reports only. No rule, preset, atlas, table, solver or `CONTACT_FIDELITY` change was made.
 - "L32": level 32 has no LavaChain at all. Its entities are tree, stairsdown, fallrocklarge, control, burnabletree and watcher.
   LavaChains exist only on L72 (9), L75 (3), L76, L78, L79 and L99. So this report answers for **L72**.
-- The planner's two addenda (Robert: *"the lava chains appear and disappear on a cycle"*, then *"I didn't mean to imply that the
+- The planner's two addenda (the maintainer: *"the lava chains appear and disappear on a cycle"*, then *"I didn't mean to imply that the
   base is ever passable. Only the chains, on a cycle."*) are covered in §1.1, §2.3 and §4.
 
 ## Answer
 
 **No. Without the Dark Suit, r9c14 cannot be entered, in any phase of the chain cycle.** The arms are not what blocks it. The two
-chain **bases** (Solid at all times, as Robert says) and the **lava** around them leave no dry gap a player box fits through. In the
+chain **bases** (Solid at all times, as the maintainer says) and the **lava** around them leave no dry gap a player box fits through. In the
 game, the free floor of r9c14 is a 14 × 6 px pocket of player-origin positions, at the top of cell (15,9). Its sides are:
 - chain@224,144's base on the left;
 - chain@240,152's base below;
 - lava (16,9) on the right;
 - lava (15,8) above.
 
-The arms only matter on other lanes. Robert is right that the arms are timed and passable (§2.3, and §3: a Shield×2 line crosses
+The arms only matter on other lanes. The maintainer is right that the arms are timed and passable (§2.3, and §3: a Shield×2 line crosses
 four of them on row 7). Here, though, the wall is the bases plus the lava.
 
 ### Answer table
@@ -77,7 +77,7 @@ All lines start in r11c11 after the arm has killed the runners on the way (§2.2
 
   The base is drawn, fully opaque except its 4 corner pixels, in **every** frame. It is Solid in every frame too. The rotation
   (`angle = 90*direction`, `:52`) turns about the origin (8,8), so the base never moves. Only the arm appears and disappears.
-  That matches Robert's correction exactly.
+  That matches the maintainer's correction exactly.
 - **The arm.** `reach()` (`:75-94`) runs while the anim is `extend` or `hit` (`:57-60`). It hurts a Player or Enemy touching
   `getRect(dir)` (`:96-119`): a 4 × 48 px rect beyond the base (force 5, damage 1). The animation restarts when
   `Game.worldFrame(Main.FPS, 2) == 0` (`:53`). The period is `timePerFrame 45 × loops 2 = 90` ticks.
@@ -204,7 +204,7 @@ t614), so they are not counted as base evidence.
   - Every lava entry falls between x = 256.70 and 258.14, at the model's state boundary at 256.
   - None entered r9c14's cells.
 
-### 2.3 The arm windows (Robert's addendum)
+### 2.3 The arm windows (the maintainer's addendum)
 
 From `E/arm-windows.txt`. Every L72 arm is live at Game.time % 90 ∈ [0, 21] and clear for the other 68 ticks. The player is hit if
 its box touches the rect on a live tick; the edges are inclusive (`seedlingDemo/lavaChain.js:rectTouchesBox`).
@@ -299,7 +299,7 @@ r9c14 holds no location, and every exit from it except r11c11 already needs the 
 region sphere is wrong by two.
 
 **Fix (c), "LavaChain bodies as walls": right for the base, never for the arm, and incomplete as a whole-cell rule.**
-- **Right.** The base is Solid in every phase (§1.1). Robert's correction agrees. As a wall, chain@224,144 and chain@224,160 fill
+- **Right.** The base is Solid in every phase (§1.1). The maintainer's correction agrees. As a wall, chain@224,144 and chain@224,160 fill
   (14,9) and (14,10) whole. That removes the crossing through them.
 - **Incomplete.** chain@240,152 covers no whole cell. Under the current rounding law (`entitySealedTiles`) a whole-cell wall model
   leaves (15,9) and (15,10) open and joined. That is exactly the wrong join: in the game, (15,9)'s free half and (15,10)'s free half

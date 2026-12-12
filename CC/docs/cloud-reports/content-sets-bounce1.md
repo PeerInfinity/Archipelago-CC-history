@@ -1,7 +1,7 @@
 # BOUNCE-1 — as built: the demo bounce pack captures zone 0 (×3), and the spiral reach refusal
 
 Session content-sets-bounce1 (Opus), 2026-12-07. Planner concept-library-content-planning-11.
-Worktree `/home/robert/CC/Archipelago-CC-wt-bounce1`, branch `bounce1`, base the frozen D3 tip
+Worktree `~/CC/Archipelago-CC-wt-bounce1`, branch `bounce1`, base the frozen D3 tip
 `4a674d3148` (D3 = TRAIN 323 was not yet on `origin/main` `03813d65f1` at start). The merge with main
 waits for the planner's word after 323 lands.
 
@@ -14,11 +14,11 @@ waits for the planner's word after 323 lands.
 
 ## Rulings carried
 
-- ⚖ Robert (via user-decisions-liaison-10, 18:19Z): "Capture zone 0, 3 rooms"; "Yes, refuse them", with the
+- ⚖ the maintainer (via user-decisions-liaison-10, 18:19Z): "Capture zone 0, 3 rooms"; "Yes, refuse them", with the
   validator **warning** (never an error).
-- ⚖ Robert (18:38Z): the entry name "Bounce Stack" OK'd. Internal id `bn_stack` (planner; named after the
+- ⚖ the maintainer (18:38Z): the entry name "Bounce Stack" OK'd. Internal id `bn_stack` (planner; named after the
   fixture `bounceStack`, like its siblings `bn_tower` ← easyTower, `bn_fork` ← fork), not BOUNCE-0's `bn_right`.
-- ⚖ Robert (19:02Z): the pack warning is shown in the panel; the Seedling playthrough-atlas spiral: "Keep refusing".
+- ⚖ the maintainer (19:02Z): the pack warning is shown in the panel; the Seedling playthrough-atlas spiral: "Keep refusing".
 
 ## 1. The pack (a1)
 
@@ -85,7 +85,7 @@ Printed text, e.g.: `entry "cb_jetpack" gates on "Jetpack", which no entry of th
 growth, which reassigns items; a shuffled spiral keeps each entry's captured items, so a spiral world built from
 this pack alone cannot reach what it gates`. **The panel shows it** when a served pack is ticked
 (`procgenPipelineUI.js` `this.warning = "Region library '<file>': " + warnings.join('; ')`); applying a preset
-does not (`resolveLibrarySelection` forwards only id-drift warnings). Robert ruled: keep it in the panel.
+does not (`resolveLibrarySelection` forwards only id-drift warnings). The maintainer ruled: keep it in the panel.
 
 ### `presetRun.js` `oracleErrors` = null for spiral
 

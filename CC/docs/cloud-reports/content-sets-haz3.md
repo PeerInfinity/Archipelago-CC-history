@@ -3,7 +3,7 @@
 Branch `haz3` on the fork, worktree `Archipelago-CC-wt-haz3`, built on origin/main **`054334110062cc8882720af390748be5664d09e6`**
 (train 313, HAZ-2). Planner: concept-library-content-planning-10. Session: HAZ-3 (Opus). Shared not touched.
 
-⚖ Robert's rulings, verbatim:
+⚖ the maintainer's rulings, verbatim:
 - 2026-12-06T07:14:14Z (uuid aee3e912), Q1 **"Remove dead hazardOpts (Recommended)"**: *"HAZ-2 left the hazardOpts
   setting as an empty pass-through in 39 files (10 source, 8 scripts, 7 test cases, 12 unit tests, 2 docs; I counted 39
   on main). Small, low-risk, no change a player can see."*

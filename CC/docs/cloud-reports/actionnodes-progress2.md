@@ -1,7 +1,7 @@
 # AN-PROGRESS-2 — the Loops "Progress:" amount done is not floored one step short (as-built)
 
 Slice of the ActionNodes arc. Session `actionnodes-progress2` (Opus), planner `concept-library-content-planning-12`.
-Ruling: Robert 2026-12-08 via user-decisions-liaison-11 (uuid ebd669c7-47ba-4478-8c5a-dd7592353825), **"Yes, small
+Ruling: the maintainer 2026-12-08 via user-decisions-liaison-11 (uuid ebd669c7-47ba-4478-8c5a-dd7592353825), **"Yes, small
 slice (Recommended)"**: the line reads "30 min of 1 h 30 min" / "1 of 3 mana"; only lines hit by the rounding change move.
 
 - Base: `origin/main` 422a11f1ce. AN-PROGRESS-1 (27b7c19545) is an ancestor (`git merge-base --is-ancestor` → exit 0).

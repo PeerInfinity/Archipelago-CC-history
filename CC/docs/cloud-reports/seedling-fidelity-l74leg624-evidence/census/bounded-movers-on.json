@@ -50,7 +50,7 @@
   },
   {
    "row": "frontend/modules/seedlingDemo/seedlingCanCross.test.js > the game witness \u2014 a door-built arrival's `can`, recorded on the game (D3) `cancross-l16-sword-none` IS canCross's `none` witness for L16 \u2192 L17 with the Sword, byte for byte",
-   "why": "AssertionError: expected { Object (ticks, hash, ...) } to match object { ticks: 206, landed: 17, \u2026(2) } (2 matching properties omitted from actual)     at Proxy.<anonymous> (file:///home/user/Archipelago-CC/node_modules/@vitest/expect/dist/index.js:1216:10)     at Proxy.<anonymous> (file:///home/use"
+   "why": "AssertionError: expected { Object (ticks, hash, ...) } to match object { ticks: 206, landed: 17, \u2026(2) } (2 matching properties omitted from actual)     at Proxy.<anonymous> (file:///home/user/Archipelago-CC/node_modules/@vitest/expect/dist/index.js:1216:10)     at Proxy.<anonymous> (file:///home/user"
   },
   {
    "row": "frontend/modules/seedlingDemo/seedlingCanCross.test.js > the game witness \u2014 a door-built arrival's `can`, recorded on the game (D3) the default dash mode is the solver's, and its L16 \u2192 L17 plan IS `dash-l16-sword-all`, every field but its prose",

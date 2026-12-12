@@ -1,10 +1,10 @@
 # AN-EXITS-1 — explicit exit nodes between regions (as built)
 
 Slice of the ActionNodes arc. Worktree `Archipelago-CC-wt-an-exits1`, branch `an-exits1` on the fork, base
-`c177518ed8` (origin/main, train 383). Rulings: ⚖ Robert 2026-12-11 (finding 208: a separate exit node per region
+`c177518ed8` (origin/main, train 383). Rulings: ⚖ the maintainer 2026-12-11 (finding 208: a separate exit node per region
 transition, its cost the transition's; no transition by selecting an action elsewhere; no move charged unasked; the
-route dialog "As described"), ⚖ Robert 2026-12-12 6b145caa (no backward compatibility), planner D1–D5 GO, and the
-short-route rule ⚖ Robert 2026-12-12 47991a09 (18:14:30Z), *"Same as today: refuse (Recommended)"*: a short route is
+route dialog "As described"), ⚖ the maintainer 2026-12-12 6b145caa (no backward compatibility), planner D1–D5 GO, and the
+short-route rule ⚖ the maintainer 2026-12-12 47991a09 (18:14:30Z), *"Same as today: refuse (Recommended)"*: a short route is
 [OK] in both modes, nothing queued (the package's "Loop mode queues it" parenthetical was wrong; disclosed and confirmed).
 
 ## Commits
@@ -34,7 +34,7 @@ short-route rule ⚖ Robert 2026-12-12 47991a09 (18:14:30Z), *"Same as today: re
 - **Click (D4, D5).** `routeDialog.js` (pure line model + DOM; `lastRouteDialog()`), `performNode` asks through
   `deps.askRoute`. Accept: Loop mode queues each move (`act {exit, label, regionName}`) then the action; outside it
   `moveNow` then `actNow`. No way: "There is no open way to {region} yet." [OK]. Short of the whole route: the lines,
-  the total, the click's refusal, [OK], in both modes (⚖ Robert 47991a09). Card: own price, judged after the route; exit
+  the total, the click's refusal, [OK], in both modes (⚖ the maintainer 47991a09). Card: own price, judged after the route; exit
   card: label + cost.
 - **Record (D3).** `mysteryMoves {loop: [[region, at, k]]}` kept apart; `mysteryRecordOf` merges `{move, at}` in
   act order. `mysteryVisits` and the papers stay visits-only.

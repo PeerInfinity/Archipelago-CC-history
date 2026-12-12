@@ -3,13 +3,13 @@
 **The whole-game Seedling wasm walk, seed 1, with the five new hammer switches (and fidelity's `PARTIAL_DODGE_REPROBE`). Base: `hammer-stack-off4`
 @`2506a1fd9b` (main `176ef1c2ae` + the five OFF slices). Arms: A (ALL+ ; NEW) ×3, P (ALL+, the control), L (base defaults), and the skip probe. MEASURE ONLY.**
 
-Launcher: `seedling-hammer-phase-planning-22`. Ruling: Robert 2026-12-05, *"Re-measure-15 walk (Recommended)"*. The harness pinned the branch
+Launcher: `seedling-hammer-phase-planning-22`. Ruling: the maintainer 2026-12-05, *"Re-measure-15 walk (Recommended)"*. The harness pinned the branch
 **`claude/seedling-whole-game-wasm-remeasure-ucz2lr`**, and every push went there. **No code commit was made**; every commit on top of the base is
 evidence under `CC/docs/cloud-reports/` (`git diff --stat 2506a1fd9b HEAD -- frontend scripts test_json` is empty). No instrument patch was needed. **Not for landing.**
 
 ⚠ The walk is bimodal: every number is a sample ("k/N runs"). Labels: **A** = ALL+ ; NEW (21 names), **P** = ALL+ (15), **L/base** = no `SEEDLING_*`.
 
-## Summary for Robert
+## Summary for the maintainer
 
 - **A crosses L72 → L73 → L74 → L75 in 2 of its 4 runs (A1 and the skip probe S1; 1 of the 3 plain A runs): 39/48.** It is the first walk past L72.
   - **L72 → L73** (39:4) solves hitless, 803 / 802 ticks, by `PHASE_PARTIAL_PREFIX` (+ `PARTIAL_DODGE_REPROBE`). The same request under P or base refuses `ef8f6b452631` (the lava chain).
@@ -372,7 +372,7 @@ So the probe names **one** solver refusal past entry 39, and it is the L75 → L
 
 ## The criterion today
 
-**Summary for Robert:** at `2506a1fd9b` with every OFF switch ON plus the five new names and `PARTIAL_DODGE_REPROBE` (set A), the whole-game wasm walk reaches **39/48 in 2 of 4 runs**, one room further than any walk before.
+**Summary for the maintainer:** at `2506a1fd9b` with every OFF switch ON plus the five new names and `PARTIAL_DODGE_REPROBE` (set A), the whole-game wasm walk reaches **39/48 in 2 of 4 runs**, one room further than any walk before.
 - **The new names do the work they were built for, on the page:**
   - `PHASE_PARTIAL_PREFIX` (with `PARTIAL_DODGE_REPROBE`) takes L72 → L73 hitless;
   - `BULB_SHOVE` takes L74 → L75 hitless by drowning the Bulb in the natural lava;

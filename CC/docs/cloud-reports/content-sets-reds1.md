@@ -5,7 +5,7 @@ Branch `reds1` on the fork, worktree `Archipelago-CC-wt-reds1`, built on origin/
 Session: content-sets-reds1 (Opus). No player-visible change; no preset, producer, generator or engine-closure file
 touched.
 
-⚖ Robert's ruling (via user-decisions-liaison-10, uuid d933264a, 2026-12-07T05:56:51Z): **"Fix the three known reds
+⚖ the maintainer's ruling (via user-decisions-liaison-10, uuid d933264a, 2026-12-07T05:56:51Z): **"Fix the three known reds
 (Recommended)"**. The option said: repair the checks, with no player-visible change.
 
 Planner rulings: Phase 0 accepted. Red 1 = STOP/report (the D3 hand-off, §3). The arrival mirror (§2) is in scope
@@ -99,7 +99,7 @@ Both equal the banked values (38/0, 23/0).
 - **Already known.** This is the "D3 gap" in `lab-maze-export-derived-rules` Phase 0 §1.4: "demo pack `mz_cross`
   (exit_0, slot_0), `mz_hub` (exit_3) and `mz_spur` (exit_2)" become `False_` under `isDeadEndExit`. design-11 accepted
   it "as a gap that predates this slice" and kept it as a measure-only backlog item. The planner now routes it to
-  lab-16 / design-13 (`tile-d3-exit-pocket`) and to Robert as a separate ask.
+  lab-16 / design-13 (`tile-d3-exit-pocket`) and to the maintainer as a separate ask.
 
 ## 4. Why nothing caught them, and the bank
 
@@ -196,7 +196,7 @@ All are HEADROOM OK, and every in-app row passed. The seedling-wasm span rose 13
 ## 8. Follow-ups
 
 1. **D3 exit pocket** (§3): `mz_cross` slot_0 (and, per lab Phase 0 §1.4, `mz_hub` exit_3 and `mz_spur` exit_2) in
-   the shipped demo library. Owner: design-13 (`tile-d3-exit-pocket`), then Robert. When it is fixed,
+   the shipped demo library. Owner: design-13 (`tile-d3-exit-pocket`), then the maintainer. When it is fixed,
    `check-region-library-roundtrip` goes green, and its row can be banked for the first time.
 2. **Roster `--host` gap** (§4): 18 `@ci-box` gates read `--host=` by hand, so `standing-values --write --host=`
    cannot re-bank them from a worktree. That includes `gate: region-library-ui` and `gate: spiral-steps-ui`, whose bank

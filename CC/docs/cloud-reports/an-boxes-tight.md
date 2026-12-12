@@ -4,8 +4,8 @@
 Planner / regionGraph reviewer: archipelago-cc-23 (design OK, then **signed off** at the tip). Gate / landing: js-35.
 
 ## Rulings
-- ⚖ Robert, session 84c8ab35, **2026-12-07T05:59:10.491Z** "Yes please." — check first whether existing code prevents the overlap (cc-23: the Floor grouping's two-step layout does, over floor groups, not ActionNodes boxes; measured: no setting fixes it).
-- ⚖ Robert, **2026-12-07T18:16:22.149Z** "Yes please." — plan the follow-up that treats each ActionNodes box as one block so the boxes don't overlap.
+- ⚖ the maintainer, session 84c8ab35, **2026-12-07T05:59:10.491Z** "Yes please." — check first whether existing code prevents the overlap (cc-23: the Floor grouping's two-step layout does, over floor groups, not ActionNodes boxes; measured: no setting fixes it).
+- ⚖ the maintainer, **2026-12-07T18:16:22.149Z** "Yes please." — plan the follow-up that treats each ActionNodes box as one block so the boxes don't overlap.
 
 ## Design (floorGroups.js `boxedDirectionLayout`; buildDirectionLayout calls it in place of groupedDirectionLayout)
 0. `directionLayoutInputs` marks each laid node whose parent is an always-boxed box with `block`. None → the very same `groupedDirectionLayout` call.
@@ -34,6 +34,6 @@ Report: + `anBoxOverlaps`, `anIntruders` (null without an always-boxed box); eve
 ![before](an-boxes-tight-shots/before-merged-zoom.png) ![after](an-boxes-tight-shots/after-merged-zoom.png)
 Whole graph: `before-merged.png`, `after-merged.png`. Script: `scripts/dev/shot-region-graph-an-boxes.mjs`.
 
-## Not changed (to cc-23 → Robert as possible follow-ups)
+## Not changed (to cc-23 → the maintainer as possible follow-ups)
 1. The quay's two members have no edge between them, so step 1 packs them as two components with the component gap: a wide quay box.
 2. The pure ActionNodes world (the toy alone) gets the automatic choice `auto` (no door tiles → Direction-aware unsupported). In the browser its boxes overlap (the town × the quay, the town × the yard; notice and boathouse inside the town, square inside the quay): `toy-alone-automatic.png`. Under Direction-aware it would be 0 (pinned).

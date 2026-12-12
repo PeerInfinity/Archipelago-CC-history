@@ -9,20 +9,20 @@ only the version and the provenance commit. **No access rule changes.**
 
 ## 1. Rulings and words
 
-- Robert's replan (2026-12-06T02:18:06Z, uuid 77a0b2a3): **"HAZ-2, then Closing Film (Recommended)"**.
-- Launch trigger, Robert in the mystery-clue-game tree, relayed by mystery-template-forms and mpa-3: *"That's enough
+- The maintainer's replan (2026-12-06T02:18:06Z, uuid 77a0b2a3): **"HAZ-2, then Closing Film (Recommended)"**.
+- Launch trigger, the maintainer in the mystery-clue-game tree, relayed by mystery-template-forms and mpa-3: *"That's enough
   blind runs for now"*. Target = the game's origin/main at launch, **99d556b**.
 - **mpa-3 (the pin owner), verbatim:** "OK from me as pin owner. Commit the hunk 8b2a027 →
   99d556bbf5047f1b86ff2c40777e999ffe900fe8, in ONE commit with the closing-film rebuild." mpa-3 re-checked on its own
   side: 99d556b is an ancestor of the game's origin/main; custom-house-fire is still `afed4c87068e`; noon-bell is still
   `6c2ede66fbc0`. Its sentence for the packet: **"the q.who and q.how access rules are byte-identical, and this is no
   logic change."**
-  - mpa-3's OK covers the pointer only. Robert's landing word should name: game 99d556b; closing-film `81e1f901cadd` →
+  - mpa-3's OK covers the pointer only. The maintainer's landing word should name: game 99d556b; closing-film `81e1f901cadd` →
     `ca93a4e7ffa8`, with the preset rebuilt (version and provenance only; access rules unchanged); o.card's either-card
     entry and q.how's three non-essential observations; and the page changes (the prologue tab, the refusal notes,
     Linked / Not linked).
-- **Landing is HELD** (js-34). Robert, ad617250 (2026-12-06T03:49:54Z), answered "When you say it's settled" to moving the
-  gitlink past 8b2a027. No later release from Robert has been found. The planner asks Robert for a uuid-bound word once
+- **Landing is HELD** (js-34). The maintainer, ad617250 (2026-12-06T03:49:54Z), answered "When you say it's settled" to moving the
+  gitlink past 8b2a027. No later release from the maintainer has been found. The planner asks the maintainer for a uuid-bound word once
   CI is green.
 - Planner: GO for Phase B; then **do not merge**: push 18bfad26fb unmerged.
 

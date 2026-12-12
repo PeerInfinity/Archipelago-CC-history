@@ -9,11 +9,11 @@ One compiler-side change: `DEFAULT_COMBINATION_BUDGET` 4096 → 8192 (§ 3, plan
 
 ## 1. Rulings
 
-- Robert, 2026-12-04T23:08:07.829Z, the replan: **"More typed mystery worlds (Recommended)"**.
-- Robert, 2026-12-04T23:32:12.538Z: **"A new world, at least the size of The Noon Bell, and told with a modern voice."**
-- Robert, 2026-12-05T16:04:45.265Z (premise and names): **"I agree with this plan.  And we can leave the font glossary entry
+- The maintainer, 2026-12-04T23:08:07.829Z, the replan: **"More typed mystery worlds (Recommended)"**.
+- The maintainer, 2026-12-04T23:32:12.538Z: **"A new world, at least the size of The Noon Bell, and told with a modern voice."**
+- The maintainer, 2026-12-05T16:04:45.265Z (premise and names): **"I agree with this plan.  And we can leave the font glossary entry
   as it is."** This OKs the listed people and places in Archipelago-CC and its public pages.
-- Robert, 2026-12-05T16:29:02.880Z (via the planner): **"Yes, OK both (Recommended)"**, for the two names added later
+- The maintainer, 2026-12-05T16:29:02.880Z (via the planner): **"Yes, OK both (Recommended)"**, for the two names added later
   ("Nell" and "the Canal Road pitches"). The push waited for this.
 - Planner, during the slice: GO on option (A), the combination budget 4096 → 8192, with four conditions (§ 3). It
   declined (C), leaving a boon that gives nothing out of the lattice: such a boon can still be NAMED by a rule. A correct

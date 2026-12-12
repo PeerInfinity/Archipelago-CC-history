@@ -3,7 +3,7 @@
 **The whole-game Seedling walk, seed 1, at the post-flip defaults (JS and wasm runtimes), against today's main (C). Base: `hammer-flip-ppp`
 @`5b62294334` (main `2d707cd35d` + the pending PHASE_PARTIAL_PREFIX / WALK_BLADE_ARM flip). Arms: D-JS ×2, D-W ×1, C-JS ×1. MEASURE ONLY.**
 
-Launcher: `seedling-hammer-phase-planning-26`. Ruling: Robert 2026-12-11 (cbccbe25), *"Whole-game re-measure"*. The harness pinned the branch
+Launcher: `seedling-hammer-phase-planning-26`. Ruling: the maintainer 2026-12-11 (cbccbe25), *"Whole-game re-measure"*. The harness pinned the branch
 **`claude/whole-game-remeasure-16-oyzium`**, and every push went there (the brief's `seedling-whole-game-remeasure-16` exists only locally, at
 the same base). **No code commit was made**: every commit on top of the base is evidence under `CC/docs/cloud-reports/`. No instrument patch was
 needed; the one helper edit (`replay-counts.mjs`: + the LRS / PKB counters) is to the evidence copy of re-measure-15's script. **Not for landing.**
@@ -12,7 +12,7 @@ Labels: **D** = base defaults (no `SEEDLING_*`); **C** = `SEEDLING_PHASE_PARTIAL
 Request ids are `entry:i` in *this* walk's numbering. The brief's "37:8, 37:9 (L65→L68)" are an older walk's indices: here the L63 / L65 / L68
 legs are D-JS1 37:12 / 37:13 / 37:14 and D-W 37:7 / 37:8 / 37:9. Every request is named by its goal below as well.
 
-## Summary for Robert
+## Summary for the maintainer
 
 - **D walks L63 → L65 → L68 → Health hitless on both runtimes, 3/3 runs** (D-JS1, D-JS2, D-W). The answers are byte-identical to the
   l65-wba2 slice's chain:
@@ -347,7 +347,7 @@ all-switches set**, at the first room that set needed `KILLLOCK_PINNED_SPEAR` fo
 
 ## The criterion today
 
-**Summary for Robert:** at `5b62294334` (main + the PPP / WBA flip), at the defaults you will have after the flip, the whole-game walk
+**Summary for the maintainer:** at `5b62294334` (main + the PPP / WBA flip), at the defaults you will have after the flip, the whole-game walk
 reaches **37/48 on both runtimes in 3 of 3 runs**. It goes L63 → L65 → L68 → Health hitless, with exactly the l65-wba2 chain's answers.
 - **WALK_BLADE_ARM earns that by equipping the sword once, at the L12 Witch (35:3)**. Every later leg carries the sword without the switch
   firing again.

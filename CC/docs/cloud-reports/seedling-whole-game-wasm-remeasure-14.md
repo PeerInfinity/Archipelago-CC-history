@@ -3,7 +3,7 @@
 **The whole-game Seedling wasm walk, seed 1, after the axe-arc rule. Base: `hammer-probe-rm14` @`e73fc5cbaf` (main `d7b7f9e0ee` + the WBA group).
 Arms: ALL+, ALL++, M, base defaults, JS and the skip probe. MEASURE ONLY.**
 
-Launcher: `seedling-hammer-phase-planning-21`. Ruling: Robert 2026-12-03, *"Launch, full arms (Recommended)"*. The harness pinned the branch
+Launcher: `seedling-hammer-phase-planning-21`. Ruling: the maintainer 2026-12-03, *"Launch, full arms (Recommended)"*. The harness pinned the branch
 **`claude/whole-game-wasm-remeasure-14-b03ug9`**, and every push went there. **No code commit was made.** The one code-file change in the measured
 tree is the capture-instrument patch (below), which stayed uncommitted and is filed as evidence. **Not for landing.**
 
@@ -15,7 +15,7 @@ tree is the capture-instrument patch (below), which stayed uncommitted and is fi
 
 The walk is bimodal, so every number is a sample ("k/N runs").
 
-## Summary for Robert
+## Summary for the maintainer
 
 - **ALL+ wasm, 2/4 (3/5 with the extra run A5): 38/48.** The walk takes the new route L71 → L72 and stops at **entry 39 on the L72 → L73 exit**.
   - In 2/3 of those runs (A2, A5) the cause is a danger-map refusal on `hazard:lavachain@224,160`, answer `ef8f6b452631`; in A4 the solve ran out of work units (the anytime deadline).
@@ -496,7 +496,7 @@ So the skip probe names only **one refusal** past entry 18: the L40 totem. It th
 
 ## The criterion today
 
-**Summary for Robert:** at `e73fc5cbaf` (the axe-arc rule plus the WBA group), with every OFF switch ON (ALL+), the whole-game wasm walk reaches **38/48 in 2/4 runs (3/5 with an extra run)**.
+**Summary for the maintainer:** at `e73fc5cbaf` (the axe-arc rule plus the WBA group), with every OFF switch ON (ALL+), the whole-game wasm walk reaches **38/48 in 2/4 runs (3/5 with an extra run)**.
 - **The axe-arc re-route works on the walk:**
   - the L75 axe wall is gone;
   - entry 38 leaves L61 by the dash, hitless;

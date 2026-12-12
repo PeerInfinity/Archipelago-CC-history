@@ -50,7 +50,7 @@ Probe only, no fix built. Measured on `origin/main` `d7b7f9e0ee` in the scratch 
 - The text-adventure bridge is the consumer that was missed. It is NOT the "remounted panel keeps old listeners" family:
   one subscriber, many events.
 
-## Fix shape (NOT built; needs GO, and it is player-visible → Robert)
+## Fix shape (NOT built; needs GO, and it is player-visible → the maintainer)
 
 - **Where:** `frontend/modules/textAdventureSubstrateWrapper/bridge.js:805-807`, the `gameState:regionChanged`
   subscriber, ~3 lines plus a comment pointing at the flash precedent:

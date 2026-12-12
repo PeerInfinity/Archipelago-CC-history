@@ -1,6 +1,6 @@
 # Seedling fidelity WANDKILL (wave 71) — `wandShotKill`
 
-Session `seedling-fidelity-wandkill` (planner `seedling-fidelity-planning-26`, wave 71). ⚖ GO: Robert, 2026-11-27
+Session `seedling-fidelity-wandkill` (planner `seedling-fidelity-planning-26`, wave 71). ⚖ GO: the maintainer, 2026-11-27
 (*"All of these in parallel, if possible."* — option "Draft W71: the wand kill"), and the launch GO.
 
 | | |

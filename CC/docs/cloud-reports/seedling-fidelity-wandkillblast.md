@@ -1,6 +1,6 @@
 # Seedling fidelity WANDKILLBLAST (wave 73) — the wand kill's Explosion, both halves witnessed
 
-Session `seedling-fidelity-wandkillblast` (planner `seedling-fidelity-planning-27`, wave 73). ⚖ GO: Robert, 2026-11-27
+Session `seedling-fidelity-wandkillblast` (planner `seedling-fidelity-planning-27`, wave 73). ⚖ GO: the maintainer, 2026-11-27
 (*"Both in parallel"*, with wave 72), and the launch GO.
 
 | | |

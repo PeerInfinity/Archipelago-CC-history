@@ -1,7 +1,7 @@
 # HOSTFLAG-1 — every browser gate in `scripts/procgen/` reads `--host` the roster's way (as-built)
 
 - Session: `content-sets-hostflag1` (Opus), planner `concept-library-content-planning-13`.
-- ⚖ Robert 2026-12-10 picked **"Test plumbing (--host)"**. Tooling only; no player-visible effect.
+- ⚖ the maintainer 2026-12-10 picked **"Test plumbing (--host)"**. Tooling only; no player-visible effect.
 - Base `origin/main` 0b7a663143. Branch `hostflag1` on the fork:
   - `f866cee55f` hostflag1: every browser gate reads --host the roster's way
   - `3a321e5db4` standing-values: re-bank 19 gate rows at f866cee55f (hostflag1)
@@ -85,7 +85,7 @@ Both are `@ci-box`, so no CI arm sees them, and their banked greens are stale at
 - §What exists: "13 hand-parse, 10 none": measured **8** hand-parsed, **7** hard-coded, 4 env-port, 2 own
   `--port`, 2 own server. Not all 23 hard-code :8000 (ap-placement and editor-export bring their own server).
 - §What exists: "the shared helper is `arg` from lib.mjs": **0 gates imported it at base**; 48 carry an identical
-  local copy. The slice imports lib.mjs, as Robert approved and the planner accepted. **Follow-up (not this slice):**
+  local copy. The slice imports lib.mjs, as the maintainer approved and the planner accepted. **Follow-up (not this slice):**
   move the 48 local copies to the import.
 - The detector itself: `readsFlag` counted a mention in a comment as a read (5 gates).
 - Bank: nothing compares a banked row's `command` with the derived one; only keys and values are checked.

@@ -1,11 +1,11 @@
 # an-roles1: roles, not names, in the mystery data Archipelago-CC keeps
 
 - **Slice:** AN-ROLES-1 (Opus, local). Planner: `concept-library-content-planning-13`. Mystery owner/reviewer:
-  `mystery-planning-archipelago-4`. Rulings: Robert "Roles everywhere" (uuid 91e84abe…), and no person's name in OUR
+  `mystery-planning-archipelago-4`. Rulings: the maintainer "Roles everywhere" (uuid 91e84abe…), and no person's name in OUR
   committed data, ids included (uuid de04d98f…); the game's own files and stories keep theirs.
 - **Base:** `origin/main` @ `0893441bf2`. **Branch:** `an-roles1` on the fork. **Commits:** `71d3a95ba1` (the slice),
   `2fce0b29fd` (gitlink `frontend/modules/mystery-clue-game` 9150ebe → 43b6fcc, on the game's origin/main).
-- **Player-visible:** the role words of the game's new export (from the sheet Robert OK'd; no new word beyond it), the
+- **Player-visible:** the role words of the game's new export (from the sheet the maintainer OK'd; no new word beyond it), the
   Custom House seed-1 fill (below), and old saves (below).
 
 ## What changed
@@ -30,7 +30,7 @@
   same way. Train 376's design (expected rebuilt from host data on every poll) unchanged. Why not the export's
   observations block: on 400 random records per case it differs from the game's rule for present-entry and `{any}`
   observations (up to 245/400), so the pins keep the rule.
-- **actionCountAtTen.test.js**: its "only the names Robert OK'd are published" block is narrowed to its effect-label
+- **actionCountAtTen.test.js**: its "only the names the maintainer OK'd are published" block is narrowed to its effect-label
   half; its names half treated role words as names under the new export, and the guard supersedes it. The reviewer
   is asked to OK this before the land ask.
 - **Docs**: action-nodes.md quotes the new graph strings verbatim and gains a "Roles, not names" bullet; the procgen
@@ -45,7 +45,7 @@
 ## Old saves (ruled)
 
 Old saves of the five affected worlds lose the done-in-loop marks of the renamed visits on load (`_loadHistory` drops
-unknown node ids); nothing else changes. Robert, 2026-12-11 (uuid e474d93d…): "Accept the loss (Recommended)" — no
+unknown node ids); nothing else changes. The maintainer, 2026-12-11 (uuid e474d93d…): "Accept the loss (Recommended)" — no
 migration code, no old→new id map anywhere.
 
 ## Proof

@@ -1,7 +1,7 @@
 # DRAW-FILL-1 — C0 fills each maze feature's `draw` slot from F2's `FEATURE_DRAW` (as-built)
 
 Branch `drawfill1` on the fork, tip `e5c7fddaab` (base `origin/main` `784550bc58`). Planner:
-concept-library-content-planning-13. ⚖ Robert REPLAN 2026-12-09 "Maze draw slots (Recommended)".
+concept-library-content-planning-13. ⚖ the maintainer REPLAN 2026-12-09 "Maze draw slots (Recommended)".
 
 ## What landed (5 files, +121/−15)
 

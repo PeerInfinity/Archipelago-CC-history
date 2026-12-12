@@ -3,7 +3,7 @@
 **Branch** `bouncecheck1` (worktree `Archipelago-CC-wt-bouncecheck1`), base origin/main `784550bc58`.
 **Tip** `3f9a8c66bb`, pushed; one commit, 10 files, +256/−72. `git merge-tree --write-tree --name-only origin/main HEAD` is clean (tree `36730d6fe0`).
 **Planner:** concept-library-content-planning-13. **Model:** Opus 5.5.
-**Ruling:** ⚖ Robert (uuid ac055bab, 2026-12-09T18:33:18Z), side slice: *"Yes, run it (Recommended)"*.
+**Ruling:** ⚖ the maintainer (uuid ac055bab, 2026-12-09T18:33:18Z), side slice: *"Yes, run it (Recommended)"*.
 
 ## Phase 0
 
