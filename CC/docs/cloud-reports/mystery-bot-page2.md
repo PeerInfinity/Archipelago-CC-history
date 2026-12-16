@@ -68,6 +68,8 @@ The full case at normal speed was run once before landing, on the local build: 9
 
 ## 6. Notices
 
-1. **A 1.4 s gap** at normal speed between one question and the next. Accepted.
-2. **Older defect, not touched:** in the time-loop cases, with "Route clicks to bot" ticked before Play. On the planner's
-   list for the maintainer.
+1. **A gap of up to about 1.4 s after a click on the page.** The page takes that long to say its reader stopped. A question
+   the player solves by hand inside the gap passes as the bot's answer; the page's messages do not tell the two apart.
+   Accepted by the planner.
+2. **Older defect, not touched:** in a time-loop case with "Route clicks to bot" ticked BEFORE Play, the visits' own checks
+   are swallowed: 0 checks after 2060 loops on the unchanged code. On the planner's list for the maintainer.
