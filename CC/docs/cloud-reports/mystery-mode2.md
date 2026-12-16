@@ -10,7 +10,7 @@ mystery mode; a test where the bot plays a step in one time-loop case and in the
 
 - **Base:** `99aa0641ba`. Branch `mystery-mode2`: slice commit `7112bd399a` (4 files), then a merge of main
   `219a46c91e`. Tip `79de152967`.
-- **Landed:** pending.
+- **Landed:** train 429, main `8aa690356e181d9d0332a8021ddaaa6afb474aa2` (contains `79de152967`).
 
 ## 2. The defect and the fix
 
@@ -82,4 +82,31 @@ Local headless Chrome, only `sphereState` changed. With it off: 0 checks in all 
 
 ## 7. The deployed site
 
-Pending the landing.
+Pages run 49690308055 succeeded at `8aa690356e`. The served `module-configs/modules-mystery.json` has `sphereState` on.
+One browser job on 2026-12-16 (UTC), under the box lock, a new browser per link, the real Play button at the default speed.
+**7 of 7 links: the steps load and the bot plays.** No page errors. Before Play, 0 locations were checked in every link, and
+each Action Nodes case had performed only its starting node.
+
+| case | log entries | first seen after Play | nodes performed after Play (some of them) | played to |
+|---|---|---|---|---|
+| custom-house-fire | 22 | Question 01 | none (no Action Nodes) | the end: 21 of 25, 5.8 s |
+| noon-bell | 13 | Look over the counting-house | `lodge` | 4 checked |
+| closing-film | 13 | Look over the projection booth | `office`, `pitches`, `taproom`, `gridlock` | 12 checked |
+| same-monday | 6 | Look over the harbour office | `pilot`, `chandler` | 5 checked |
+| before-the-poll | 8 | Look over the press-room | `pressroom`, `inn`, `coach` | 7 checked |
+| last-tide | 6 | Ask the harbour clerk for a look at the key book | `keybook`, `ask_secretary` | 8 checked |
+| count-at-ten | 7 | Ask the lighting operator what he knows about the tin | `count_seven`, `ask_lighting_operator` | 9 checked |
+
+The six Action Nodes links were stopped about 5 s after the first step, each while the bot was waiting for the mystery page
+to answer a question. The page's answer was therefore **not** seen on the live site; the finished runs in §4 are local.
+
+### Custom House Fire after its last step (live)
+
+- **Status:** `finished — 21 locations visited`. Play stops by itself: Stop goes grey and Play can be pressed again.
+  Victory is in the Inventory.
+- **The other 4** (Questions 04, 15, 16, 21): the Locations panel still lists them, green, `Status: Available`, each with
+  `Item: Nothing new (Player 1)`. The bot does not mention them.
+- **The mystery page** does not show them either. It is still at paragraph 1 with all 24 papers delivered and unread; its
+  Questions tab lists no question, only "Left to try: the story to read on · 24 papers to read · 0 moves · 0 answers".
+- **Play pressed again:** no new check in 20 s. The status reads the same `finished — 21 locations visited` (sampled every
+  0.2 s), and the 4 stay available.
