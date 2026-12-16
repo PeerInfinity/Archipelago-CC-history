@@ -98,7 +98,9 @@ each Action Nodes case had performed only its starting node.
 | count-at-ten | 7 | Ask the lighting operator what he knows about the tin | `count_seven`, `ask_lighting_operator` | 9 checked |
 
 The six Action Nodes links were stopped about 5 s after the first step, each while the bot was waiting for the mystery page
-to answer a question. The page's answer was therefore **not** seen on the live site; the finished runs in §4 are local.
+to answer a question. The page's answer was not seen in that job.
+
+**count-at-ten, played to the end on the live site** (a second job, 2026-12-16 UTC): the mystery page answered all 3 questions, at 20 s, 32 s and 87 s; 14 of 14 checked, the goal "Where are the notes now?" solved, Victory held, status `finished — 4 loops` at 88 s, no page errors. The other five Action Nodes links were not finished live.
 
 ### Custom House Fire after its last step (live)
 
