@@ -73,4 +73,7 @@ On `level_19__r1c1`: Re-roll, Source *Library entry*, the first entry (Crossroad
   the others with none. A ready-made room does it in 55 regions, against 15 that lose an event.
 - **The editor is slow on the 262-region preset:** one redraw took roughly 2.6 to 8.5 s on the loaded laptop, and the live
   steps in § 6 took 20 to 47 s. The check adds about 11 ms of that. The editor was not timed without it.
+- **The toolbar swells with a long status line** (seen in the live check's screenshot, a panel about 760 px wide): the status text
+  wraps in a narrow column, off the right edge, and the toolbar grew to about 520 px, half the panel. The Generate answer alone is
+  about 270 characters and goes there too, so the layout is older; this warning adds about 190. The line under the block is fine.
 - **For tile-dead-kept-cleanup:** it removes `level_0__r1c6`, which `lostEvents.test.js` pins.
