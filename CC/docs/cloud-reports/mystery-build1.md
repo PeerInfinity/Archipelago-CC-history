@@ -101,3 +101,26 @@ Not checked: whether the case's rules match its story.
 - `test/test_world_generator_apworld.py`: 10 of 10. Four mutants, each red on its assertion and restored byte-identical:
   the flag not passed on in `cli.py`, the same in `apworld.py`, the write not guarded, the folder made before the guard.
 - CI at the tip: see the landing packet.
+
+## RESUME STATE (parked 2026-12-16 19:15 PT for a WSL restart)
+
+- **Tip:** `161b00bb3f6f9e91fec987aaf2b41e0702ac9fcc`, branch `mystery-build1`, pushed; worktree
+  `~/CC/Archipelago-CC-wt-mystery-build1`, clean. Nothing runs locally and no timer is set.
+- **Session:** `456ca3db-c08f-4bbe-a8b5-f3590718359c`.
+
+| CI run | Id | At parking |
+|---|---|---|
+| unittests | 49964239134 | queued |
+| JavaScript Unit Tests | 49964239103 | queued |
+| test-templates (dispatched) | 49964271200 | queued |
+| type check | 49964239165 | success |
+| Analyze modified files | 49964239009 | success |
+| upstream-rules-addon | 49964239145 | success |
+
+- **Owed:** the results of the three queued runs; the batch headroom check on the test-templates run; which unittests jobs
+  ran `test/test_world_generator_apworld.py` and `test/test_mystery_apworlds.py`; the landing packet; then the Landing
+  section above and the memory line in `project_mystery_clue_game.md`, which both say "not landed yet".
+- **First action after the restart:** `gh run list -R PeerInfinity/Archipelago-CC --commit <tip>`, then fetch and see
+  whether main has moved.
+- **Kept:** the sweep scripts in the local plans folder `mystery-build1/`; the per-seed results in
+  `~/.cache/mystery-build1/r/`. They are only needed to look at single seeds again.
