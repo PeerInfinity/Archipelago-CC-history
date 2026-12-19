@@ -8,7 +8,8 @@ Slice MYSTERY-BUILD-1 (Opus). Build session `content-sets-mystery-build1`, plann
 ## Landing
 
 - **Tip:** `161b00bb3f6f9e91fec987aaf2b41e0702ac9fcc` on main `b308f24a41`; 2 commits, 6 files. Never rebased.
-- **Landed:** not yet when this was written.
+- **Landed:** train 451, main `b67ec253fa`, 2026-12-16 (PT). All CI runs at the tip succeeded (read by the planner).
+  The parked state at the end of this file is history.
 
 ## The answer first
 
