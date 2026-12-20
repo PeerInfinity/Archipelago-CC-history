@@ -45,7 +45,18 @@ Main against the build in one slot on a quiet box, headless Chrome, median of 3,
 | Rename a region | 8.0 | 2.4 | 15.4 | 3.0 |
 | Undo the rename | 8.9 | 2.4 | 16.9 | 2.9 |
 
-**Live site, beside the 12-19 run:** OPEN, the planner measures it once Pages is green.
+**Live site, beside the 12-19 run:** the maze world, the same scripted clicks, one run each (2026-12-20 02:36 PT, main `feb330d3a3`, load average
+3.3 to 4.6). Seconds, the script's own waits included, so the editor's own gain is larger than these ratios:
+
+| Step | 12-19 | 12-20 |
+|---|---|---|
+| Page loaded, until the library entry is chosen (tab opened, Re-roll, source, entry) | 55.1 | 5.2 |
+| Generate, until both warnings show | 26.3 | 7.0 |
+| Undo | 13.3 | 2.6 |
+| From the start of the run until after the Undo (page load included) | 122.2 | 30.1 |
+
+New steps with no 12-19 number: exit edit 0.31, its undo 0.25, rename 3.1, its undo 3.2. The page held 26,668 options, both warnings were word for
+word as before, and there were no page errors.
 
 ## 5. CI at the tip `67eab3f766`
 
