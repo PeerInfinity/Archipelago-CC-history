@@ -53,7 +53,20 @@ Rulings: ⚖ the maintainer 2026-12-20 (00059293-f202-84af-9b56-26a6301fabf2, "A
 - The served `dist/bundle.js` carries the build stamp `c565690`, the Loop mode refusal and `path.takeExit`; it holds no
   "Route clicks to bot", `playbackBot_intercept` or `playback:checkIntercepted`.
 
-## Live check on Pages: OPEN
+## Live check on Pages at `c5656902cc`: PASSED, 9 of 9 (2026-12-20, 19:49 PT, one run)
 
-Not run yet: it needs a browser, and the box is reserved. It will cover both strips, "send the bot" once in each panel,
-and a text adventure's own check with Locations set to "send the bot" (it must simply count).
+Real clicks on the public site, headless Chromium, no module imports.
+
+| What | Result |
+|---|---|
+| Both strips, first visit | "On click: check" (Locations), "On click: go through" (Exits) |
+| Default click in Locations (Adventure) | "Catacombs" and "Black Castle Gate" checked at once; the exit BlackCastlePort opened |
+| Both strips set by hand | "On click: send the bot"; choices: off / now / send the bot, no "add to path" |
+| Exits, "send the bot" | BlackCastlePort: Overworld → BlackCastle |
+| Locations, "send the bot", another region | "Blue Labyrinth 0": "Bot: routing via "BlackCastleExit" → …", then "Bot: walking to …"; checked, player in Overworld |
+| Text adventure's own check, Locations on "send the bot" | counts (0 → 1, 61 ms); no "Bot:" line, the bot was not sent |
+| "Route clicks to bot" | nowhere on the page |
+| Page errors | none in either world |
+
+The run did not itself record that the page was the bundled one: the loader imports `dist/bundle.js` from code when it is there, and the
+script looked for a script tag. The bundle is served (see above), so that is the path the loader takes.
