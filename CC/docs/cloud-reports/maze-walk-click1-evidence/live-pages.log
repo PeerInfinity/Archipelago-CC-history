@@ -1,0 +1,35 @@
+# box lock: TAKEN by maze-walk-click1 live check (browser, pid 4176272) — head 6575c9b9f, 0 tracked change(s) frozen (untracked paths excluded: a measuring run writes logs)
+     world file 200
+     world file 200
+     world file 200
+OK   Loop mode is on {"loop":true,"stamp":"build 2026-12-22T07:17:09.454Z · 1ffe4de · bundled","showAll":false,"player":"region_2_2","panel":"region_2_2","at":"4,3","queue":"idle","entry":"0/1","untilReset":false,"handed":false,"mazeDriven":false}
+
+## control, no click
+     walking {"player":"region_2_2","panel":"region_2_2","at":"5,3","queue":"running","entry":"0/2","untilReset":false,"handed":true,"mazeDriven":true}
+OK   the queue goes on to its end {"player":"region_2_4","panel":"region_2_4","at":"6,0","queue":"completed","entry":"2/2","untilReset":false,"handed":false,"mazeDriven":false}
+      0.1s handed over region_2_2>region_2_3 | 0.7s region region_2_2>region_2_3 | 0.7s maze answers true | 0.7s handed over region_2_3>region_2_4 | 2.6s region region_2_3>region_2_4 | 2.6s maze answers true
+
+## regions panel, the wanted exit
+     walking {"player":"region_2_2","panel":"region_2_2","at":"4,3","queue":"running","entry":"0/2","untilReset":false,"handed":true,"mazeDriven":true}
+OK   the queue goes on to its end {"player":"region_2_4","panel":"region_2_4","at":"6,0","queue":"completed","entry":"2/2","untilReset":false,"handed":false,"mazeDriven":false}
+      0.0s region region_2_4>region_2_2 | 1.3s handed over region_2_2>region_2_3 | 1.5s CLICK trusted true, handed true, on "exit_2 → region_2_3AvailableRule: Rule: True_ (alw" | 1.5s region region_2_2>region_2_3 | 1.5s handed over region_2_3>region_2_4 | 2.5s region region_2_3>region_2_4 | 2.5s maze answers true
+
+## regions panel, another exit
+     walking {"player":"region_2_2","panel":"region_2_2","at":"4,3","queue":"running","entry":"0/2","untilReset":false,"handed":true,"mazeDriven":true}
+OK   the queue is paused until the next loop, the player stays {"player":"region_1_2","panel":"region_1_2","at":"7,1","queue":"idle","entry":"0/2","untilReset":true,"handed":false,"mazeDriven":false}
+      0.0s region region_2_4>region_2_2 | 1.3s handed over region_2_2>region_2_3 | 1.4s CLICK trusted true, handed true, on "exit_3 → region_1_2AvailableRule: Rule: True_ (alw" | 1.4s paused until the next loop (botUnexpectedRegion) | 1.4s region region_2_2>region_1_2
+OK   Restart plays the queue again, to its end {"player":"region_2_4","panel":"region_2_4","at":"6,0","queue":"completed","entry":"2/2","untilReset":false,"handed":false,"mazeDriven":false}
+
+## exits panel, the wanted exit
+     walking {"player":"region_2_2","panel":"region_2_2","at":"4,3","queue":"running","entry":"0/2","untilReset":false,"handed":true,"mazeDriven":true}
+OK   the queue goes on to its end {"player":"region_2_4","panel":"region_2_4","at":"6,0","queue":"completed","entry":"2/2","untilReset":false,"handed":false,"mazeDriven":false}
+      0.0s region region_2_4>region_2_2 | 1.3s handed over region_2_2>region_2_3 | 1.4s CLICK trusted true, handed true, on "exit_2Player 1From: region_2_2 (Accessible)To: reg" | 1.4s region region_2_2>region_2_3 | 1.5s handed over region_2_3>region_2_4 | 2.4s region region_2_3>region_2_4 | 2.4s maze answers true
+
+## exits panel, another exit
+     walking {"player":"region_2_2","panel":"region_2_2","at":"4,3","queue":"running","entry":"0/2","untilReset":false,"handed":true,"mazeDriven":true}
+OK   the queue is paused until the next loop, the player stays {"player":"region_1_2","panel":"region_1_2","at":"7,1","queue":"idle","entry":"0/2","untilReset":true,"handed":false,"mazeDriven":false}
+      0.0s region region_2_4>region_2_2 | 1.3s handed over region_2_2>region_2_3 | 1.4s CLICK trusted true, handed true, on "exit_3Player 1From: region_2_2 (Accessible)To: reg" | 1.4s paused until the next loop (botUnexpectedRegion) | 1.4s region region_2_2>region_1_2
+OK   Restart plays the queue again, to its end {"player":"region_2_4","panel":"region_2_4","at":"6,0","queue":"completed","entry":"2/2","untilReset":false,"handed":false,"mazeDriven":false}
+
+5 of 5 cases measured, 0 not as expected, 0 requests refused (429)
+ALL AS EXPECTED

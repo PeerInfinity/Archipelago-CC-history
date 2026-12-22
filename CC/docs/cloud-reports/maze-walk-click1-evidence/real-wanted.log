@@ -1,0 +1,19 @@
+# box lock: TAKEN by maze-walk-click1 click during a queue walk (browser, pid 3709217) — head 8020e72a5, 11 tracked change(s) frozen (untracked paths excluded: a measuring run writes logs)
+
+## cure, exits: the wanted exit
+  before {"player":"region_2_2","panel":"region_2_2","at":"5,3","state":"running","handed":true,"mazeDriven":true,"clock":true,"entry":"0/2 region_2_2>region_2_3","untilReset":false,"status":["Queue idle"]}
+  clicked "exit_2 Player 1 From: region_2_2 (Accessible) To: region_2_3 (Accessib"
+  0.8 s after {"player":"region_2_3","panel":"region_2_3","at":"6,3","state":"running","handed":true,"mazeDriven":true,"clock":true,"entry":"1/2 region_2_3>region_2_4","untilReset":false,"status":[]}
+  8 s after {"player":"region_2_4","panel":"region_2_4","at":"6,0","state":"completed","handed":false,"mazeDriven":false,"clock":true,"entry":"2/2 undefined>undefined","untilReset":false,"status":[]}
+  Restart visible true, enabled true
+  4 s after Restart {"player":"region_2_4","panel":"region_2_4","at":"6,0","state":"completed","handed":false,"mazeDriven":false,"clock":true,"entry":"2/2 undefined>undefined","untilReset":false,"status":[]}
+  events: 0.2s handed over regionMove region_2_2>region_2_3 | 0.8s CLICK trusted true, link false, handed true, on "exit_2Player 1From: region_2_2 (Accessib" | 0.9s region region_2_2>region_2_3 | 0.9s handed over regionMove region_2_3>region_2_4 | 1.8s region region_2_3>region_2_4 | 1.8s maze answers true | --- Restart | 10.3s CLICK trusted true, link false, handed false, on "?" | 10.9s CLICK trusted true, link false, handed false, on "?" | 10.9s region region_2_4>region_2_2 | 11.0s handed over regionMove region_2_2>region_2_3 | 11.5s region region_2_2>region_2_3 | 11.5s maze answers true | 11.5s handed over regionMove region_2_3>region_2_4 | 12.6s region region_2_3>region_2_4 | 12.6s maze answers true
+
+## cure, regions: the wanted exit
+  before {"player":"region_2_2","panel":"region_2_2","at":"5,3","state":"running","handed":true,"mazeDriven":true,"clock":true,"entry":"0/2 region_2_2>region_2_3","untilReset":false,"status":["Queue idle"]}
+  clicked "exit_2 → region_2_3 Available Rule: Rule: True_ (always true)"
+  0.8 s after {"player":"region_2_3","panel":"region_2_3","at":"6,3","state":"running","handed":true,"mazeDriven":true,"clock":true,"entry":"1/2 region_2_3>region_2_4","untilReset":false,"status":[]}
+  8 s after {"player":"region_2_4","panel":"region_2_4","at":"6,0","state":"completed","handed":false,"mazeDriven":false,"clock":true,"entry":"2/2 undefined>undefined","untilReset":false,"status":[]}
+  Restart visible true, enabled true
+  4 s after Restart {"player":"region_2_4","panel":"region_2_4","at":"6,0","state":"completed","handed":false,"mazeDriven":false,"clock":true,"entry":"2/2 undefined>undefined","untilReset":false,"status":[]}
+  events: 0.1s handed over regionMove region_2_2>region_2_3 | 1.5s CLICK trusted true, link false, handed true, on "exit_2 → region_2_3AvailableRule: Rule: " | 1.5s region region_2_2>region_2_3 | 1.6s handed over regionMove region_2_3>region_2_4 | 2.5s region region_2_3>region_2_4 | 2.5s maze answers true | --- Restart | 11.0s CLICK trusted true, link false, handed false, on "?" | 11.6s CLICK trusted true, link false, handed false, on "?" | 11.6s region region_2_4>region_2_2 | 11.6s handed over regionMove region_2_2>region_2_3 | 12.2s region region_2_2>region_2_3 | 12.2s maze answers true | 12.2s handed over regionMove region_2_3>region_2_4 | 13.3s region region_2_3>region_2_4 | 13.3s maze answers true

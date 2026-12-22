@@ -1,0 +1,46 @@
+## CONTROL, nothing broken: GREEN | Tests  117 passed (117)
+## no wake for _delegatedAction: RED 19 | Tests  19 failed | 98 passed (117)
+    mazeQueueWalkClick.test.js > Step: the wanted exit is the one entry, and the queue stands paused after it
+    mazeQueueWalkClick.test.js > a click from inside the walk's own crossing, into a maze > the queue pauses, and the maze's late answer counts for nothing
+    mazeQueueWalkClick.test.js > a click from inside the walk's own crossing, into no maze: its load is still awaited > the queue pauses, and the maze's late answer counts fo
+    mazeQueueWalkClick.test.js > a click while the queue walks a maze whose level world two regions share > a door inside the level: the queue pauses until the next loop, and
+## walk's own crossing taken for a click (no fromLoop passed on): RED 6 | Tests  6 failed | 111 passed (117)
+    mazeQueueWalkClick.test.js > a click from inside the walk's own crossing, into a maze > the queue pauses, and the maze's late answer counts for nothing
+    mazeQueueWalkClick.test.js > a click from inside the walk's own crossing, into no maze: its load is still awaited > the queue pauses, and the maze's late answer counts fo
+    mazeQueueWalkClick.test.js > a click while the queue walks a maze whose level world two regions share > Restart after the pause: the new loop walks from the start
+    mazeQueueWalkClick.test.js > a click while the queue walks a maze whose level world two regions share > no click: the walk takes the player through, its own crossings are
+## own crossing not followed: RED 1 | Tests  1 failed | 116 passed (117)
+    mazeQueueWalkClick.test.js > in a shared level world, after the walk itself crossed into A2: the door back to A is another exit too
+## maze still answers (two answers): RED 24 | Tests  24 failed | 93 passed (117)
+    mazeLeaveEndsWalk.test.js > a walk the Loops queue drives > another panel moves the player through another exit: the walk is over, and the panel does not answer
+    mazeLeaveEndsWalk.test.js > a walk the Loops queue drives > another panel moves the player through the exit it wants: the walk is over, and the panel does not answer
+    mazeLeaveEndsWalk.test.js > a walk the Loops queue drives > another panel moves the player to the menu: the walk is over, and the panel does not answer
+    mazeLeaveEndsWalk.test.js > a walk the Loops queue drives > it took over an Explore by hand: that is over too, and does not start in the next room
+## maze's walk not dropped: RED 17 | Tests  17 failed | 100 passed (117)
+    mazeLeaveEndsWalk.test.js > a walk the Loops queue drives > another panel moves the player through another exit: the walk is over, and the panel does not answer
+    mazeLeaveEndsWalk.test.js > a walk the Loops queue drives > another panel moves the player through the exit it wants: the walk is over, and the panel does not answer
+    mazeLeaveEndsWalk.test.js > a walk the Loops queue drives > another panel moves the player to the menu: the walk is over, and the panel does not answer
+    mazeLeaveEndsWalk.test.js > a walk the Loops queue drives > it took over an Explore by hand: that is over too, and does not start in the next room
+## shared world: walk not dropped: RED 3 | Tests  3 failed | 114 passed (117)
+    mazeQueueWalkClick.test.js > a click while the queue walks a maze whose level world two regions share > a door inside the level: the queue pauses until the next loop, and
+    mazeQueueWalkClick.test.js > in a shared level world, after the walk itself crossed into A2: the door back to A is another exit too
+    mazeQueueWalkClick.test.js > in a shared level world, the wanted exit is a door to its other part: the queue goes on there, from where the player stands
+## dropped on its own way out: RED 1 | Tests  1 failed | 116 passed (117)
+    mazeQueueWalkClick.test.js > the walk's own way out into a room that is no maze: its last move stays on the list, as done
+## wanted exit pauses too: RED 5 | Tests  5 failed | 112 passed (117)
+    mazeQueueWalkClick.test.js > Step: the wanted exit is the one entry, and the queue stands paused after it
+    mazeQueueWalkClick.test.js > a click while the queue walks a maze whose level world two regions share > the wanted exit: the queue goes on with its next entry, and the ma
+    mazeQueueWalkClick.test.js > a click while the queue walks a plain maze > the wanted exit: the queue goes on with its next entry, and the maze says nothing
+    mazeQueueWalkClick.test.js > in a shared level world, the wanted exit is a door to its other part: the queue goes on there, from where the player stands
+## trim taken for a move: RED 2 | Tests  2 failed | 115 passed (117)
+    mazeQueueWalkClick.test.js > a click while the queue walks a maze whose level world two regions share > "Trim Path" up to the room the walk is in moves nobody: the walk g
+    mazeQueueWalkClick.test.js > a click while the queue walks a plain maze > "Trim Path" up to the room the walk is in moves nobody: the walk goes on
+## reset taken for a click: RED 1 | Tests  1 failed | 116 passed (117)
+    mazeQueueWalkClick.test.js > the move of a reset is never a wrong exit
+## walk stopped but driven mark kept: RED 19 | Tests  19 failed | 98 passed (117)
+    mazeLeaveEndsWalk.test.js > a walk the Loops queue drives > another panel moves the player through another exit: the walk is over, and the panel does not answer
+    mazeLeaveEndsWalk.test.js > a walk the Loops queue drives > another panel moves the player through the exit it wants: the walk is over, and the panel does not answer
+    mazeLeaveEndsWalk.test.js > a walk the Loops queue drives > another panel moves the player to the menu: the walk is over, and the panel does not answer
+    mazeQueueWalkClick.test.js > a click while the queue walks a maze whose level world two regions share > a door inside the level: the queue pauses until the next loop, and
+## Explore by hand kept: RED 1 | Tests  1 failed | 116 passed (117)
+    mazeLeaveEndsWalk.test.js > a walk the Loops queue drives > it took over an Explore by hand: that is over too, and does not start in the next room

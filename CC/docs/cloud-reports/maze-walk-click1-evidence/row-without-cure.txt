@@ -1,0 +1,15 @@
+> node scripts/test/run-tests.js --port=8140 --mode=test-substrates --test=maze-queue-walk-exit-click --wait-for-box=60
+--test: maze-queue-walk-exit-click → batch fast
+# box lock: TAKEN by npm test test-substrates test=maze-queue-walk-exit-click (browser, pid 3705115) — head 8020e72a5, 8 tracked change(s) frozen (untracked paths excluded: a measuring run writes logs)
+PW DEBUG: URL: http://localhost:8140/frontend/?mode=test-substrates&testIds=maze-queue-walk-exit-click
+BROWSER LOG (warning): [04:07:12.436] [WARN] [sphereStateModule] Could not parse sourceName format: maze-queue-walk-exit-click
+BROWSER LOG (warning): [04:07:28.223] [WARN] [TestRunner/maze-queue-walk-exit-click] [maze-queue-walk-exit-click] Timeout polling for condition: "the Regions panel: the queue ends". 600/600 polls in 15.0s (max gap 31ms vs 25ms interval, checkFn 0.0s, 901 frame(s), max frame gap 21ms) — STUCK (the poll ran its expected iterations; the condition genuinely never became true)
+BROWSER LOG (error): [04:07:28.224] [ERROR] [TestRunner/maze-queue-walk-exit-click] Assertion mismatch for "the Regions panel, the wanted exit: the queue goes on to its end, and one walk answers": expected "in region_2_4, completed, entry 2 of 2, paused until reset: false, answers: true", got "in region_2_3, running, entry 0 of 2, paused until reset: false, answers: "
+BROWSER LOG (error): [04:07:30.438] [ERROR] [TestRunner/maze-queue-walk-exit-click] Assertion mismatch for "the Regions panel, another exit: the queue is paused until the next loop, the player stays, nobody answers": expected "in region_1_2, idle, entry 0 of 2, paused until reset: true, answers: ", got "in region_1_2, running, entry 0 of 2, paused until reset: false, answers: "
+BROWSER LOG (warning): [04:07:45.647] [WARN] [TestRunner/maze-queue-walk-exit-click] [maze-queue-walk-exit-click] Timeout polling for condition: "the Exits panel: the queue ends". 599/600 polls in 15.0s (max gap 64ms vs 25ms interval, checkFn 0.0s, 902 frame(s), max frame gap 45ms) — STUCK (the poll ran its expected iterations; the condition genuinely never became true)
+BROWSER LOG (error): [04:07:45.647] [ERROR] [TestRunner/maze-queue-walk-exit-click] Assertion mismatch for "the Exits panel, the wanted exit: the queue goes on to its end, and one walk answers": expected "in region_2_4, completed, entry 2 of 2, paused until reset: false, answers: true", got "in region_2_3, running, entry 0 of 2, paused until reset: false, answers: "
+BROWSER LOG (error): [04:07:47.864] [ERROR] [TestRunner/maze-queue-walk-exit-click] Assertion mismatch for "the Exits panel, another exit: the queue is paused until the next loop, the player stays, nobody answers": expected "in region_1_2, idle, entry 0 of 2, paused until reset: true, answers: ", got "in region_1_2, running, entry 0 of 2, paused until reset: false, answers: "
+[PROGRESS 1/1] maze-queue-walk-exit-click FAILED 35.9s
+  FAILED maze-queue-walk-exit-click 35.9s  [4 error log(s), 2 warn log(s)]
+PW DEBUG: ===== 1 IN-APP TEST(S) FAILED =====
+  FAILED: maze-queue-walk-exit-click after 35.9s
