@@ -1,0 +1,59 @@
+## the entrance click without its tag: 1 red | Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+    the entrance click moves back through the return exit, tagged as the Regions panel
+## no words for Omsi: 9 red | Tests 9 ⎯⎯⎯⎯⎯⎯⎯
+    every substrate with a recorder of its own says how the line ends
+    omsi on Record > the Exits panel, another exit, a leftover: nothing saved, still on Record, told
+    omsi on Record > the Exits panel, another exit, no leftover: nothing saved, still on Record, told
+## F1: next visit closed again: 4 red | Tests 4 ⎯⎯⎯⎯⎯⎯⎯
+    the room after one that a walker left > Explore: the next room, walked by keys through its door, is saved as played
+    the room after one that a walker left > a Bot block: the next room, walked by keys through its door, is saved as played
+    the room after one that a walker left > an exit that leads back to its own room: the visit after it is a new one, and it is the on
+## F1: the region compared: 1 red | Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+    the room after one that a walker left > an exit that leads back to its own room: the visit after it is a new one, and it is the on
+## F1: the shared crossing closes the visit: 1 red | Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+    a crossing the gate allows runs as before > the walker's crossing loads nothing: the open visit is the same one afterwards, and st
+## F3: cursor behind an empty queue: 2 red | Tests 2 ⎯⎯⎯⎯⎯⎯⎯
+    the room after one that a walker left > a Bot block: the next room, walked by keys through its door, is saved as played
+    the room after one that a walker left > the queue of keys is empty and takes a key, wherever the walk arrives
+## JtA's line is the maze's: 9 red | Tests 9 ⎯⎯⎯⎯⎯⎯⎯
+    every substrate with a recorder of its own says how the line ends
+    jta on Record > the Exits panel, another exit, a leftover: nothing saved, still on Record, told
+    jta on Record > the Exits panel, another exit, no leftover: nothing saved, still on Record, told
+## leftover accepted at the park (untagged way out): 1 red | Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+    a maze on Record > a door that leaves no recording (a crossing in a shared level, the NES view) is not told as a panel
+## leftover accepted everywhere (no cure): 20 red | Tests 20 ⎯⎯⎯⎯⎯⎯⎯
+    a maze on Record > a click in the Menu panel: nothing saved, and told
+    a maze on Record > a click in the Region Graph: nothing saved, and told
+    a maze on Record > a click in the Region Map: nothing saved, and told
+## only the room name compared: 19 red | Tests 19 ⎯⎯⎯⎯⎯⎯⎯
+    a maze on Record > a click in the Menu panel: nothing saved, and told
+    a maze on Record > a click in the Region Graph: nothing saved, and told
+    a maze on Record > a click in the Region Map: nothing saved, and told
+## the door's own recording refused / told on a door: 18 red | Tests 18 ⎯⎯⎯⎯⎯⎯⎯
+    a maze on Record > a door that leaves no recording (a crossing in a shared level, the NES view) is not told as a panel
+    a maze on Record > a recording saved before is left alone, and the unsaved visit leaves nothing for the next block
+    a maze on Record > the door into a flash_seedling room: saved
+## told only, on a door without a recording: 1 red | Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+    a maze on Record > a door that leaves no recording (a crossing in a shared level, the NES view) is not told as a panel
+## block sent to Playback: 31 red | Tests 31 ⎯⎯⎯⎯⎯⎯⎯
+    a maze on Record > a click in the Menu panel: nothing saved, and told
+    a maze on Record > a click in the Region Graph: nothing saved, and told
+    a maze on Record > a click in the Region Map: nothing saved, and told
+## saved recording overwritten: 16 red | Tests 16 ⎯⎯⎯⎯⎯⎯⎯
+    a maze on Record > a click in the Menu panel: nothing saved, and told
+    a maze on Record > a click in the Region Graph: nothing saved, and told
+    a maze on Record > a click in the Region Map: nothing saved, and told
+## annotations kept: 1 red | Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+    a maze on Record > a recording saved before is left alone, and the unsaved visit leaves nothing for the next block
+## any source is a panel: 1 red | Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+    isPanelMove > names the panels, not the presence of a source
+## any substrate, own recorder or not: 1 red | Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+    a room whose substrate has no recorder of its own > records the exit however it was taken: a panel is as good as a door
+## source not passed on: 33 red | Tests 33 ⎯⎯⎯⎯⎯⎯⎯
+    a maze on Record > a click in the Menu panel: nothing saved, and told
+    a maze on Record > a click in the Region Graph: nothing saved, and told
+    a maze on Record > a click in the Region Map: nothing saved, and told
+## not told on another exit: 14 red | Tests 14 ⎯⎯⎯⎯⎯⎯⎯
+    a maze on Record > the Exits panel, another exit, a leftover of an earlier visit to the room: nothing saved, still on Record, told
+    a maze on Record > the Exits panel, another exit, a leftover of another room: nothing saved, still on Record, told once
+    a maze on Record > the Exits panel, another exit, no leftover: nothing saved, still on Record, told once

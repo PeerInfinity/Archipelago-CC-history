@@ -1,0 +1,35 @@
+# box lock: TAKEN by maze-record-exit1 live check (browser, pid 918323) — head 3cbb23a0d, 0 tracked change(s) frozen (untracked paths excluded: a measuring run writes logs)
+     world file 200
+     world file 200
+     world file 200
+OK   Loop mode is on {"loop":true,"stamp":null,"showAll":false,"player":"region_2_2","panel":"region_2_2","at":"4,3","queue":"idle","entry":"0/1","untilReset":false,"handed":false,"mazeDriven":false}
+
+## an earlier visit, by its door, on Manual
+     keys RDDLL from 4,3 {"player":"region_2_3","panel":"region_2_3","at":"3,0","queue":"idle","entry":"1/2","untilReset":false,"handed":false,"mazeDriven":false}
+OK   as expected {"player":"region_2_3","panel":"region_2_3","at":"3,0","queue":"idle","entry":"1/2","untilReset":false,"handed":false,"mazeDriven":false,"saved":null,"mode":"manual","told":""}
+      1.5s region region_2_2>region_2_3
+
+## on Record, the wanted exit in the Exits panel
+     keys RD from 4,3 {"player":"region_2_2","panel":"region_2_2","at":"5,4","queue":"idle","entry":"0/2","untilReset":false,"handed":false,"mazeDriven":false}
+OK   as expected {"player":"region_2_3","panel":"region_2_3","at":"3,0","queue":"idle","entry":"1/2","untilReset":false,"handed":false,"mazeDriven":false,"saved":null,"mode":"record","told":"Recording of region_2_2 not saved: you left without walking through its door."}
+      0.0s region region_2_3>region_2_2 | 2.2s CLICK trusted true, handed false, on "exit_2Player 1From: region_2_2 (Accessible)To: reg" | 2.2s region region_2_2>region_2_3
+OK   the line is gone after 5 seconds {"still":false}
+
+## on Record, another exit in the Regions panel
+     keys RD from 4,3 {"player":"region_2_2","panel":"region_2_2","at":"5,4","queue":"idle","entry":"0/2","untilReset":false,"handed":false,"mazeDriven":false}
+OK   as expected {"player":"region_1_2","panel":"region_1_2","at":"7,1","queue":"idle","entry":"0/2","untilReset":true,"handed":false,"mazeDriven":false,"saved":null,"mode":"record","told":"Recording of region_2_2 not saved: you left without walking through its door."}
+      0.0s region region_2_3>region_2_2 | 2.1s CLICK trusted true, handed false, on "exit_3 → region_1_2AvailableRule: Rule: True_ (alw" | 2.1s paused until the next loop (manualWrongRegion) | 2.1s region region_2_2>region_1_2
+OK   the line is gone after 5 seconds {"still":false}
+
+## on Record, by its door
+     keys RDDLL from 4,3 {"player":"region_2_3","panel":"region_2_3","at":"3,0","queue":"idle","entry":"1/2","untilReset":false,"handed":false,"mazeDriven":false}
+OK   as expected {"player":"region_2_3","panel":"region_2_3","at":"3,0","queue":"idle","entry":"1/2","untilReset":false,"handed":false,"mazeDriven":false,"saved":[4,"exit_2"],"mode":"playback","told":""}
+      0.0s region region_1_2>region_2_2 | 0.9s region region_2_2>region_2_3
+
+## a Bot block walks in, the next maze on Record, by its door
+     keys DDRRRDDD from 3,0 {"player":"region_2_4","panel":"region_2_4","at":"6,0","queue":"idle","entry":"2/2","untilReset":false,"handed":false,"mazeDriven":false}
+OK   as expected {"player":"region_2_4","panel":"region_2_4","at":"6,0","queue":"idle","entry":"2/2","untilReset":false,"handed":false,"mazeDriven":false,"saved":[7,"exit_0"],"mode":"playback","told":""}
+      0.1s region region_2_3>region_2_2 | 0.2s handed over region_2_2>region_2_3 | 0.7s region region_2_2>region_2_3 | 0.7s maze answers true | 1.8s region region_2_3>region_2_4
+
+5 of 5 cases measured, 0 not as expected, 0 requests refused (429)
+ALL AS EXPECTED

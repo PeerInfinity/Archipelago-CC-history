@@ -1,0 +1,21 @@
+BROWSER LOG (warning): [08:11:26.184] [WARN] [TestRunner/maze-record-left-by-panel] [maze-record-left-by-panel] Timeout polling for condition: "the Exits panel, exit_2: the player is in region_2_3 and is told". 198/200 polls in 4.0s (max ga
+BROWSER LOG (warning): [08:11:30.392] [WARN] [TestRunner/maze-record-left-by-panel] [maze-record-left-by-panel] Timeout polling for condition: "the Regions panel, exit_3: the player is in region_1_2 and is told". 193/200 polls in 4.0s (max 
+[PROGRESS 1/2] maze-record-left-by-panel FAILED 10.5s
+BROWSER PAGE ERROR (uncaught): RangeError: ActionQueue.add: atIndex 0 is inside the done region (cursor 1) — entries before the cursor have already run
+BROWSER PAGE ERROR (uncaught): RangeError: ActionQueue.add: atIndex 0 is inside the done region (cursor 1) — entries before the cursor have already run
+BROWSER PAGE ERROR (uncaught): RangeError: ActionQueue.add: atIndex 0 is inside the done region (cursor 1) — entries before the cursor have already run
+BROWSER PAGE ERROR (uncaught): RangeError: ActionQueue.add: atIndex 0 is inside the done region (cursor 1) — entries before the cursor have already run
+BROWSER PAGE ERROR (uncaught): RangeError: ActionQueue.add: atIndex 0 is inside the done region (cursor 1) — entries before the cursor have already run
+BROWSER PAGE ERROR (uncaught): RangeError: ActionQueue.add: atIndex 0 is inside the done region (cursor 1) — entries before the cursor have already run
+BROWSER PAGE ERROR (uncaught): RangeError: ActionQueue.add: atIndex 0 is inside the done region (cursor 1) — entries before the cursor have already run
+BROWSER PAGE ERROR (uncaught): RangeError: ActionQueue.add: atIndex 0 is inside the done region (cursor 1) — entries before the cursor have already run
+[PROGRESS 2/2] maze-record-after-bot-block FAILED 2.5s
+    condition: the Exits panel, exit_2: the player is in region_2_3 and is told
+    condition: the Exits panel, exit_2: the line
+    condition: the Exits panel, exit_2: nothing is saved, the room stays on Record
+    condition: the Regions panel, exit_3: the player is in region_1_2 and is told
+    condition: the Regions panel, exit_3: the line
+    condition: the Regions panel, exit_3: nothing is saved, the room stays on Record
+    condition: the first key press moves the player
+    condition: the keys lead out by the door
+    condition: the room is saved with those steps

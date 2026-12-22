@@ -1,0 +1,21 @@
+same  frontend/init-bundled.js
+same  frontend/modules/gameState/index.js
+same  frontend/modules/jtaSubstrateWrapper/jtaSubstrateWrapperLibrary.js
+same  frontend/modules/loops/index.js
+same  frontend/modules/loops/loopBlockBuilder.js
+same  frontend/modules/loops/loopModeExemptions.js
+same  frontend/modules/loops/loopState.js
+same  frontend/modules/loops/loopUI.js
+same  frontend/modules/mazeRoom/mazeRoomLibrary.js
+same  frontend/modules/mazeRoom/mazeRoomUI.js
+same  frontend/modules/omsiSubstrateWrapper/omsiSubstrateWrapperLibrary.js
+same  frontend/modules/procgenDocs/generated/capabilities.js
+same  frontend/modules/procgenDocs/generated/docsIndex.js
+same  frontend/modules/procgenDocs/generated/registry.js
+same  frontend/modules/regions/regionBlockBuilder.js
+same  frontend/test-configs/playwright_tests_config-substrates.json
+bundle 200
+bundle holds recordingNotSaved
+bundle holds recordingNotSavedWhy
+bundle holds _advanceWalkedEntry
+served = main: 16 same, 0 different
