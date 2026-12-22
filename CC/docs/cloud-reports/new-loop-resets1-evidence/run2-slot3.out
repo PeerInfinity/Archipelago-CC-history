@@ -1,0 +1,21 @@
+== local exit 1
+# box lock: TAKEN by new-loop-resets1 live check (browser, pid 3330118) — head 90ff62a61, 0 tracked change(s) frozen (untracked paths excluded: a measuring run writes logs)
+     world file 200 localhost:8147/frontend/?rules=.%2Fpresets%2Fomsi_substrate_test%2FAP_14089154938208861744%2FAP_14089154938208861744_rules.json refusals so far 0
+     world file 200 omsi_substrate_test/AP_14089154938208861744/AP_14089154938208861744_rules.json refusals so far 0
+     world file 200 omsi_substrate_test/AP_14089154938208861744/AP_14089154938208861744_rules.json refusals so far 0
+     world file 200 omsi_substrate_test/AP_14089154938208861744/AP_14089154938208861744_rules.json refusals so far 0
+     Loop mode {"atLoad":{"gameState":true,"panelToggle":"Exit Loop Mode","restartDisabled":false,"clearDisabled":false},"switchedOn":"already on with the world"}
+     omsi_substrate_test loaded {"here":"region_0_0","start":"region_0_0","loop":true,"modes":{"gameState":true,"panelToggle":"Exit Loop Mode","restartDisabled":false,"clearDisabled":false},"mana":{"now":100,"max":100},"build":"unbundled dev — sources 2026-12-21 15:15:00 · loaded 17:01:10"}
+OK   Loop mode is on {"here":"region_0_0","start":"region_0_0","loop":true,"modes":{"gameState":true,"panelToggle":"Exit Loop Mode","restartDisabled":false,"clearDisabled":false},"mana":{"now":100,"max":100},"build":"unbundled dev — sources 2026-12-21 15:15:00 · loaded 17:01:10"}
+BAD  omsi stopped "locator.click: Timeout 6000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('.controls-header').first()\u001b[22m\n\u001b[2m    - locator resolved to <div class=\"controls-header\">…</div>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not visible\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m"
+     world file 200 localhost:8147/frontend/?rules=.%2Fpresets%2Fjta_substrate_test%2FAP_14089154938208861744%2FAP_14089154938208861744_rules.json refusals so far 0
+     world file 200 jta_substrate_test/AP_14089154938208861744/AP_14089154938208861744_rules.json refusals so far 0
+     world file 200 jta_substrate_test/AP_14089154938208861744/AP_14089154938208861744_rules.json refusals so far 0
+     world file 200 jta_substrate_test/AP_14089154938208861744/AP_14089154938208861744_rules.json refusals so far 0
+     Loop mode {"atLoad":{"gameState":true,"panelToggle":"Exit Loop Mode","restartDisabled":false,"clearDisabled":false},"switchedOn":"already on with the world"}
+     jta_substrate_test loaded {"here":"The Village","start":"The Village","loop":true,"modes":{"gameState":true,"panelToggle":"Exit Loop Mode","restartDisabled":false,"clearDisabled":false},"mana":{"now":100,"max":100},"build":"unbundled dev — sources 2026-12-21 15:15:00 · loaded 17:01:28"}
+OK   Loop mode is on {"here":"The Village","start":"The Village","loop":true,"modes":{"gameState":true,"panelToggle":"Exit Loop Mode","restartDisabled":false,"clearDisabled":false},"mana":{"now":100,"max":100},"build":"unbundled dev — sources 2026-12-21 15:15:00 · loaded 17:01:28"}
+     JtA before the mark (Restart): energy 100, pool 100 of 100
+BAD  jta stopped "locator.click: Timeout 6000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('.controls-header').first()\u001b[22m\n\u001b[2m    - locator resolved to <div class=\"controls-header\">…</div>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not visible\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m"
+2 NOT AS EXPECTED
+== localhost did not pass: Pages NOT loaded

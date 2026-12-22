@@ -1,0 +1,19 @@
+same  init-bundled.js
+same  modules/actionNodes/index.js
+same  modules/flashPanel/seedlingRegionGlue.js
+same  modules/gameState/index.js
+same  modules/gameState/state.js
+same  modules/loopStats/loopStatsUI.js
+same  modules/loops/eventCoordinator.js
+same  modules/loops/index.js
+same  modules/loops/loopState.js
+same  modules/loops/newLoop.js
+same  modules/mazeRoom/mazeRoomUI.js
+same  modules/mazeRoom/mazeRoomVisualizer.js
+same  modules/noiz2saSubstrate/index.js
+same  modules/playbackBot/loopModeRunner.js
+same  modules/procgenDocs/generated/docsIndex.js
+same  modules/resourceChannels/resourceChannelsLibrary.js
+same  test-configs/playwright_tests_config-substrates.json
+bundle 200, holds the retry cure: 1, the always-move: 2
+served = main: 17 same, 0 different
