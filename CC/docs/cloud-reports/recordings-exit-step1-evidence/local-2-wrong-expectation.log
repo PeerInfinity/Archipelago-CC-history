@@ -1,0 +1,37 @@
+# box lock: recordings-exit-step1 live check runs UNDER recordings-exit-step1 live check (localhost, then Pages) (pid 1142640) — the holder's own child, not a second taker
+     world file 200
+     world file 200
+     world file 200
+OK   Loop mode is on {"loop":true,"stamp":"build 2026-12-23T13:38:53.001Z · 54529cee05 · bundled","player":"region_2_2","panel":"region_2_2","at":"4,3","live":null,"entry":"0/1","untilReset":false,"mode":"record","saved":[],"green":"","stopped":"","maze":"Loaded region: region_2_2"}
+
+## recorded by keys
+OK   the green line says Recording "Recording region_2_2 — play it by hand; exit to region_2_3 to resume the queue (any other exit pauses the queue until reset)."
+OK   saved with the step onto the exit, on Playback {"player":"region_2_3","panel":"region_2_3","at":"3,0","live":"region_2_3","entry":"1/2","untilReset":false,"mode":"playback","saved":["5 steps, out by exit_2"],"green":"Recording region_2_3 — play it by hand; exit to region_2_4 to resume the queue (any other exit pauses the queue until reset).","stopped":"","maze":"Reached exit in 0 steps."}
+      click trusted true "block-mode-radio" | click trusted true "Start" | 3.3s region_2_2>region_2_3
+
+## played back
+OK   no green line while it plays {"player":"region_2_2","panel":"region_2_2","at":"4,3","live":null,"entry":"0/2","untilReset":false,"mode":"playback","saved":["5 steps, out by exit_2"],"green":"","stopped":"","maze":"Loaded region: region_2_2"}
+OK   the last step left, the queue goes on {"player":"region_2_3","panel":"region_2_3","at":"3,0","live":"region_2_3","entry":"1/2","untilReset":false,"mode":"playback","saved":["5 steps, out by exit_2"],"green":"Recording region_2_3 — play it by hand; exit to region_2_4 to resume the queue (any other exit pauses the queue until reset).","stopped":"","maze":"Reached exit in 0 steps."}
+      click trusted true "Start" | 1.9s region_2_2>region_2_3
+
+## played back, Instant
+OK   the last step left, the queue goes on {"player":"region_2_3","panel":"region_2_3","at":"3,0","live":"region_2_3","entry":"1/2","untilReset":false,"mode":"playback","saved":["5 steps, out by exit_2"],"green":"Recording region_2_3 — play it by hand; exit to region_2_4 to resume the queue (any other exit pauses the queue until reset).","stopped":"","maze":"Reached exit in 0 steps."}
+OK   it was Instant "click trusted true \"block-instant-checkbox\" | click trusted true \"Start\" | 0.9s region_2_2>region_2_3"
+      click trusted true "block-instant-checkbox" | click trusted true "Start" | 0.9s region_2_2>region_2_3
+
+## stopped by a key, Start, Record next time, the rest by hand
+OK   the line with the button, the Manual line, still on Playback {"player":"region_2_2","panel":"region_2_2","at":"5,3","live":"region_2_2","entry":"0/2","untilReset":false,"mode":"playback","saved":["5 steps, out by exit_2"],"green":"Manual region — play region_2_2 by hand; exit to region_2_3 to resume the queue (any other exit pauses the queue until reset).","stopped":"The recording of region_2_2 stopped before the exit. Play the rest by hand; the next loop plays the recording again. Record next time","maze":"Loaded region: region_2_2"}
+OK   Start changes nothing {"player":"region_2_2","panel":"region_2_2","at":"5,3","live":"region_2_2","entry":"0/2","untilReset":false,"mode":"playback","saved":["5 steps, out by exit_2"],"green":"Manual region — play region_2_2 by hand; exit to region_2_3 to resume the queue (any other exit pauses the queue until reset).","stopped":"The recording of region_2_2 stopped before the exit. Play the rest by hand; the next loop plays the recording again. Record next time","maze":"Loaded region: region_2_2"}
+OK   Record next time: on Record, the line is gone {"player":"region_2_2","panel":"region_2_2","at":"5,3","live":"region_2_2","entry":"0/2","untilReset":false,"mode":"record","saved":["5 steps, out by exit_2"],"green":"Manual region — play region_2_2 by hand; exit to region_2_3 to resume the queue (any other exit pauses the queue until reset).","stopped":"","maze":"Loaded region: region_2_2"}
+     from 5,3 keys DDLL
+OK   out by hand; this visit is not recorded, the next one will be {"player":"region_2_3","panel":"region_2_3","at":"3,0","live":"region_2_3","entry":"1/2","untilReset":false,"mode":"record","saved":["5 steps, out by exit_2"],"green":"Recording region_2_3 — play it by hand; exit to region_2_4 to resume the queue (any other exit pauses the queue until reset).","stopped":"","maze":"Reached exit in 0 steps."}
+      click trusted true "block-instant-checkbox" | click trusted true "Start" | click trusted true "Start" | click trusted true "Record next time" | 4.2s region_2_2>region_2_3
+
+## on Record, left by the maze itself (Explore, then the play button), no key
+     after Explore {"player":"region_2_2","panel":"region_2_2","at":"0,2","live":"region_2_2","entry":"0/1","untilReset":false,"mode":"record","saved":["5 steps, out by exit_2"],"green":"Recording region_2_2 — play it by hand; exit to region_3_2 to resume the queue (any other exit pauses the queue until reset).","stopped":"","maze":"Exploring…"}
+BAD  saved like one by hand, on Playback {"player":"region_3_2","panel":"region_3_2","at":"0,4","live":null,"entry":"1/1","untilReset":false,"mode":"playback","saved":["20 steps, out by exit_0"],"green":"","stopped":"","maze":"Loaded region: region_3_2"}
+OK   the label under Saved best paths ["SAVED BEST PATHS FROM HERE:\nexit: exit_0 (cost 0.0, 20 actions)"]
+      click trusted true "block-mode-radio" | click trusted true "Start" | click trusted true "Explore" | click trusted true "▶" | 7.1s region_2_2>region_3_2 | click trusted true "⏹" | 8.3s region_3_2>region_2_2
+
+5 of 5 cases measured, 1 not as expected, 0 requests refused (429)
+NOT AS EXPECTED
