@@ -1,0 +1,5 @@
+# box lock: TAKEN by level-blocks1 Pages check (browser, pid 2390540) — head 6646a2d85, 0 tracked change(s) frozen (untracked paths excluded: a measuring run writes logs)
+LOG [Loader] Using bundled mode (auto-detected)
+READY
+HTTP 404 https://peerinfinity.github.io/Archipelago-CC/modules/shared/customData/seedling_textadventure.json
+LOG [tasw-bridge] initial rebuildWorld attempt at connect

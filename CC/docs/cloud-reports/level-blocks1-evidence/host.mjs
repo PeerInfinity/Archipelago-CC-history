@@ -1,0 +1,12 @@
+const W=process.env.HOME+'/CC/Archipelago-CC-wt-level-blocks1/';
+const {chromium}=await import(W+'node_modules/playwright/index.mjs');const {takeBoxLockOrExit}=await import(W+'scripts/procgen/boxLock.js');
+takeBoxLockOrExit({name:'level-blocks1 Pages check',kind:'browser'});
+const b=await chromium.launch({args:['--remote-debugging-port=9377','--remote-debugging-address=127.0.0.1']});
+const ctx=await b.newContext({viewport:{width:1500,height:1100}});const p=await ctx.newPage();
+p.on('pageerror',e=>console.log('PAGEERR',String(e).slice(0,300)));p.on('response',r=>{if(r.status()>=400)console.log('HTTP',r.status(),r.url())});p.on('console',m=>{if(/\[Loader\]|build/i.test(m.text()))console.log('LOG',m.text().slice(0,200))});
+await p.goto('https://peerinfinity.github.io/Archipelago-CC/?game=seedling_playthrough_maze&seed=1&layout=desktop',{waitUntil:'domcontentloaded',timeout:90000});
+await p.waitForFunction(()=>window.centralRegistry?.getPublicFunction('loops','getLoopState')&&document.querySelectorAll('.lm_tab').length>5&&(window.centralRegistry.getPublicFunction('loops','getLoopState')().levels?.().groups.size??0)>0,null,{timeout:120000});
+console.log('READY');
+const stop=async()=>{await b.close();process.exit(0)};process.on('SIGTERM',stop);process.on('SIGINT',stop);setTimeout(stop,14*60e3);
+import http from 'node:http';
+http.createServer((q,s)=>{let t='';q.on('data',d=>t+=d);q.on('end',async()=>{try{const f=new (Object.getPrototypeOf(async()=>{}).constructor)('p',t);s.end(JSON.stringify(await f(p),null,1)??'undefined')}catch(e){s.end('ERR '+e.stack.slice(0,900))}})}).listen(9378,'127.0.0.1');
