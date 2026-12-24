@@ -1,0 +1,14 @@
+# box lock: TAKEN by maze-block-walks1 live check (browser, pid 1863756) — head 99544b83a, 0 tracked change(s) frozen (untracked paths excluded: a measuring run writes logs)
+     [Loader] Using bundled mode (auto-detected)
+     stamp build 2026-12-24T13:15:04.725Z · 42caed6 · bundled
+     the Play section is folded: opened by a click on its title
+OK   Level 8, Explore to its end {"player":"level_8","room":"level_8","at":"6,11","blocks":"4,2 6,12","message":"Explore complete: no reachable un-seen tiles.","exploring":false,"stuck":false,"bot":"Sphere log loaded: 96 entries."}
+OK   then the Bot to 6,12: no way {"player":"level_8","room":"level_8","at":"6,11","blocks":"4,2 6,12","message":"Explore complete: no reachable un-seen tiles.","exploring":false,"stuck":true,"log":"walkToTile: no path from (6,11) to (6,12) under current inventory.","bot":"error: level_8: the bot cannot walk to tile \"6,12\" — walkToTile: no path from (6,11) to (6,12) under current inventory."}
+OK   Reset Player: player and blocks as at the start {"player":"level_8","room":"level_8","at":"9,3","blocks":"6,7 7,3","message":"","exploring":false,"stuck":false,"bot":"error: level_8: the bot cannot walk to tile \"6,12\" — walkToTile: no path from (6,11) to (6,12) under current inventory."}
+OK   then the Bot to 6,12: Level 9 {"player":"level_9","room":"level_9","at":"9,1","blocks":"","message":"Loaded region: level_9","exploring":false,"stuck":false,"bot":"walking to (level_8 6,12)"}
+OK   Level 8, play: to level_7 {"from":"9,3 6,7 7,3","to":{"player":"level_7","room":"level_7","at":"11,2","blocks":"","message":"Loaded region: level_7","exploring":false,"stuck":false,"bot":"walking to (level_8 6,12)"}}
+OK   Level 8, play: to level_9 {"from":"9,3 6,7 7,3","to":{"player":"level_9","room":"level_9","at":"9,1","blocks":"","message":"Loaded region: level_9","exploring":false,"stuck":false,"bot":"walking to (level_8 6,12)"}}
+OK   level_25__r2c7 to Level 22, the Bot to 6,0: Level 21 {"from":"1,8 6,4","to":{"player":"level_21","room":"level_21","at":"5,9","blocks":"","message":"Loaded region: level_21","exploring":false,"stuck":false,"bot":"walking to (level_22__r8c0 6,0)"}}
+OK   level_30__r0c4 to Level 22, the Bot to 6,0: Level 21 {"from":"6,11 6,4","to":{"player":"level_21","room":"level_21","at":"5,9","blocks":"","message":"Loaded region: level_21","exploring":false,"stuck":false,"bot":"walking to (level_22__r8c0 6,0)"}}
+OK   page errors []
+ALL OK
